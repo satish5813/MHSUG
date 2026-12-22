@@ -1,0 +1,2954 @@
+[
+  {
+    "id": "bba",
+    "name": "Bachelor of Business Administration",
+    "short": "BBA",
+    "accent": "#2563EB",
+    "cohort": 180,
+    "faculty": 9,
+    "averageCTC": "5-12",
+    "topCTC": 18,
+    "topCTCLabel": "â‚¹10 - 18 LPA",
+    "tagline": "4-year UG Â· 6 business domains Â· Google, Meta, HubSpot, CFA, CAPM, SAP HCM certifications Â· Digital Marketing, Analytics, Finance, PM, HR, Entrepreneurship.",
+    "domains": [
+      {
+        "domain": "Digital Marketing & Social Media",
+        "priority": true,
+        "L0": "HubSpot Inbound Marketing (Free)",
+        "L1": "Google Digital Marketing & E-commerce",
+        "L2": "Meta Certified Digital Marketing Associate",
+        "L3": "SEMrush SEO Toolkit Certification",
+        "topCTC": 12,
+        "openings": 60000,
+        "focus": "Performance marketing, social media, SEO, MarTech, content strategy, AI-personalization for digital growth.",
+        "capstone": "Run a real Google Ads + Meta Ads campaign for a D2C brand with full attribution dashboard.",
+        "companies": [
+          "Google",
+          "Accenture",
+          "WPP",
+          "Dentsu",
+          "Publicis",
+          "Ogilvy",
+          "HubSpot Partners",
+          "Digital Agencies",
+          "FMCG Brands",
+          "D2C Startups"
+        ],
+        "tools": [
+          "Google Ads",
+          "Meta Business Suite",
+          "HubSpot",
+          "SEMrush",
+          "Google Analytics 4",
+          "Hootsuite",
+          "Canva"
+        ],
+        "projects": [
+          {
+            "title": "D2C Brand Multi-Channel Growth Campaign",
+            "brief": "Google + Meta + email funnel; GA4 attribution; ROI dashboard.",
+            "tools": [
+              "Google Ads",
+              "Meta Business",
+              "GA4"
+            ],
+            "outcome": "Digital Marketing Manager / SEO Specialist role."
+          },
+          {
+            "title": "B2B SaaS Inbound Marketing on HubSpot",
+            "brief": "HubSpot lifecycle nurture + lead scoring + CRM handoff.",
+            "tools": [
+              "HubSpot",
+              "Mailchimp",
+              "Notion"
+            ],
+            "outcome": "MarTech Specialist at agency / SaaS firm."
+          }
+        ],
+        "resources": [
+          "bbaPolicy",
+          "wef",
+          "glassMkt"
+        ]
+      },
+      {
+        "domain": "Business Analytics & Data",
+        "priority": true,
+        "L0": "Excel + SQL Foundations",
+        "L1": "Google Data Analytics Certificate",
+        "L2": "Tableau Desktop Certified Specialist",
+        "L3": "Power BI Data Analyst Associate (PL-300)",
+        "topCTC": 14,
+        "openings": 55000,
+        "focus": "Excel, SQL, Tableau, Power BI for data-driven decision making and business intelligence.",
+        "capstone": "Build a BI dashboard for a retail / BFSI client - SQL + Tableau + Power BI.",
+        "companies": [
+          "Deloitte",
+          "EY",
+          "McKinsey",
+          "TCS",
+          "Accenture",
+          "KPMG",
+          "PwC",
+          "Analytics Companies",
+          "Consulting Firms",
+          "MNCs"
+        ],
+        "tools": [
+          "Excel",
+          "SQL",
+          "Tableau",
+          "Power BI",
+          "Google Analytics",
+          "SAS"
+        ],
+        "projects": [
+          {
+            "title": "Retail Sales BI Dashboard with SQL + Tableau",
+            "brief": "Multi-source SQL queries + interactive Tableau dashboard with KPIs.",
+            "tools": [
+              "SQL",
+              "Tableau",
+              "Excel"
+            ],
+            "outcome": "Business Analyst at Deloitte / EY / TCS."
+          },
+          {
+            "title": "Customer Segmentation with Power BI + DAX",
+            "brief": "RFM segmentation + cohort analysis on Power BI; insights deck.",
+            "tools": [
+              "Power BI",
+              "SQL",
+              "Excel"
+            ],
+            "outcome": "Data Analyst at MNC / consulting firm."
+          }
+        ],
+        "resources": [
+          "bbaPolicy",
+          "wef",
+          "glassData"
+        ]
+      },
+      {
+        "domain": "Finance & FinTech",
+        "priority": true,
+        "L0": "Tally ERP Certification",
+        "L1": "Bloomberg Market Concepts (BMC)",
+        "L2": "Financial Modeling (FMVA) by CFI",
+        "L3": "CFA Level I Foundation",
+        "topCTC": 18,
+        "openings": 35000,
+        "focus": "Financial modeling, valuation, FinTech platforms, banking, equity research, Tally + SAP for finance roles.",
+        "capstone": "Live equity research report on a NSE-listed stock with DCF + 3-statement model.",
+        "companies": [
+          "Goldman Sachs",
+          "JP Morgan",
+          "ICICI",
+          "HDFC Bank",
+          "Kotak",
+          "Investment Banks",
+          "PE/VC",
+          "Big 4"
+        ],
+        "tools": [
+          "Tally",
+          "Excel Modeling",
+          "Bloomberg Terminal",
+          "SAP",
+          "Power BI",
+          "Python"
+        ],
+        "projects": [
+          {
+            "title": "Live Equity Research Report on NSE Stock",
+            "brief": "DCF + comparables + sensitivity analysis; pitch to investment committee.",
+            "tools": [
+              "Bloomberg",
+              "Excel",
+              "Tally"
+            ],
+            "outcome": "Financial Analyst at Goldman / JP Morgan / Big 4."
+          }
+        ],
+        "resources": [
+          "bbaPolicy",
+          "wef",
+          "glassFin"
+        ]
+      },
+      {
+        "domain": "Project Management & Operations",
+        "L0": "Scrum Fundamentals",
+        "L1": "CAPM (Certified Associate Project Manager)",
+        "L2": "Scrum Master Certification (CSM)",
+        "L3": "PMP Preparation",
+        "topCTC": 14,
+        "openings": 40000,
+        "focus": "Agile, Scrum, project planning, operations excellence, Lean Six Sigma basics for business operations.",
+        "capstone": "Manage a real student-led startup project end-to-end using Scrum + JIRA.",
+        "companies": [
+          "Infosys",
+          "Wipro",
+          "Accenture",
+          "TCS",
+          "IT Companies",
+          "Consulting Firms",
+          "Startups",
+          "MNCs"
+        ],
+        "tools": [
+          "JIRA",
+          "Trello",
+          "Asana",
+          "MS Project",
+          "Scrum",
+          "Kanban",
+          "Confluence"
+        ],
+        "projects": [
+          {
+            "title": "Agile Project Sprint Management with JIRA",
+            "brief": "8-week Scrum project with sprint planning, retrospectives, burndown.",
+            "tools": [
+              "JIRA",
+              "Scrum",
+              "Confluence"
+            ],
+            "outcome": "Junior Project Manager / Operations Lead."
+          }
+        ],
+        "resources": [
+          "bbaPolicy",
+          "wef",
+          "glassPM"
+        ]
+      },
+      {
+        "domain": "Human Resource Management",
+        "L0": "HR Foundations",
+        "L1": "LinkedIn Talent Solutions Certified",
+        "L2": "SAP HCM Certification",
+        "L3": "SHRM-CP / HR Analytics Pro",
+        "topCTC": 12,
+        "openings": 30000,
+        "focus": "Talent acquisition, performance management, SAP HCM, HR analytics, compensation & benefits.",
+        "capstone": "Design and pilot an end-to-end recruitment + onboarding process for a real organization.",
+        "companies": [
+          "MNCs",
+          "IT Companies",
+          "SAP Partners",
+          "Startups",
+          "Talent Consulting",
+          "Big 4 HR Advisory"
+        ],
+        "tools": [
+          "SAP HCM",
+          "LinkedIn Recruiter",
+          "Workday",
+          "Excel",
+          "Power BI",
+          "HR Analytics"
+        ],
+        "projects": [
+          {
+            "title": "End-to-End Talent Acquisition Process Design",
+            "brief": "Sourcing strategy + ATS workflow + onboarding plan + KPIs.",
+            "tools": [
+              "LinkedIn Recruiter",
+              "SAP HCM",
+              "Excel"
+            ],
+            "outcome": "HR Manager / Talent Specialist."
+          }
+        ],
+        "resources": [
+          "bbaPolicy",
+          "wef",
+          "glassHR"
+        ]
+      },
+      {
+        "domain": "Entrepreneurship & Strategy",
+        "L0": "Startup Fundamentals",
+        "L1": "Wadhwani Foundation Entrepreneur",
+        "L2": "Y Combinator Startup School",
+        "L3": "NSE Academy Startup Valuation",
+        "topCTC": 15,
+        "openings": 15000,
+        "focus": "Business model design, lean startup, MVP, fundraising, pitch decks, founder mindset.",
+        "capstone": "Pitch a real startup at KLEF Demo Day with cap table + 3-statement model + traction metrics.",
+        "companies": [
+          "Sequoia",
+          "Accel",
+          "Nexus",
+          "Startup Ecosystem",
+          "Family Offices",
+          "Indian Angel Network",
+          "Y Combinator alumni"
+        ],
+        "tools": [
+          "Excel Cap Table",
+          "Notion",
+          "Canva",
+          "Crunchbase",
+          "Founder Suite",
+          "Carta"
+        ],
+        "projects": [
+          {
+            "title": "KLEF Demo Day Startup Pitch with Cap Table",
+            "brief": "Live startup pitch + cap table + 3-statement model + traction.",
+            "tools": [
+              "Excel",
+              "Crunchbase",
+              "Canva"
+            ],
+            "outcome": "Founder / Business Development Manager."
+          }
+        ],
+        "resources": [
+          "bbaPolicy",
+          "wef",
+          "glassVC"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "key": "mkt",
+        "spec": "Digital Marketing & Social Media",
+        "role": "Digital Marketing Manager / SEO Specialist",
+        "openings": 60000,
+        "ctc": 12,
+        "companies": [
+          "Google",
+          "Accenture",
+          "WPP",
+          "Dentsu",
+          "Publicis",
+          "HubSpot Partners",
+          "FMCG Brands"
+        ],
+        "sources": [
+          "bbaPolicy",
+          "glassMkt"
+        ]
+      },
+      {
+        "key": "analytics",
+        "spec": "Business Analytics & Data",
+        "role": "Business Analyst / Data Analyst",
+        "openings": 55000,
+        "ctc": 14,
+        "companies": [
+          "Deloitte",
+          "EY",
+          "McKinsey",
+          "TCS",
+          "Accenture",
+          "KPMG",
+          "PwC"
+        ],
+        "sources": [
+          "bbaPolicy",
+          "glassData"
+        ]
+      },
+      {
+        "key": "fin",
+        "spec": "Finance & FinTech",
+        "role": "Financial Analyst / Investment Associate",
+        "openings": 35000,
+        "ctc": 18,
+        "companies": [
+          "Goldman Sachs",
+          "JP Morgan",
+          "ICICI",
+          "HDFC Bank",
+          "Kotak",
+          "Investment Banks"
+        ],
+        "sources": [
+          "bbaPolicy",
+          "glassFin"
+        ]
+      },
+      {
+        "key": "pm",
+        "spec": "Project Management & Operations",
+        "role": "Project Manager / Operations Lead",
+        "openings": 40000,
+        "ctc": 14,
+        "companies": [
+          "Infosys",
+          "Wipro",
+          "Accenture",
+          "TCS",
+          "Consulting Firms"
+        ],
+        "sources": [
+          "bbaPolicy",
+          "glassPM"
+        ]
+      },
+      {
+        "key": "hr",
+        "spec": "Human Resource Management",
+        "role": "HR Manager / Talent Acquisition",
+        "openings": 30000,
+        "ctc": 12,
+        "companies": [
+          "MNCs",
+          "IT Companies",
+          "SAP Partners",
+          "Talent Consulting",
+          "Big 4 HR"
+        ],
+        "sources": [
+          "bbaPolicy",
+          "glassHR"
+        ]
+      },
+      {
+        "key": "entr",
+        "spec": "Entrepreneurship & Strategy",
+        "role": "Founder / Business Development Manager",
+        "openings": 15000,
+        "ctc": 15,
+        "companies": [
+          "Sequoia",
+          "Accel",
+          "Nexus",
+          "Startup Ecosystem",
+          "Indian Angel Network"
+        ],
+        "sources": [
+          "bbaPolicy",
+          "glassVC"
+        ]
+      }
+    ],
+    "tiers": [
+      {
+        "tier": "Premium Â· Banking & Consulting",
+        "ctc": "10 - 18",
+        "roles": [
+          "Financial Analyst",
+          "Investment Associate",
+          "Business Analyst (Big 4)"
+        ],
+        "companies": [
+          "Goldman Sachs",
+          "JP Morgan",
+          "Deloitte",
+          "EY",
+          "McKinsey",
+          "HDFC",
+          "Big 4"
+        ]
+      },
+      {
+        "tier": "Core Â· MNCs & Digital",
+        "ctc": "5 - 10",
+        "roles": [
+          "Digital Marketing Manager",
+          "Project Manager",
+          "HR Generalist"
+        ],
+        "companies": [
+          "Google",
+          "Accenture",
+          "TCS",
+          "Infosys",
+          "Wipro",
+          "Capgemini",
+          "Cognizant"
+        ]
+      },
+      {
+        "tier": "Volume Â· Startups & SMEs",
+        "ctc": "3 - 5",
+        "roles": [
+          "Marketing Executive",
+          "Junior Analyst",
+          "Operations Trainee"
+        ],
+        "companies": [
+          "Indian Startups",
+          "SMEs",
+          "Local Agencies",
+          "Family Businesses"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bca",
+    "name": "Bachelor of Computer Applications",
+    "short": "BCA",
+    "accent": "#C8102E",
+    "cohort": 180,
+    "faculty": 9,
+    "averageCTC": "5-12",
+    "topCTC": 18,
+    "topCTCLabel": "â‚¹10 - 18 LPA",
+    "tagline": "4-year UG Â· 6 IT domains Â· AWS, Google, IBM, CompTIA, CEH, Meta certifications Â· Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
+    "domains": [
+      {
+        "domain": "Full Stack Web Development",
+        "priority": true,
+        "L0": "HTML/CSS/JS Foundations",
+        "L1": "Meta Front-End Developer Certificate",
+        "L2": "MERN Stack Developer (MongoDB, Express, React, Node.js)",
+        "L3": "Full Stack Architect (Advanced)",
+        "topCTC": 14,
+        "openings": 80000,
+        "focus": "React, Node.js, MongoDB, Express, REST APIs, modern web frameworks for software industry hiring.",
+        "capstone": "Build & deploy a full-stack MERN marketplace with auth, payments, admin dashboard.",
+        "companies": [
+          "TCS",
+          "Infosys",
+          "Accenture",
+          "Wipro",
+          "Startups",
+          "Cognizant",
+          "Capgemini",
+          "HCL",
+          "Mphasis"
+        ],
+        "tools": [
+          "React",
+          "Node.js",
+          "MongoDB",
+          "Express",
+          "TypeScript",
+          "Tailwind",
+          "Git",
+          "Docker"
+        ],
+        "projects": [
+          {
+            "title": "MERN Marketplace with JWT + Payments + CI/CD",
+            "brief": "Multi-vendor marketplace with auth, payments, admin dashboard; deployed on AWS.",
+            "tools": [
+              "React",
+              "Node.js",
+              "MongoDB",
+              "AWS"
+            ],
+            "outcome": "Full Stack Developer at TCS / Infosys / Startup."
+          },
+          {
+            "title": "Realtime Chat App with WebSockets",
+            "brief": "Socket.io chat with rooms, file sharing, push notifications.",
+            "tools": [
+              "React",
+              "Node.js",
+              "Socket.io"
+            ],
+            "outcome": "Junior Web Developer at startup."
+          }
+        ],
+        "resources": [
+          "bcaPolicy",
+          "wef",
+          "glassSE"
+        ]
+      },
+      {
+        "domain": "Cloud Computing",
+        "priority": true,
+        "L0": "AWS Cloud Practitioner",
+        "L1": "AWS Solutions Architect Associate",
+        "L2": "Google Cloud Digital Leader",
+        "L3": "AWS Solutions Architect Professional",
+        "topCTC": 15,
+        "openings": 50000,
+        "focus": "AWS, Azure, GCP architecture, infrastructure as code, deployment, cloud security basics.",
+        "capstone": "Deploy a 3-tier web application on AWS with VPC, ALB, RDS, CloudFront, monitoring.",
+        "companies": [
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Wipro",
+          "Accenture",
+          "Deloitte",
+          "TCS",
+          "Infosys",
+          "Cognizant"
+        ],
+        "tools": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Terraform",
+          "Docker",
+          "Kubernetes",
+          "CloudFormation"
+        ],
+        "projects": [
+          {
+            "title": "3-Tier Web App on AWS with Full IaC",
+            "brief": "VPC + ALB + EC2 + RDS + S3 + CloudFront; Terraform IaC; CloudWatch monitoring.",
+            "tools": [
+              "AWS",
+              "Terraform",
+              "Docker"
+            ],
+            "outcome": "Cloud Engineer / DevOps Associate."
+          }
+        ],
+        "resources": [
+          "bcaPolicy",
+          "wef",
+          "glassCloud"
+        ]
+      },
+      {
+        "domain": "AI/ML & Data Science",
+        "priority": true,
+        "L0": "Python for Data Science",
+        "L1": "Google Data Analytics Certificate",
+        "L2": "IBM Data Science Professional",
+        "topCTC": 14,
+        "openings": 60000,
+        "focus": "Python, TensorFlow, Pandas, ML algorithms, data visualization, basic deep learning.",
+        "capstone": "Build an ML model for prediction problem - end-to-end (data, model, deploy, dashboard).",
+        "companies": [
+          "AI Startups",
+          "Analytics Firms",
+          "Product Companies",
+          "TCS",
+          "Wipro",
+          "Mu Sigma",
+          "Fractal"
+        ],
+        "tools": [
+          "Python",
+          "TensorFlow",
+          "Pandas",
+          "NumPy",
+          "Jupyter",
+          "Scikit-learn",
+          "Streamlit"
+        ],
+        "projects": [
+          {
+            "title": "End-to-End ML Pipeline with Streamlit Dashboard",
+            "brief": "Data ingestion + feature engineering + model + Streamlit dashboard deployment.",
+            "tools": [
+              "Python",
+              "TensorFlow",
+              "Streamlit"
+            ],
+            "outcome": "Junior Data Scientist / AI Engineer."
+          }
+        ],
+        "resources": [
+          "bcaPolicy",
+          "wef",
+          "glassML"
+        ]
+      },
+      {
+        "domain": "Cybersecurity & Ethical Hacking",
+        "priority": true,
+        "L0": "Networking Foundations + Linux",
+        "L1": "CompTIA Security+",
+        "L2": "EC-Council CEH (Certified Ethical Hacker)",
+        "L3": "Offensive Security OSCP",
+        "topCTC": 18,
+        "openings": 35000,
+        "focus": "Penetration testing, ethical hacking, network security, vulnerability assessment, SOC operations.",
+        "capstone": "Conduct a full pen-test on a simulated network with vulnerability report + remediation plan.",
+        "companies": [
+          "Deloitte",
+          "EY",
+          "KPMG",
+          "Security Firms",
+          "IT MNCs",
+          "BFSI SOCs",
+          "IBM Security"
+        ],
+        "tools": [
+          "Kali Linux",
+          "Wireshark",
+          "Burp Suite",
+          "Metasploit",
+          "Nmap",
+          "Splunk"
+        ],
+        "projects": [
+          {
+            "title": "Pen-Test on Simulated Network",
+            "brief": "Recon + vulnerability scan + exploitation + CVSS scoring + remediation.",
+            "tools": [
+              "Kali Linux",
+              "Burp Suite",
+              "Metasploit"
+            ],
+            "outcome": "Security Analyst / Cyber Specialist."
+          }
+        ],
+        "resources": [
+          "bcaPolicy",
+          "wef",
+          "glassCyber"
+        ]
+      },
+      {
+        "domain": "Mobile App Development",
+        "L0": "Mobile App Foundations",
+        "L1": "Google Associate Android Developer",
+        "L2": "Flutter Development Certification",
+        "L3": "iOS / Cross-Platform Architect",
+        "topCTC": 12,
+        "openings": 40000,
+        "focus": "Flutter, React Native, native Android/iOS development for mobile-first applications.",
+        "capstone": "Build & publish a real mobile app on Play Store / App Store with backend integration.",
+        "companies": [
+          "App Studios",
+          "Startups",
+          "Mobile App Companies",
+          "Product Companies",
+          "Freelance"
+        ],
+        "tools": [
+          "Flutter",
+          "React Native",
+          "Android Studio",
+          "Xcode",
+          "Firebase",
+          "Dart",
+          "Kotlin"
+        ],
+        "projects": [
+          {
+            "title": "Cross-Platform Mobile App on Flutter",
+            "brief": "Production app with auth, backend, push notifications; Play Store published.",
+            "tools": [
+              "Flutter",
+              "Firebase",
+              "Dart"
+            ],
+            "outcome": "Mobile Developer / App Engineer."
+          }
+        ],
+        "resources": [
+          "bcaPolicy",
+          "wef",
+          "glassMobile"
+        ]
+      },
+      {
+        "domain": "Database & Backend Engineering",
+        "L0": "SQL Fundamentals",
+        "L1": "MySQL / PostgreSQL Developer",
+        "L2": "MongoDB Associate Developer",
+        "L3": "Database Architect (Oracle / SQL Server)",
+        "topCTC": 12,
+        "openings": 45000,
+        "focus": "SQL, MongoDB, PostgreSQL, Firebase, REST APIs, microservices, database design.",
+        "capstone": "Design a multi-tenant SaaS database schema with REST API + admin dashboard.",
+        "companies": [
+          "IT Companies",
+          "Product Companies",
+          "Database Vendors",
+          "TCS",
+          "Infosys",
+          "Oracle",
+          "Microsoft"
+        ],
+        "tools": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "Firebase",
+          "SQLAlchemy",
+          "Express",
+          "Node.js"
+        ],
+        "projects": [
+          {
+            "title": "Multi-Tenant SaaS Backend with REST API",
+            "brief": "Multi-tenant DB schema + JWT + REST API + Postman test suite.",
+            "tools": [
+              "PostgreSQL",
+              "Express",
+              "Node.js"
+            ],
+            "outcome": "Backend Engineer / Database Developer."
+          }
+        ],
+        "resources": [
+          "bcaPolicy",
+          "wef",
+          "glassSE"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "key": "fullstack",
+        "spec": "Full Stack Web Development",
+        "role": "Full Stack Developer / Web Developer",
+        "openings": 80000,
+        "ctc": 14,
+        "companies": [
+          "TCS",
+          "Infosys",
+          "Accenture",
+          "Wipro",
+          "Startups",
+          "Cognizant"
+        ],
+        "sources": [
+          "bcaPolicy",
+          "glassSE"
+        ]
+      },
+      {
+        "key": "cloud",
+        "spec": "Cloud Computing",
+        "role": "Cloud Engineer / DevOps Associate",
+        "openings": 50000,
+        "ctc": 15,
+        "companies": [
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Wipro",
+          "Accenture",
+          "Deloitte"
+        ],
+        "sources": [
+          "bcaPolicy",
+          "glassCloud"
+        ]
+      },
+      {
+        "key": "aiml",
+        "spec": "AI/ML & Data Science",
+        "role": "AI Engineer / Data Scientist",
+        "openings": 60000,
+        "ctc": 14,
+        "companies": [
+          "AI Startups",
+          "Analytics Firms",
+          "TCS",
+          "Mu Sigma",
+          "Fractal"
+        ],
+        "sources": [
+          "bcaPolicy",
+          "glassML"
+        ]
+      },
+      {
+        "key": "cyber",
+        "spec": "Cybersecurity & Ethical Hacking",
+        "role": "Security Analyst / Cyber Specialist",
+        "openings": 35000,
+        "ctc": 18,
+        "companies": [
+          "Deloitte",
+          "EY",
+          "KPMG",
+          "Security Firms",
+          "IBM Security"
+        ],
+        "sources": [
+          "bcaPolicy",
+          "glassCyber"
+        ]
+      },
+      {
+        "key": "mobile",
+        "spec": "Mobile App Development",
+        "role": "Mobile Developer / App Engineer",
+        "openings": 40000,
+        "ctc": 12,
+        "companies": [
+          "App Studios",
+          "Startups",
+          "Product Companies"
+        ],
+        "sources": [
+          "bcaPolicy",
+          "glassMobile"
+        ]
+      },
+      {
+        "key": "db",
+        "spec": "Database & Backend Engineering",
+        "role": "Database Developer / Backend Engineer",
+        "openings": 45000,
+        "ctc": 12,
+        "companies": [
+          "IT Companies",
+          "TCS",
+          "Infosys",
+          "Oracle",
+          "Microsoft"
+        ],
+        "sources": [
+          "bcaPolicy",
+          "glassSE"
+        ]
+      }
+    ],
+    "tiers": [
+      {
+        "tier": "Premium Â· Product & Cloud",
+        "ctc": "10 - 18",
+        "roles": [
+          "AWS Solutions Architect",
+          "AI/ML Engineer",
+          "Cybersecurity Specialist"
+        ],
+        "companies": [
+          "Amazon",
+          "Google",
+          "Microsoft",
+          "Deloitte",
+          "EY",
+          "KPMG",
+          "Product Companies"
+        ]
+      },
+      {
+        "tier": "Core Â· IT Services",
+        "ctc": "5 - 10",
+        "roles": [
+          "Full Stack Developer",
+          "Cloud Associate",
+          "Junior Data Engineer"
+        ],
+        "companies": [
+          "TCS",
+          "Infosys",
+          "Wipro",
+          "Accenture",
+          "Capgemini",
+          "Cognizant",
+          "HCL"
+        ]
+      },
+      {
+        "tier": "Volume Â· Junior Roles",
+        "ctc": "3 - 5",
+        "roles": [
+          "Software Trainee",
+          "Web Developer",
+          "QA Tester"
+        ],
+        "companies": [
+          "Indian Startups",
+          "Small IT Firms",
+          "Local Software Houses"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bcom",
+    "name": "B.Com (Hons) with ACCA / US CMA",
+    "short": "B.Com Hons",
+    "accent": "#7C3AED",
+    "cohort": 120,
+    "faculty": 18,
+    "averageCTC": "6-10",
+    "topCTC": 30,
+    "topCTCLabel": "â‚¹15 - 30 LPA (5yr) Â· â‚¹6 - 10 LPA fresher",
+    "tagline": "4-year UG Â· ACCA (UK) / US CMA tracks Â· 60 students each Â· Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting â‚¹6-10 LPA.",
+    "domains": [
+      {
+        "domain": "ACCA Applied Knowledge (Year 1 Foundation)",
+        "priority": true,
+        "L0": "Diploma in Accounting & Business (Registration)",
+        "L1": "Business & Technology (BT/F1)",
+        "L2": "Management Accounting (MA/F2)",
+        "L3": "Financial Accounting (FA/F3)",
+        "topCTC": 5,
+        "openings": 18000,
+        "focus": "ACCA Applied Knowledge - 3 papers covering organizational structure, costing, financial statements (B.Com Hons typically gets exemptions for these).",
+        "capstone": "Complete ACCA Diploma in Accounting & Business; secure first internship at CA firm or Big 4.",
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG (intern)",
+          "BDO",
+          "Grant Thornton",
+          "Genpact",
+          "WNS"
+        ],
+        "tools": [
+          "ACCA CBE platform",
+          "Excel",
+          "Tally Prime",
+          "MyACCA portal",
+          "Kaplan study materials"
+        ],
+        "projects": [
+          {
+            "title": "ACCA Diploma in Accounting & Business Completion",
+            "brief": "BT + MA + FA papers cleared (or exempted) + EPSM started; first 6-week winter internship.",
+            "tools": [
+              "ACCA CBE",
+              "Excel",
+              "Tally"
+            ],
+            "outcome": "Trainee at Big 4 / CA firm at â‚¹3-5 LPA."
+          }
+        ],
+        "resources": [
+          "bcomPolicy",
+          "accaSrc"
+        ]
+      },
+      {
+        "domain": "ACCA Applied Skills (Year 2 Associate)",
+        "priority": true,
+        "L0": "Corporate & Business Law (LW/F4)",
+        "L1": "Performance Management + Taxation (PM, TX)",
+        "L2": "Financial Reporting + Audit & Assurance (FR, AA)",
+        "L3": "Financial Management (FM/F9)",
+        "topCTC": 8,
+        "openings": 25000,
+        "focus": "ACCA Applied Skills - 6 papers covering law, performance, tax, IFRS reporting, audit, financial management.",
+        "capstone": "Clear all 6 Applied Skills papers + earn ACCA Advanced Diploma; complete summer internship at Big 4.",
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG",
+          "HSBC India GCC",
+          "Standard Chartered",
+          "Barclays",
+          "Deutsche Bank GCC",
+          "Accenture Finance"
+        ],
+        "tools": [
+          "ACCA CBE",
+          "IFRS standards",
+          "Power BI",
+          "Excel VBA",
+          "Audit software",
+          "Oracle Finance"
+        ],
+        "projects": [
+          {
+            "title": "IFRS Financial Statement Preparation Project",
+            "brief": "Multi-entity consolidation per IFRS; audit walkthrough + management letter draft.",
+            "tools": [
+              "Excel",
+              "IFRS",
+              "Audit tools"
+            ],
+            "outcome": "Big 4 Associate at â‚¹5-8 LPA."
+          },
+          {
+            "title": "Tax Computation Capstone (UK + Indian)",
+            "brief": "Full tax return (income, corporation, VAT) + transfer pricing analysis.",
+            "tools": [
+              "Tax software",
+              "Excel"
+            ],
+            "outcome": "Tax Associate at Big 4 / corporate tax team."
+          }
+        ],
+        "resources": [
+          "bcomPolicy",
+          "accaSrc"
+        ]
+      },
+      {
+        "domain": "ACCA Strategic Professional (Year 3-4 Specialist)",
+        "priority": true,
+        "L0": "Strategic Business Leader Prep",
+        "L1": "Strategic Business Leader (SBL)",
+        "L2": "Strategic Business Reporting (SBR)",
+        "L3": "Optional Papers (AFM/APM/ATX/AAA)",
+        "topCTC": 14,
+        "openings": 15000,
+        "focus": "ACCA Strategic Professional - 4 papers (2 essential + 2 optional). Case-based integrated leadership, advanced IFRS, specialization.",
+        "capstone": "Clear SBL + SBR + 2 optional papers; complete EPSM; achieve ACCA Affiliate status.",
+        "companies": [
+          "Deloitte (Senior)",
+          "EY (Senior)",
+          "PwC (Senior)",
+          "KPMG (Senior)",
+          "HSBC AVP",
+          "Goldman Sachs",
+          "Morgan Stanley",
+          "Amazon Finance",
+          "Microsoft Finance"
+        ],
+        "tools": [
+          "ACCA CBE",
+          "Advanced IFRS",
+          "Strategic frameworks",
+          "Power BI Advanced",
+          "Bloomberg"
+        ],
+        "projects": [
+          {
+            "title": "12-Week Big 4 Industry Internship (Mandatory)",
+            "brief": "Full client engagement at Deloitte / EY / PwC / KPMG India.",
+            "tools": [
+              "Big 4 audit tools",
+              "Excel",
+              "Power BI"
+            ],
+            "outcome": "PPO at Big 4 with â‚¹8-14 LPA offer."
+          }
+        ],
+        "resources": [
+          "bcomPolicy",
+          "accaSrc"
+        ]
+      },
+      {
+        "domain": "US CMA Part 1 (FP&A Track)",
+        "priority": true,
+        "L0": "IMA Student Membership + Entrance",
+        "L1": "External Financial Reporting + Cost Management",
+        "L2": "Planning, Budgeting & Forecasting",
+        "L3": "CMA Part 1 (FP&A) Full Exam Cleared",
+        "topCTC": 9,
+        "openings": 12000,
+        "focus": "CMA Part 1 - Financial Planning, Performance, and Analytics. FP&A, costing, budgeting, internal controls, technology.",
+        "capstone": "Clear CMA Part 1 (FP&A) exam; complete summer internship at GCC FP&A team.",
+        "companies": [
+          "Amazon Finance",
+          "Accenture",
+          "Capgemini",
+          "Genpact",
+          "WNS",
+          "Cognizant Finance",
+          "Infosys BPM",
+          "TCS GCC",
+          "Wipro Finance"
+        ],
+        "tools": [
+          "IMA practice bank",
+          "Becker",
+          "Gleim",
+          "Hock",
+          "Excel Advanced",
+          "Power BI"
+        ],
+        "projects": [
+          {
+            "title": "GCC FP&A Summer Internship + CMA Part 1",
+            "brief": "6-week FP&A internship + Part 1 cleared on first attempt.",
+            "tools": [
+              "IMA materials",
+              "Excel",
+              "Power BI"
+            ],
+            "outcome": "CMA Part 1 + FP&A intern offer at â‚¹6-9 LPA."
+          }
+        ],
+        "resources": [
+          "bcomPolicy",
+          "cmaSrc"
+        ]
+      },
+      {
+        "domain": "US CMA Part 2 (Strategic Finance)",
+        "priority": true,
+        "L0": "Financial Statement Analysis",
+        "L1": "Corporate Finance + Decision Analysis",
+        "L2": "Risk Management + Investment Decisions",
+        "L3": "CMA Part 2 (Strategic Financial Mgmt) Cleared",
+        "topCTC": 14,
+        "openings": 10000,
+        "focus": "CMA Part 2 - Strategic Financial Management. FSA, corporate finance, decision analysis, risk, investment, ethics.",
+        "capstone": "Both CMA parts cleared; 12-week mandatory industry internship at MNC; track 2-year experience.",
+        "companies": [
+          "Microsoft Finance",
+          "Google India Finance",
+          "Apple Finance",
+          "Meta Finance",
+          "Adobe",
+          "Oracle",
+          "Walmart Global Tech",
+          "Target GCC"
+        ],
+        "tools": [
+          "IMA practice",
+          "Bloomberg",
+          "Tableau",
+          "Python for Finance",
+          "Power BI Advanced"
+        ],
+        "projects": [
+          {
+            "title": "Strategic Finance Capstone Case + Both Parts Cleared",
+            "brief": "Full corporate finance case + investment recommendation + 12-week internship.",
+            "tools": [
+              "Excel",
+              "Bloomberg",
+              "Tableau"
+            ],
+            "outcome": "CMA Certified + FP&A role at â‚¹9-14 LPA."
+          }
+        ],
+        "resources": [
+          "bcomPolicy",
+          "cmaSrc"
+        ]
+      },
+      {
+        "domain": "Excel + Power BI + Tally (Common Foundation)",
+        "L0": "MS Office Specialist Excel Expert",
+        "L1": "Tally Prime Professional",
+        "L2": "Power BI Data Analyst (PL-300)",
+        "L3": "Tableau Specialist",
+        "topCTC": 8,
+        "openings": 30000,
+        "focus": "Excel VBA + Power Query, Tally Prime for Indian taxation, Power BI for finance dashboards, Tableau.",
+        "capstone": "Build a full finance dashboard combining Excel data + Power BI visualization + Tally accounting.",
+        "companies": [
+          "All B.Com programmes",
+          "BFSI",
+          "Big 4 (intern roles)",
+          "MNCs",
+          "Consulting Firms"
+        ],
+        "tools": [
+          "Excel VBA",
+          "Tally Prime",
+          "Power BI",
+          "Tableau",
+          "Power Query",
+          "Macros"
+        ],
+        "projects": [
+          {
+            "title": "Finance Dashboard with Excel + Power BI + Tally",
+            "brief": "Multi-source dashboard for management reporting; auto-refresh.",
+            "tools": [
+              "Excel",
+              "Power BI",
+              "Tally"
+            ],
+            "outcome": "Foundation skills for any commerce role."
+          }
+        ],
+        "resources": [
+          "bcomPolicy",
+          "glassFin"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "key": "accaFnd",
+        "spec": "ACCA Applied Knowledge (Year 1)",
+        "role": "Trainee / Intern at Big 4 / CA Firm",
+        "openings": 18000,
+        "ctc": 5,
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG (intern)",
+          "BDO",
+          "Grant Thornton"
+        ],
+        "sources": [
+          "bcomPolicy",
+          "accaSrc"
+        ]
+      },
+      {
+        "key": "accaSkl",
+        "spec": "ACCA Applied Skills (Year 2)",
+        "role": "Big 4 Associate / GCC Banking",
+        "openings": 25000,
+        "ctc": 8,
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG",
+          "HSBC",
+          "Standard Chartered",
+          "Barclays"
+        ],
+        "sources": [
+          "bcomPolicy",
+          "accaSrc"
+        ]
+      },
+      {
+        "key": "accaPro",
+        "spec": "ACCA Strategic Professional (Year 3-4)",
+        "role": "Big 4 Senior / VP Track",
+        "openings": 15000,
+        "ctc": 14,
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG",
+          "Goldman Sachs",
+          "HSBC",
+          "Amazon",
+          "Microsoft"
+        ],
+        "sources": [
+          "bcomPolicy",
+          "accaSrc"
+        ]
+      },
+      {
+        "key": "cma1",
+        "spec": "US CMA Part 1 (FP&A)",
+        "role": "FP&A Analyst / Finance Operations",
+        "openings": 12000,
+        "ctc": 9,
+        "companies": [
+          "Amazon Finance",
+          "Accenture",
+          "Capgemini",
+          "Genpact",
+          "WNS",
+          "TCS GCC"
+        ],
+        "sources": [
+          "bcomPolicy",
+          "cmaSrc"
+        ]
+      },
+      {
+        "key": "cma2",
+        "spec": "US CMA Part 2 (Strategic Finance)",
+        "role": "FP&A Manager / Senior Analyst",
+        "openings": 10000,
+        "ctc": 14,
+        "companies": [
+          "Microsoft",
+          "Google",
+          "Apple",
+          "Meta",
+          "Adobe",
+          "Oracle",
+          "Walmart"
+        ],
+        "sources": [
+          "bcomPolicy",
+          "cmaSrc"
+        ]
+      },
+      {
+        "key": "tools",
+        "spec": "Excel + Power BI + Tally",
+        "role": "Foundation Skill (Common)",
+        "openings": 30000,
+        "ctc": 8,
+        "companies": [
+          "All B.Com Programmes",
+          "BFSI",
+          "MNCs"
+        ],
+        "sources": [
+          "bcomPolicy",
+          "glassFin"
+        ]
+      }
+    ],
+    "tiers": [
+      {
+        "tier": "Premium Â· Big 4 Senior / IB GCC",
+        "ctc": "15 - 30",
+        "roles": [
+          "Big 4 Manager",
+          "Goldman Sachs / Morgan Stanley VP track",
+          "HSBC AVP",
+          "Amazon Senior Finance"
+        ],
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG",
+          "HSBC",
+          "Goldman Sachs",
+          "Morgan Stanley",
+          "Amazon",
+          "Microsoft",
+          "Google"
+        ]
+      },
+      {
+        "tier": "Core Â· Big 4 Associate / GCC",
+        "ctc": "6 - 10",
+        "roles": [
+          "Big 4 Associate (Audit/Tax/Advisory)",
+          "HSBC GCC Analyst",
+          "FP&A Analyst (Amazon/Microsoft)"
+        ],
+        "companies": [
+          "Deloitte",
+          "EY",
+          "PwC",
+          "KPMG",
+          "HSBC",
+          "Standard Chartered",
+          "Barclays",
+          "Amazon",
+          "Accenture"
+        ]
+      },
+      {
+        "tier": "Volume Â· F&A Outsourcing",
+        "ctc": "4 - 6",
+        "roles": [
+          "F&A Associate",
+          "Tax Trainee",
+          "Junior Accountant"
+        ],
+        "companies": [
+          "Genpact",
+          "WNS",
+          "TCS BPS",
+          "Infosys BPM",
+          "Capgemini",
+          "Mid-tier CA Firms"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bsc",
+    "name": "B.Sc Animation & Gaming",
+    "short": "B.Sc Anim",
+    "accent": "#EC4899",
+    "cohort": 60,
+    "faculty": 7,
+    "averageCTC": "5-14",
+    "topCTC": 22,
+    "topCTCLabel": "â‚¹12 - 22 LPA",
+    "tagline": "4-year UG Â· 5 creative domains Â· Autodesk, Unity, Epic Games, Foundry, Adobe certifications Â· DNEG, MPC, Ubisoft, Meta, Razorpay placements.",
+    "domains": [
+      {
+        "domain": "3D Animation & Character Art",
+        "priority": true,
+        "L0": "Adobe Certified Photoshop + ZBrush User",
+        "L1": "Autodesk Certified User Maya",
+        "L2": "Autodesk Maya Certified Professional + ZBrush Pro",
+        "L3": "SideFX Houdini Certified Artist (Character FX)",
+        "topCTC": 18,
+        "openings": 8000,
+        "focus": "Character modeling, rigging, animation pipelines using Maya, ZBrush, Substance Painter, Houdini for AAA studios.",
+        "capstone": "90-second hero character demo reel with full pipeline (model + rig + animate + groom + render).",
+        "companies": [
+          "DNEG (Mumbai/Chennai)",
+          "MPC Bangalore",
+          "Prime Focus",
+          "Technicolor India",
+          "Framestore",
+          "Sony Pictures Imageworks India",
+          "Pixar",
+          "Disney",
+          "Green Gold",
+          "Toonz Media"
+        ],
+        "tools": [
+          "Autodesk Maya",
+          "ZBrush",
+          "Substance Painter",
+          "Arnold",
+          "Mari",
+          "Xgen",
+          "Houdini",
+          "Photoshop"
+        ],
+        "projects": [
+          {
+            "title": "Hero Character 90-sec Demo Reel",
+            "brief": "Full pipeline character: model + UV + texture + rig + animate; ArtStation portfolio.",
+            "tools": [
+              "Maya",
+              "ZBrush",
+              "Substance Painter",
+              "Arnold"
+            ],
+            "outcome": "3D Animator / Character Artist at DNEG / MPC at â‚¹8-14 LPA."
+          },
+          {
+            "title": "Character FX Reel (Cloth + Hair + Muscle)",
+            "brief": "Houdini character FX with cloth simulation + groom + muscle dynamics.",
+            "tools": [
+              "Houdini",
+              "Maya"
+            ],
+            "outcome": "Senior CFX role at DNEG / Pixar at â‚¹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "domain": "Game Development",
+        "priority": true,
+        "L0": "Unity Certified User: Programmer",
+        "L1": "Unity Certified Associate: Game Developer",
+        "L2": "Unity Certified Professional: Programmer",
+        "L3": "Unity Certified Expert + Unreal Advanced Developer",
+        "topCTC": 22,
+        "openings": 12000,
+        "focus": "Unity, Unreal Engine, C#, C++, Blueprints, multiplayer, mobile, console, PC game development.",
+        "capstone": "Ship a polished playable game on Steam / Play Store / itch.io with 3+ minutes gameplay + trailer.",
+        "companies": [
+          "Ubisoft India",
+          "EA Hyderabad",
+          "Rockstar India",
+          "Zynga",
+          "Gameloft",
+          "Dream11",
+          "MPL",
+          "Nazara",
+          "JetSynthesys",
+          "Niantic",
+          "Epic Games (remote)",
+          "King",
+          "Microsoft Game Studios"
+        ],
+        "tools": [
+          "Unity",
+          "Unreal Engine",
+          "C#",
+          "C++",
+          "Visual Studio",
+          "Git",
+          "Perforce",
+          "Blender"
+        ],
+        "projects": [
+          {
+            "title": "Polished Playable Game Shipped on Steam / Play Store",
+            "brief": "Complete game with AI, save system, UI, audio, VFX; published with trailer.",
+            "tools": [
+              "Unity",
+              "C#",
+              "Blender"
+            ],
+            "outcome": "Game Developer / Designer at Ubisoft / Dream11 at â‚¹10-16 LPA."
+          },
+          {
+            "title": "Multiplayer Title with Netcode",
+            "brief": "Polished multiplayer game with netcode; portfolio of 3+ titles.",
+            "tools": [
+              "Unity DOTS",
+              "Unreal C++"
+            ],
+            "outcome": "Senior Game Programmer at Rockstar / Niantic at â‚¹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "domain": "VFX & Compositing",
+        "L0": "Adobe Certified After Effects + Premiere",
+        "L1": "Foundry Nuke Certified User",
+        "L2": "Foundry Nuke Compositor + SideFX Houdini Artist FX",
+        "L3": "Foundry Nuke Master + Houdini Effects TD",
+        "topCTC": 22,
+        "openings": 7000,
+        "focus": "Nuke, Houdini, After Effects for film, TV, OTT VFX. Compositing, FX, lighting, color grading.",
+        "capstone": "90-second VFX breakdown reel with hero shot CG integration + particles + color grade.",
+        "companies": [
+          "DNEG India",
+          "MPC Bangalore",
+          "Prime Focus",
+          "Technicolor",
+          "Framestore Mumbai",
+          "Weta FX India",
+          "Red Chillies",
+          "Makuta VFX",
+          "Rising Sun Pictures",
+          "ILM partners"
+        ],
+        "tools": [
+          "Foundry Nuke",
+          "SideFX Houdini",
+          "After Effects",
+          "DaVinci Resolve",
+          "Mari",
+          "Mocha"
+        ],
+        "projects": [
+          {
+            "title": "90-Sec VFX Breakdown Reel with Hero Shot",
+            "brief": "CG integration + rotoscoping + particle FX + color grade; breakdown PDF.",
+            "tools": [
+              "Nuke",
+              "Houdini",
+              "AE"
+            ],
+            "outcome": "VFX Artist / Compositor at DNEG / MPC at â‚¹6-14 LPA."
+          },
+          {
+            "title": "Deep-Pass Hero Composite + Houdini FX TD",
+            "brief": "Studio-grade hero shot with deep compositing + advanced FX simulation.",
+            "tools": [
+              "Nuke Deep",
+              "Houdini VEX"
+            ],
+            "outcome": "Senior FX TD at DNEG / Weta at â‚¹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "domain": "Motion Graphics",
+        "L0": "Adobe Certified Illustrator + Photoshop",
+        "L1": "Adobe Certified After Effects + Premiere",
+        "L2": "Maxon Cinema 4D Certified User",
+        "L3": "Adobe Certified Expert AE + C4D Professional",
+        "topCTC": 14,
+        "openings": 15000,
+        "focus": "After Effects, Cinema 4D, kinetic typography, broadcast graphics for product / agency / OTT.",
+        "capstone": "60-second motion reel with logo animation + kinetic typography + 3D motion + broadcast package.",
+        "companies": [
+          "Dentsu",
+          "Ogilvy",
+          "Leo Burnett",
+          "Hotstar",
+          "Netflix India",
+          "Amazon Prime",
+          "Disney+ Hotstar",
+          "Razorpay",
+          "Swiggy",
+          "Google India creative"
+        ],
+        "tools": [
+          "After Effects",
+          "Cinema 4D",
+          "Illustrator",
+          "Premiere",
+          "Lottie",
+          "Redshift",
+          "Notch"
+        ],
+        "projects": [
+          {
+            "title": "60-Sec Motion Graphics Reel",
+            "brief": "Logo + kinetic typography + 3D motion + broadcast graphics; Vimeo portfolio.",
+            "tools": [
+              "AE",
+              "C4D",
+              "Illustrator"
+            ],
+            "outcome": "Motion Graphics Designer at Dentsu / Hotstar at â‚¹5-10 LPA."
+          },
+          {
+            "title": "Broadcast TV Package + 3D Pipeline",
+            "brief": "Complete broadcast package with C4D + AE + procedural Houdini elements.",
+            "tools": [
+              "C4D",
+              "AE",
+              "Houdini"
+            ],
+            "outcome": "Senior Motion Designer at Netflix / Amazon at â‚¹10-16 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "domain": "AR/VR Development",
+        "L0": "Unity Certified User: VR Developer + Meta Spark Creator",
+        "L1": "Unity Certified Associate (VR) + Meta Spark Developer",
+        "L2": "Unity Certified Professional VR + Google ARCore Pro",
+        "L3": "Unity Expert XR + Meta Quest Advanced Developer",
+        "topCTC": 20,
+        "openings": 6000,
+        "focus": "Unity XR, Unreal VR, ARKit, ARCore, Meta Spark, Vision Pro for immersive gaming, enterprise XR, education.",
+        "capstone": "Ship a published immersive XR experience on Meta Quest Store / App Store with hand tracking + spatial UI.",
+        "companies": [
+          "Meta Reality Labs India",
+          "Google AR India",
+          "Apple Vision Pro partners",
+          "Niantic India",
+          "NVIDIA Omniverse",
+          "Microsoft HoloLens India",
+          "Samsung Research",
+          "Qualcomm XR"
+        ],
+        "tools": [
+          "Unity XR",
+          "Unreal VR",
+          "ARKit",
+          "ARCore",
+          "Meta Spark",
+          "OpenXR",
+          "Lens Studio"
+        ],
+        "projects": [
+          {
+            "title": "Published XR App on Meta Quest / App Store",
+            "brief": "Full interaction loop + spatial UI + store listing + user testing report.",
+            "tools": [
+              "Unity XR",
+              "OpenXR",
+              "Quest 3"
+            ],
+            "outcome": "AR/VR Developer at Tata Elxsi / HCL XR at â‚¹5-9 LPA."
+          },
+          {
+            "title": "Hand-Tracking VR Experience for Enterprise",
+            "brief": "Multi-platform AR + hand tracking + spatial computing demo.",
+            "tools": [
+              "Unity Pro",
+              "Lens Studio",
+              "HoloLens"
+            ],
+            "outcome": "Senior XR Developer at Meta / NVIDIA at â‚¹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "key": "anim3d",
+        "spec": "3D Animation & Character Art",
+        "role": "3D Animator / Character Artist / Rigger",
+        "openings": 8000,
+        "ctc": 18,
+        "companies": [
+          "DNEG",
+          "MPC",
+          "Prime Focus",
+          "Framestore",
+          "Sony Pictures Imageworks",
+          "Pixar",
+          "Disney"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "gamedev",
+        "spec": "Game Development",
+        "role": "Game Developer / Game Designer / Gameplay Programmer",
+        "openings": 12000,
+        "ctc": 22,
+        "companies": [
+          "Ubisoft",
+          "EA",
+          "Rockstar",
+          "Zynga",
+          "Dream11",
+          "Nazara",
+          "Niantic",
+          "Epic Games"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "vfx",
+        "spec": "VFX & Compositing",
+        "role": "VFX Artist / Compositor / FX Artist",
+        "openings": 7000,
+        "ctc": 22,
+        "companies": [
+          "DNEG",
+          "MPC",
+          "Prime Focus",
+          "Framestore",
+          "Weta FX",
+          "Red Chillies"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "motion",
+        "spec": "Motion Graphics",
+        "role": "Motion Graphics Designer / Broadcast Designer",
+        "openings": 15000,
+        "ctc": 14,
+        "companies": [
+          "Dentsu",
+          "Ogilvy",
+          "Hotstar",
+          "Netflix",
+          "Amazon Prime",
+          "Razorpay"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "arvr",
+        "spec": "AR/VR Development",
+        "role": "AR/VR Developer / XR Engineer",
+        "openings": 6000,
+        "ctc": 20,
+        "companies": [
+          "Meta Reality Labs",
+          "Google AR",
+          "Apple Vision Pro",
+          "Niantic",
+          "NVIDIA",
+          "Microsoft HoloLens"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      }
+    ],
+    "tiers": [
+      {
+        "tier": "Premium Â· Top Studios & Tech",
+        "ctc": "14 - 22",
+        "roles": [
+          "Senior CFX TD",
+          "Game Programmer (AAA)",
+          "VFX Lead",
+          "XR Senior Developer"
+        ],
+        "companies": [
+          "DNEG",
+          "MPC",
+          "Pixar",
+          "Disney",
+          "Rockstar",
+          "Niantic",
+          "Meta Reality Labs",
+          "NVIDIA",
+          "Apple Vision Pro"
+        ]
+      },
+      {
+        "tier": "Core Â· Domestic Studios & Agencies",
+        "ctc": "6 - 14",
+        "roles": [
+          "3D Animator",
+          "Game Developer",
+          "VFX Artist",
+          "Motion Designer"
+        ],
+        "companies": [
+          "Prime Focus",
+          "Ubisoft India",
+          "Hotstar",
+          "Razorpay",
+          "Dentsu",
+          "Tata Elxsi",
+          "Dream11",
+          "Netflix India"
+        ]
+      },
+      {
+        "tier": "Volume Â· Junior Studio & Freelance",
+        "ctc": "3 - 5",
+        "roles": [
+          "Junior 3D Artist",
+          "QA Tester",
+          "Junior Motion Designer",
+          "Animation Trainee"
+        ],
+        "companies": [
+          "Green Gold",
+          "Toonz Media",
+          "DQ Entertainment",
+          "Reliance Animation",
+          "Local Studios",
+          "Freelance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bballb",
+    "name": "BBA-LLB (Integrated Law)",
+    "short": "BBA-LLB",
+    "accent": "#8B1E3F",
+    "cohort": 120,
+    "faculty": 7,
+    "averageCTC": "6-15",
+    "topCTC": 25,
+    "topCTCLabel": "â‚¹12â€“25 LPA Â· top performer policy range",
+    "salarySourceDate": "Policy book Â· March 2026",
+    "openingsAvailable": false,
+    "tagline": "Five-year integrated law pathway Â· six skill clusters Â· corporate law, IPR, cyber privacy, ADR, tax compliance and LegalTech, with salary bands and hiring sectors from the supplied policy book.",
+    "domains": [
+      {
+        "domain": "Corporate & Commercial Law",
+        "priority": true,
+        "L0": "Legal and business foundations",
+        "L1": "Company Secretary (CS) Foundation",
+        "L2": "CS / corporate law specialisation",
+        "L3": "Corporate law practice readiness",
+        "topCTC": 18,
+        "openings": null,
+        "focus": "Company law, corporate governance, mergers and acquisitions, SEBI compliance and commercial contracts.",
+        "capstone": "Draft a corporate compliance and governance pack for a simulated company transaction.",
+        "companies": [
+          "AZB & Partners",
+          "Cyril Amarchand Mangaldas",
+          "Trilegal",
+          "Law Firms",
+          "Corporate Legal Departments"
+        ],
+        "tools": [
+          "Companies Act",
+          "SEBI",
+          "M&A",
+          "Contract drafting",
+          "Legal research"
+        ],
+        "projects": [
+          {
+            "title": "Corporate compliance and M&A case portfolio",
+            "brief": "Draft a corporate compliance and governance pack for a simulated company transaction.",
+            "tools": [
+              "Companies Act",
+              "SEBI",
+              "M&A"
+            ],
+            "outcome": "Suggested portfolio evidence for Corporate Lawyer / Legal Counsel."
+          }
+        ],
+        "resources": [
+          "bbaLlbPolicy"
+        ],
+        "certifications": [
+          "Company Secretary (CS) Foundation Â· ICSI Â· â‚¹15,000 Â· â‚¹6â€“15 LPA",
+          "Patent Agent Examination Â· Indian Patent Office Â· â‚¹10,000 Â· â‚¹6â€“18 LPA",
+          "WIPO IP Certification Â· WIPO Â· free Â· â‚¹6â€“16 LPA"
+        ],
+        "role": "Corporate Lawyer / Legal Counsel",
+        "startLPA": 6,
+        "studentTarget": 30
+      },
+      {
+        "domain": "Intellectual Property Rights",
+        "priority": false,
+        "L0": "IP law foundations",
+        "L1": "WIPO IP Certification",
+        "L2": "Patent Agent Examination",
+        "L3": "IP portfolio practice",
+        "topCTC": 18,
+        "openings": null,
+        "focus": "Patent, trademark and copyright practice aligned to innovation, technology transfer and IP portfolio work.",
+        "capstone": "Prepare a patentability search, claim outline and trademark clearance brief using a public case.",
+        "companies": [
+          "IP Law Firms",
+          "MNC Legal Departments",
+          "WIPO",
+          "IP Consultancies"
+        ],
+        "tools": [
+          "Patent law",
+          "Trademark search",
+          "Copyright",
+          "WIPO resources",
+          "Legal databases"
+        ],
+        "projects": [
+          {
+            "title": "Patent search and trademark clearance portfolio",
+            "brief": "Prepare a patentability search, claim outline and trademark clearance brief using a public case.",
+            "tools": [
+              "Patent law",
+              "Trademark search",
+              "Copyright"
+            ],
+            "outcome": "Suggested portfolio evidence for IPR Lawyer / Patent Attorney."
+          }
+        ],
+        "resources": [
+          "bbaLlbPolicy"
+        ],
+        "certifications": [
+          "Patent Agent Examination Â· Indian Patent Office Â· â‚¹10,000 Â· â‚¹6â€“18 LPA",
+          "WIPO IP Certification Â· WIPO Â· free Â· â‚¹6â€“16 LPA"
+        ],
+        "role": "IPR Lawyer / Patent Attorney",
+        "startLPA": 6,
+        "studentTarget": 20
+      },
+      {
+        "domain": "Cyber Law & Data Privacy",
+        "priority": true,
+        "L0": "Cyber law foundations",
+        "L1": "Cyber Law Certification Â· ASCL",
+        "L2": "CIPP Â· IAPP",
+        "L3": "Privacy counsel practice",
+        "topCTC": 20,
+        "openings": null,
+        "focus": "IT Act, Indiaâ€™s DPDP framework, GDPR concepts, incident response, privacy governance and cybercrime matters.",
+        "capstone": "Create a data-protection impact assessment and incident-response legal playbook for a sample service.",
+        "companies": [
+          "IT Companies",
+          "Law Firms",
+          "Cybersecurity Firms",
+          "Big 4 Legal Practices"
+        ],
+        "tools": [
+          "DPDP Act",
+          "GDPR concepts",
+          "IT Act",
+          "Privacy impact assessment",
+          "Cyber law"
+        ],
+        "projects": [
+          {
+            "title": "Privacy impact assessment and cyber incident brief",
+            "brief": "Create a data-protection impact assessment and incident-response legal playbook for a sample service.",
+            "tools": [
+              "DPDP Act",
+              "GDPR concepts",
+              "IT Act"
+            ],
+            "outcome": "Suggested portfolio evidence for Cyber Lawyer / Privacy Counsel."
+          }
+        ],
+        "resources": [
+          "bbaLlbPolicy"
+        ],
+        "certifications": [
+          "Certified Data Privacy Professional (CIPP) Â· IAPP Â· â‚¹40,000 Â· â‚¹8â€“20 LPA",
+          "Cyber Law Certification Â· Asian School of Cyber Laws Â· â‚¹20,000 Â· â‚¹6â€“14 LPA"
+        ],
+        "role": "Cyber Lawyer / Privacy Counsel",
+        "startLPA": 8,
+        "studentTarget": 20
+      },
+      {
+        "domain": "ADR & Arbitration",
+        "priority": false,
+        "L0": "ADR and mediation foundations",
+        "L1": "ADR Practitioner Â· ICADR / CIArb",
+        "L2": "Arbitration procedure",
+        "L3": "Dispute-resolution practice",
+        "topCTC": 16,
+        "openings": null,
+        "focus": "Arbitration, mediation, negotiation, dispute resolution procedure and client representation.",
+        "capstone": "Prepare a dispute-resolution strategy and conduct a recorded mock mediation or arbitration.",
+        "companies": [
+          "Arbitration Centres",
+          "Law Firms",
+          "Corporate Dispute Teams"
+        ],
+        "tools": [
+          "Arbitration Act",
+          "Mediation",
+          "Negotiation",
+          "Case management",
+          "Moot court"
+        ],
+        "projects": [
+          {
+            "title": "Mediation simulation and arbitration case file",
+            "brief": "Prepare a dispute-resolution strategy and conduct a recorded mock mediation or arbitration.",
+            "tools": [
+              "Arbitration Act",
+              "Mediation",
+              "Negotiation"
+            ],
+            "outcome": "Suggested portfolio evidence for Arbitration Lawyer / Mediator."
+          }
+        ],
+        "resources": [
+          "bbaLlbPolicy"
+        ],
+        "certifications": [
+          "ADR Practitioner Certification Â· ICADR / CIArb Â· â‚¹25,000 Â· â‚¹6â€“16 LPA"
+        ],
+        "role": "Arbitration Lawyer / Mediator",
+        "startLPA": 6,
+        "studentTarget": 15
+      },
+      {
+        "domain": "Taxation & Compliance",
+        "priority": false,
+        "L0": "Tax and compliance foundations",
+        "L1": "GST Practitioner Certificate",
+        "L2": "Corporate Compliance Certificate",
+        "L3": "Tax practice and filing readiness",
+        "topCTC": 14,
+        "openings": null,
+        "focus": "GST, income tax, corporate tax, filings, company-secretarial compliance and regulatory workflows.",
+        "capstone": "Build a GST and corporate-compliance calendar with sample filing and audit-trail documentation.",
+        "companies": [
+          "CA Firms",
+          "Tax Consultancies",
+          "Big 4",
+          "Corporate Compliance Departments"
+        ],
+        "tools": [
+          "GST",
+          "Income Tax",
+          "Corporate Tax",
+          "ICSI",
+          "Compliance calendar"
+        ],
+        "projects": [
+          {
+            "title": "GST compliance calendar and filing simulation",
+            "brief": "Build a GST and corporate-compliance calendar with sample filing and audit-trail documentation.",
+            "tools": [
+              "GST",
+              "Income Tax",
+              "Corporate Tax"
+            ],
+            "outcome": "Suggested portfolio evidence for Tax Consultant / Compliance Officer."
+          }
+        ],
+        "resources": [
+          "bbaLlbPolicy"
+        ],
+        "certifications": [
+          "GST Practitioner Certificate Â· GSTN / ICAI Â· â‚¹10,000 Â· â‚¹5â€“12 LPA",
+          "Corporate Compliance Certificate Â· ICSI Â· â‚¹15,000 Â· â‚¹6â€“14 LPA"
+        ],
+        "role": "Tax Consultant / Compliance Officer",
+        "startLPA": 5,
+        "studentTarget": 20
+      },
+      {
+        "domain": "Legal Technology",
+        "priority": true,
+        "L0": "Legal research and technology foundations",
+        "L1": "LegalTech Certification",
+        "L2": "AI contract review and e-discovery",
+        "L3": "Legal operations analytics",
+        "topCTC": 18,
+        "openings": null,
+        "focus": "AI-assisted contract review, e-discovery, legal analytics, document automation and responsible legal operations.",
+        "capstone": "Prototype a contract review workflow with human review checkpoints and an audit log.",
+        "companies": [
+          "LegalTech Startups",
+          "Kira",
+          "Luminance",
+          "Law Firms",
+          "Legal Analytics Teams"
+        ],
+        "tools": [
+          "AI contract review",
+          "E-discovery",
+          "Legal analytics",
+          "Document automation",
+          "Responsible AI"
+        ],
+        "projects": [
+          {
+            "title": "Human-reviewed contract analysis workflow",
+            "brief": "Prototype a contract review workflow with human review checkpoints and an audit log.",
+            "tools": [
+              "AI contract review",
+              "E-discovery",
+              "Legal analytics"
+            ],
+            "outcome": "Suggested portfolio evidence for LegalTech Specialist / Legal Analyst (AI)."
+          }
+        ],
+        "resources": [
+          "bbaLlbPolicy"
+        ],
+        "certifications": [
+          "LegalTech Certification Â· Various / Stanford Â· â‚¹20,000 Â· â‚¹6â€“16 LPA",
+          "Legal Analyst (AI) career band Â· â‚¹8â€“18 LPA Â· policy role estimate"
+        ],
+        "role": "LegalTech Specialist / Legal Analyst (AI)",
+        "startLPA": 6,
+        "studentTarget": 15
+      }
+    ],
+    "matrix": [
+      {
+        "key": "policy0",
+        "spec": "Corporate & Commercial Law",
+        "role": "Corporate Lawyer / Legal Counsel",
+        "openings": null,
+        "ctc": 18,
+        "companies": [
+          "AZB & Partners",
+          "Cyril Amarchand Mangaldas",
+          "Trilegal",
+          "Law Firms",
+          "Corporate Legal Departments"
+        ],
+        "sources": [
+          "bbaLlbPolicy"
+        ]
+      },
+      {
+        "key": "policy1",
+        "spec": "Intellectual Property Rights",
+        "role": "IPR Lawyer / Patent Attorney",
+        "openings": null,
+        "ctc": 18,
+        "companies": [
+          "IP Law Firms",
+          "MNC Legal Departments",
+          "WIPO",
+          "IP Consultancies"
+        ],
+        "sources": [
+          "bbaLlbPolicy"
+        ]
+      },
+      {
+        "key": "policy2",
+        "spec": "Cyber Law & Data Privacy",
+        "role": "Cyber Lawyer / Privacy Counsel",
+        "openings": null,
+        "ctc": 20,
+        "companies": [
+          "IT Companies",
+          "Law Firms",
+          "Cybersecurity Firms",
+          "Big 4 Legal Practices"
+        ],
+        "sources": [
+          "bbaLlbPolicy"
+        ]
+      },
+      {
+        "key": "policy3",
+        "spec": "ADR & Arbitration",
+        "role": "Arbitration Lawyer / Mediator",
+        "openings": null,
+        "ctc": 16,
+        "companies": [
+          "Arbitration Centres",
+          "Law Firms",
+          "Corporate Dispute Teams"
+        ],
+        "sources": [
+          "bbaLlbPolicy"
+        ]
+      },
+      {
+        "key": "policy4",
+        "spec": "Taxation & Compliance",
+        "role": "Tax Consultant / Compliance Officer",
+        "openings": null,
+        "ctc": 14,
+        "companies": [
+          "CA Firms",
+          "Tax Consultancies",
+          "Big 4",
+          "Corporate Compliance Departments"
+        ],
+        "sources": [
+          "bbaLlbPolicy"
+        ]
+      },
+      {
+        "key": "policy5",
+        "spec": "Legal Technology",
+        "role": "LegalTech Specialist / Legal Analyst (AI)",
+        "openings": null,
+        "ctc": 18,
+        "companies": [
+          "LegalTech Startups",
+          "Kira",
+          "Luminance",
+          "Law Firms",
+          "Legal Analytics Teams"
+        ],
+        "sources": [
+          "bbaLlbPolicy"
+        ]
+      }
+    ],
+    "policyNote": null,
+    "tiers": [
+      {
+        "tier": "Premium Â· Top performers",
+        "ctc": "12 - 25",
+        "roles": [
+          "Cyber Lawyer / Privacy Counsel",
+          "Corporate Lawyer",
+          "IPR / Patent Attorney",
+          "Legal Analyst (AI)"
+        ],
+        "companies": [
+          "AZB & Partners",
+          "Cyril Amarchand Mangaldas",
+          "Trilegal",
+          "IT Companies",
+          "Big 4 Legal",
+          "Kira",
+          "Luminance"
+        ]
+      },
+      {
+        "tier": "Core Â· Certified pathways",
+        "ctc": "6 - 15",
+        "roles": [
+          "Corporate Legal Counsel",
+          "Privacy Associate",
+          "Arbitration Lawyer",
+          "LegalTech Specialist"
+        ],
+        "companies": [
+          "Law Firms",
+          "Corporate Legal Departments",
+          "Arbitration Centres",
+          "LegalTech Startups"
+        ]
+      },
+      {
+        "tier": "Entry Â· Early career range",
+        "ctc": "3 - 6",
+        "roles": [
+          "Legal Associate",
+          "Tax Trainee",
+          "Compliance Assistant"
+        ],
+        "companies": [
+          "Law Firms",
+          "CA / CS Firms",
+          "Tax Consultancies",
+          "Corporate Compliance Teams"
+        ]
+      }
+    ],
+    "policyYears": [
+      {
+        "label": "Years 1â€“2 Â· Foundation",
+        "focus": "Build the combined business and law base.",
+        "items": [
+          "Constitutional, contract and tort law",
+          "Business economics, accounting and management",
+          "Legal research, writing and moot court",
+          "Company law and ethics introduction"
+        ]
+      },
+      {
+        "label": "Year 3 Â· Core practice",
+        "focus": "Move into core legal study and field exposure.",
+        "items": [
+          "Company, partnership and labour law",
+          "Civil procedure and criminal law",
+          "IP law and taxation electives",
+          "Legal internship with law firms"
+        ]
+      },
+      {
+        "label": "Year 4 Â· Specialization",
+        "focus": "Choose a specialist track and complete core credentials.",
+        "items": [
+          "CS Foundation / WIPO IP",
+          "Cyber law / CIPP privacy",
+          "ADR Practitioner certification",
+          "GST / corporate compliance",
+          "Patent Agent exam preparation"
+        ]
+      },
+      {
+        "label": "Year 5 Â· Practice readiness",
+        "focus": "Apply specialist skills and prepare for career entry.",
+        "items": [
+          "LegalTech certification",
+          "Advanced moot court and client counselling",
+          "Corporate law firm internship",
+          "Placement preparation and bar readiness"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agri",
+    "name": "B.Sc Agriculture Science",
+    "short": "B.Sc Agri",
+    "accent": "#16805B",
+    "cohort": 120,
+    "faculty": 12,
+    "averageCTC": "6-13",
+    "topCTC": 18,
+    "topCTCLabel": "â‚¹14â€“18 LPA Â· highest mapped certification band",
+    "salarySourceDate": "Certifications Addendum V2 Â· March 2026",
+    "openingsAvailable": false,
+    "tagline": "Six specialization tracks Â· industry-recognized credentials across precision agriculture, biotechnology, food quality, agribusiness, GIS and sustainable farming.",
+    "domains": [
+      {
+        "domain": "Precision Agriculture & Smart Farming",
+        "priority": true,
+        "L0": "Agriculture technology foundations",
+        "L1": "DGCA Remote Pilot Certificate",
+        "L2": "Trimble Ag Software Certified Professional",
+        "L3": "John Deere Precision Ag Specialist / Climate FieldView Advisor",
+        "topCTC": 14,
+        "openings": null,
+        "focus": "Remote sensing, agricultural drones, precision field operations and farm-management software.",
+        "capstone": "Create a precision-farming field plan using mapped observations, imagery and a decision-support report.",
+        "companies": [
+          "Garuda Aerospace",
+          "IoTechWorld",
+          "Marut Drones",
+          "Trimble Agriculture",
+          "John Deere India",
+          "CNH Industrial",
+          "Bayer",
+          "Corteva",
+          "Syngenta"
+        ],
+        "tools": [
+          "DGCA RPAS",
+          "Agricultural drones",
+          "Trimble Ag Software",
+          "John Deere tools",
+          "Climate FieldView"
+        ],
+        "projects": [
+          {
+            "title": "Precision farm mapping and drone operations plan",
+            "brief": "Create a precision-farming field plan using mapped observations, imagery and a decision-support report.",
+            "tools": [
+              "DGCA RPAS",
+              "Agricultural drones",
+              "Trimble Ag Software"
+            ],
+            "outcome": "Suggested portfolio evidence for Precision Agri Engineer / Farm Tech Specialist / Agri-Drone Pilot."
+          }
+        ],
+        "resources": [
+          "agriAddendum"
+        ],
+        "certifications": [
+          "DGCA Remote Pilot Certificate Â· DGCA Â· â‚¹65,000 Â· â‚¹5â€“12 LPA",
+          "DJI Enterprise Agriculture Drone Certification Â· DJI Â· â‚¹45,000 Â· â‚¹5â€“11 LPA",
+          "Trimble Ag Software Certified Professional Â· Trimble Â· â‚¹55,000 Â· â‚¹6â€“13 LPA",
+          "John Deere Precision Ag Specialist Â· John Deere University Â· â‚¹70,000 Â· â‚¹7â€“14 LPA",
+          "Climate FieldView Certified Advisor Â· Bayer Â· â‚¹40,000 Â· â‚¹6â€“12 LPA"
+        ],
+        "role": "Precision Agri Engineer / Farm Tech Specialist / Agri-Drone Pilot",
+        "startLPA": 5,
+        "studentTarget": 25
+      },
+      {
+        "domain": "Agricultural Biotechnology",
+        "priority": false,
+        "L0": "Plant science foundations",
+        "L1": "ASCB Certified Plant Cell Biologist",
+        "L2": "CSP Certified Seed Professional",
+        "L3": "ISTA Seed Analyst / OECD Seed Scheme",
+        "topCTC": 13,
+        "openings": null,
+        "focus": "Plant cell biology, seed quality, plant breeding, tissue culture and biotechnology research pathways.",
+        "capstone": "Document a seed-quality or plant-cell study with methods, quality controls and findings.",
+        "companies": [
+          "Syngenta",
+          "Corteva",
+          "Bayer CropScience",
+          "Mahyco",
+          "Advanta Seeds",
+          "Kaveri Seeds",
+          "ISTA-accredited labs",
+          "National Seed Corporation"
+        ],
+        "tools": [
+          "Plant cell biology",
+          "Seed testing",
+          "Tissue culture",
+          "Biotechnology research",
+          "OECD seed standards"
+        ],
+        "projects": [
+          {
+            "title": "Seed quality and plant biotechnology portfolio",
+            "brief": "Document a seed-quality or plant-cell study with methods, quality controls and findings.",
+            "tools": [
+              "Plant cell biology",
+              "Seed testing",
+              "Tissue culture"
+            ],
+            "outcome": "Suggested portfolio evidence for Agri Biotech Scientist / Plant Breeder / Tissue Culture Specialist."
+          }
+        ],
+        "resources": [
+          "agriAddendum"
+        ],
+        "certifications": [
+          "ASCB Certified Plant Cell Biologist Â· ASCB Â· â‚¹55,000 Â· â‚¹5â€“11 LPA",
+          "CSP Certified Seed Professional Â· SCST Â· â‚¹60,000 Â· â‚¹6â€“12 LPA",
+          "ISTA Seed Analyst Certification Â· ISTA Â· â‚¹75,000 Â· â‚¹6â€“13 LPA",
+          "OECD Seed Scheme Certified Technologist Â· OECD Â· â‚¹50,000 Â· â‚¹5â€“12 LPA",
+          "ABRCMS Certified Biotechnology Researcher Â· ASM Â· â‚¹45,000 Â· â‚¹5â€“12 LPA"
+        ],
+        "role": "Agri Biotech Scientist / Plant Breeder / Tissue Culture Specialist",
+        "startLPA": 5,
+        "studentTarget": 20
+      },
+      {
+        "domain": "Food Science & Quality Assurance",
+        "priority": true,
+        "L0": "Food safety foundations",
+        "L1": "FSSAI Food Safety Supervisor (Advanced)",
+        "L2": "HACCP Level 3",
+        "L3": "SQF Practitioner / IFST Certified Food Scientist",
+        "topCTC": 15,
+        "openings": null,
+        "focus": "Food safety systems, quality assurance, HACCP, GFSI-aligned standards and export-oriented food operations.",
+        "capstone": "Build a hazard analysis, audit checklist and corrective-action plan for a sample food production line.",
+        "companies": [
+          "ITC Foods",
+          "Britannia",
+          "Parle",
+          "Amul",
+          "Mother Dairy",
+          "NestlÃ©",
+          "Unilever",
+          "PepsiCo",
+          "Coca-Cola"
+        ],
+        "tools": [
+          "FSSAI standards",
+          "HACCP",
+          "SQF",
+          "Quality assurance",
+          "Food auditing"
+        ],
+        "projects": [
+          {
+            "title": "Food safety audit and HACCP plan",
+            "brief": "Build a hazard analysis, audit checklist and corrective-action plan for a sample food production line.",
+            "tools": [
+              "FSSAI standards",
+              "HACCP",
+              "SQF"
+            ],
+            "outcome": "Suggested portfolio evidence for Food Technologist / QA Analyst / Food Safety Auditor."
+          }
+        ],
+        "resources": [
+          "agriAddendum"
+        ],
+        "certifications": [
+          "FSSAI Food Safety Supervisor (Advanced) Â· FSSAI Â· â‚¹12,000 Â· â‚¹4â€“8 LPA",
+          "HACCP Level 3 Â· SGS / Bureau Veritas / TÃœV SÃœD Â· â‚¹28,000 Â· â‚¹5â€“12 LPA",
+          "SQF Practitioner Â· Safe Quality Food Institute Â· â‚¹50,000 Â· â‚¹6â€“13 LPA",
+          "IFST Certified Food Scientist Â· IFST Â· â‚¹60,000 Â· â‚¹7â€“15 LPA"
+        ],
+        "role": "Food Technologist / QA Analyst / Food Safety Auditor",
+        "startLPA": 4,
+        "studentTarget": 25
+      },
+      {
+        "domain": "Agribusiness & Supply Chain",
+        "priority": true,
+        "L0": "Agribusiness foundations",
+        "L1": "MANAGE Certified Agribusiness Manager",
+        "L2": "APICS CSCP / CPIM",
+        "L3": "CAIA Commodities Track (optional)",
+        "topCTC": 18,
+        "openings": null,
+        "focus": "Agribusiness operations, commodity markets, procurement, planning, inventory and agricultural supply chains.",
+        "capstone": "Map a crop-to-market supply chain and quantify procurement, logistics and inventory decisions.",
+        "companies": [
+          "ITC Agri",
+          "Mahindra Agri",
+          "Reliance Retail Agri",
+          "Cargill",
+          "ADM",
+          "Olam",
+          "Bunge",
+          "Louis Dreyfus",
+          "NestlÃ© Supply Chain"
+        ],
+        "tools": [
+          "MANAGE CAM",
+          "APICS CSCP",
+          "APICS CPIM",
+          "Commodity markets",
+          "Supply chain planning"
+        ],
+        "projects": [
+          {
+            "title": "Agricultural supply-chain case and operations plan",
+            "brief": "Map a crop-to-market supply chain and quantify procurement, logistics and inventory decisions.",
+            "tools": [
+              "MANAGE CAM",
+              "APICS CSCP",
+              "APICS CPIM"
+            ],
+            "outcome": "Suggested portfolio evidence for Agribusiness Manager / Agri Consultant / Supply Chain Manager."
+          }
+        ],
+        "resources": [
+          "agriAddendum"
+        ],
+        "certifications": [
+          "MANAGE Certified Agribusiness Manager (CAM) Â· MANAGE Â· â‚¹45,000 Â· â‚¹6â€“13 LPA",
+          "CSCP Certified Supply Chain Professional Â· APICS / ASCM Â· â‚¹95,000 Â· â‚¹7â€“15 LPA",
+          "CPIM Â· APICS / ASCM Â· â‚¹85,000 Â· â‚¹6â€“14 LPA",
+          "CAIA Commodities Track Â· CAIA Association Â· â‚¹1,80,000 Â· â‚¹9â€“18 LPA"
+        ],
+        "role": "Agribusiness Manager / Agri Consultant / Supply Chain Manager",
+        "startLPA": 6,
+        "studentTarget": 20
+      },
+      {
+        "domain": "Soil, Water & GIS Management",
+        "priority": false,
+        "L0": "Soil and spatial science foundations",
+        "L1": "CCA Certified Crop Adviser / Esri ArcGIS",
+        "L2": "CPSS / Esri Professional Associate",
+        "L3": "Trimble Agricultural Surveyor (optional)",
+        "topCTC": 14,
+        "openings": null,
+        "focus": "Soil science, crop advisory, water resource management, GIS and precision irrigation.",
+        "capstone": "Develop a GIS-based soil and water assessment with a field sampling and management recommendation.",
+        "companies": [
+          "ICAR labs",
+          "Syngenta",
+          "Bayer CropScience",
+          "Corteva",
+          "Nutrien",
+          "FMC",
+          "Esri India",
+          "RMSI",
+          "NRSC partners"
+        ],
+        "tools": [
+          "ArcGIS",
+          "GIS",
+          "Soil testing",
+          "Crop advisory",
+          "Precision irrigation"
+        ],
+        "projects": [
+          {
+            "title": "GIS soil-water assessment and recommendation map",
+            "brief": "Develop a GIS-based soil and water assessment with a field sampling and management recommendation.",
+            "tools": [
+              "ArcGIS",
+              "GIS",
+              "Soil testing"
+            ],
+            "outcome": "Suggested portfolio evidence for Soil Scientist / GIS Analyst / Water Resource Engineer (Agriculture)."
+          }
+        ],
+        "resources": [
+          "agriAddendum"
+        ],
+        "certifications": [
+          "CPSS Certified Professional Soil Scientist Â· SSSA Â· â‚¹65,000 Â· â‚¹6â€“13 LPA",
+          "CCA Certified Crop Adviser Â· ASA Â· â‚¹55,000 Â· â‚¹5â€“12 LPA",
+          "Esri ArcGIS Desktop Associate Â· Esri Â· â‚¹42,000 Â· â‚¹6â€“13 LPA",
+          "Esri ArcGIS Professional Associate / Spatial Analyst Â· Esri Â· â‚¹48,000 Â· â‚¹7â€“14 LPA",
+          "Trimble Certified Surveyor (Agricultural Applications) Â· Trimble Â· â‚¹60,000 Â· â‚¹6â€“13 LPA"
+        ],
+        "role": "Soil Scientist / GIS Analyst / Water Resource Engineer (Agriculture)",
+        "startLPA": 5,
+        "studentTarget": 15
+      },
+      {
+        "domain": "Organic & Sustainable Farming",
+        "priority": true,
+        "L0": "Sustainable agriculture foundations",
+        "L1": "NPOP Certified Organic Inspector",
+        "L2": "GLOBALG.A.P. IFA Farm Auditor",
+        "L3": "USDA NOP / ECOCERT Lead Auditor / Verra VCS",
+        "topCTC": 16,
+        "openings": null,
+        "focus": "Organic standards, farm audits, export compliance, sustainability assurance and emerging agricultural carbon markets.",
+        "capstone": "Prepare an organic farm audit plan with traceability records and a sustainability improvement brief.",
+        "companies": [
+          "APEDA",
+          "OneCert",
+          "Control Union",
+          "ECOCERT India",
+          "Indocert",
+          "GLOBALG.A.P. certification bodies",
+          "Boomitra",
+          "Nurture.farm",
+          "South Pole"
+        ],
+        "tools": [
+          "APEDA NPOP",
+          "USDA NOP",
+          "ECOCERT",
+          "GLOBALG.A.P.",
+          "Verra VCS"
+        ],
+        "projects": [
+          {
+            "title": "Organic farm certification and sustainability audit plan",
+            "brief": "Prepare an organic farm audit plan with traceability records and a sustainability improvement brief.",
+            "tools": [
+              "APEDA NPOP",
+              "USDA NOP",
+              "ECOCERT"
+            ],
+            "outcome": "Suggested portfolio evidence for Organic Farm Consultant / Sustainability Auditor / Carbon-Market Analyst."
+          }
+        ],
+        "resources": [
+          "agriAddendum"
+        ],
+        "certifications": [
+          "NPOP Certified Organic Inspector Â· APEDA Â· â‚¹25,000 Â· â‚¹5â€“11 LPA",
+          "USDA NOP Accredited Organic Inspector Â· IOIA Â· â‚¹90,000 Â· â‚¹7â€“14 LPA",
+          "ECOCERT / Control Union Lead Auditor Â· â‚¹80,000 Â· â‚¹7â€“14 LPA",
+          "GLOBALG.A.P. IFA Certified Farm Auditor Â· â‚¹70,000 Â· â‚¹6â€“13 LPA",
+          "Verra VCS Agricultural Land Management Â· Verra Â· â‚¹1,10,000 Â· â‚¹8â€“16 LPA"
+        ],
+        "role": "Organic Farm Consultant / Sustainability Auditor / Carbon-Market Analyst",
+        "startLPA": 5,
+        "studentTarget": 15
+      }
+    ],
+    "matrix": [
+      {
+        "key": "policy0",
+        "spec": "Precision Agriculture & Smart Farming",
+        "role": "Precision Agri Engineer / Farm Tech Specialist / Agri-Drone Pilot",
+        "openings": null,
+        "ctc": 14,
+        "companies": [
+          "Garuda Aerospace",
+          "IoTechWorld",
+          "Marut Drones",
+          "Trimble Agriculture",
+          "John Deere India",
+          "CNH Industrial",
+          "Bayer",
+          "Corteva",
+          "Syngenta"
+        ],
+        "sources": [
+          "agriAddendum"
+        ]
+      },
+      {
+        "key": "policy1",
+        "spec": "Agricultural Biotechnology",
+        "role": "Agri Biotech Scientist / Plant Breeder / Tissue Culture Specialist",
+        "openings": null,
+        "ctc": 13,
+        "companies": [
+          "Syngenta",
+          "Corteva",
+          "Bayer CropScience",
+          "Mahyco",
+          "Advanta Seeds",
+          "Kaveri Seeds",
+          "ISTA-accredited labs",
+          "National Seed Corporation"
+        ],
+        "sources": [
+          "agriAddendum"
+        ]
+      },
+      {
+        "key": "policy2",
+        "spec": "Food Science & Quality Assurance",
+        "role": "Food Technologist / QA Analyst / Food Safety Auditor",
+        "openings": null,
+        "ctc": 15,
+        "companies": [
+          "ITC Foods",
+          "Britannia",
+          "Parle",
+          "Amul",
+          "Mother Dairy",
+          "NestlÃ©",
+          "Unilever",
+          "PepsiCo",
+          "Coca-Cola"
+        ],
+        "sources": [
+          "agriAddendum"
+        ]
+      },
+      {
+        "key": "policy3",
+        "spec": "Agribusiness & Supply Chain",
+        "role": "Agribusiness Manager / Agri Consultant / Supply Chain Manager",
+        "openings": null,
+        "ctc": 18,
+        "companies": [
+          "ITC Agri",
+          "Mahindra Agri",
+          "Reliance Retail Agri",
+          "Cargill",
+          "ADM",
+          "Olam",
+          "Bunge",
+          "Louis Dreyfus",
+          "NestlÃ© Supply Chain"
+        ],
+        "sources": [
+          "agriAddendum"
+        ]
+      },
+      {
+        "key": "policy4",
+        "spec": "Soil, Water & GIS Management",
+        "role": "Soil Scientist / GIS Analyst / Water Resource Engineer (Agriculture)",
+        "openings": null,
+        "ctc": 14,
+        "companies": [
+          "ICAR labs",
+          "Syngenta",
+          "Bayer CropScience",
+          "Corteva",
+          "Nutrien",
+          "FMC",
+          "Esri India",
+          "RMSI",
+          "NRSC partners"
+        ],
+        "sources": [
+          "agriAddendum"
+        ]
+      },
+      {
+        "key": "policy5",
+        "spec": "Organic & Sustainable Farming",
+        "role": "Organic Farm Consultant / Sustainability Auditor / Carbon-Market Analyst",
+        "openings": null,
+        "ctc": 16,
+        "companies": [
+          "APEDA",
+          "OneCert",
+          "Control Union",
+          "ECOCERT India",
+          "Indocert",
+          "GLOBALG.A.P. certification bodies",
+          "Boomitra",
+          "Nurture.farm",
+          "South Pole"
+        ],
+        "sources": [
+          "agriAddendum"
+        ]
+      }
+    ],
+    "policyNote": "Source reconciliation: the addendum summary states 31 credentials, while the six domain tables enumerate 28 named certifications. This map follows the named table entries; verify the remaining three against the policy owner before presenting the inventory as complete.",
+    "tiers": [
+      {
+        "tier": "Premium Â· Specialist tracks",
+        "ctc": "12 - 18",
+        "roles": [
+          "Commodity / Supply Chain Specialist",
+          "Carbon-Market Analyst",
+          "Food Scientist",
+          "Precision Agri Specialist"
+        ],
+        "companies": [
+          "Cargill",
+          "ADM",
+          "Olam",
+          "Verra ecosystem",
+          "IFST-aligned employers",
+          "Trimble Agriculture"
+        ]
+      },
+      {
+        "tier": "Core Â· Industry pathways",
+        "ctc": "6 - 13",
+        "roles": [
+          "Agribusiness Manager",
+          "QA Analyst",
+          "GIS Analyst",
+          "Seed Professional"
+        ],
+        "companies": [
+          "ITC Agri",
+          "Mahindra Agri",
+          "Syngenta",
+          "Bayer",
+          "Esri India",
+          "NestlÃ©"
+        ]
+      },
+      {
+        "tier": "Entry Â· Early career range",
+        "ctc": "4 - 6",
+        "roles": [
+          "Food Safety Supervisor",
+          "Agriculture Field Associate",
+          "Junior Lab Analyst"
+        ],
+        "companies": [
+          "FSSAI-regulated food businesses",
+          "Seed companies",
+          "Agri service firms",
+          "Food processors"
+        ]
+      }
+    ],
+    "policyYears": [
+      {
+        "label": "Year 1 Â· Foundations",
+        "focus": "Build shared science and agriculture fundamentals.",
+        "items": [
+          "Agronomy, biology and soil basics",
+          "Food safety and farm systems orientation",
+          "Explore six specialization tracks",
+          "Core digital and field-data skills"
+        ]
+      },
+      {
+        "label": "Year 2 Â· Track selection",
+        "focus": "Select a domain and begin practical field or laboratory work.",
+        "items": [
+          "Choose one of six domains",
+          "Field, lab or supply-chain exposure",
+          "Build technical portfolio evidence",
+          "Plan provider, exam and budget"
+        ]
+      },
+      {
+        "label": "Year 3 Â· Core credentials",
+        "focus": "Start the recommended certification pair for the selected domain.",
+        "items": [
+          "Complete first core industry credential",
+          "Add a second relevant core credential",
+          "Domain internship or supervised practice",
+          "Document competency evidence"
+        ]
+      },
+      {
+        "label": "Year 4 Â· Advanced credentials",
+        "focus": "Complete advanced certification and placement preparation.",
+        "items": [
+          "Complete advanced credential(s)",
+          "Target minimum two credentials across Years 3â€“4",
+          "Industry capstone and employer engagement",
+          "Prepare for mapped roles and interviews"
+        ]
+      }
+    ]
+  }
+]
