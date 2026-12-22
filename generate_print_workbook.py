@@ -28,6 +28,8 @@ wb.remove(wb.active)
 
 def setup_sheet(ws, title, subtitle, end_col):
     ws.sheet_view.showGridLines = False
+    ws.sheet_view.zoomScale = 75
+    ws.sheet_view.zoomScaleNormal = 75
     ws.freeze_panes = 'A6'
     ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=end_col)
     c = ws.cell(1, 1, title)
@@ -43,7 +45,7 @@ def setup_sheet(ws, title, subtitle, end_col):
     ws.row_dimensions[2].height = 30
 
     ws.merge_cells(start_row=3, start_column=1, end_row=3, end_column=end_col)
-    c = ws.cell(3, 1, f'Salary / placement data: policy or market source snapshot · As of {AS_OF.strftime("%d %b %Y")}')
+    c = ws.cell(3, 1, f'Salary / placement data: policy or market source snapshot · Print date: {AS_OF.strftime("%d %b %Y")}')
     c.font = Font(name='Aptos', size=9, color='9F1239')
     c.fill = PatternFill('solid', fgColor='FEF2F4')
     c.alignment = Alignment(horizontal='left', vertical='center')
@@ -52,7 +54,7 @@ def setup_sheet(ws, title, subtitle, end_col):
     ws.page_setup.orientation = 'landscape'
     ws.page_setup.paperSize = ws.PAPERSIZE_A3
     ws.page_setup.fitToWidth = 1
-    ws.page_setup.fitToHeight = 0
+    ws.page_setup.fitToHeight = 1
     ws.page_margins = PageMargins(left=0.25, right=0.25, top=0.45, bottom=0.45, header=0.2, footer=0.2)
     ws.oddFooter.center.text = f'KLEF Skill Development · {title} · Page &P of &N'
     ws.oddFooter.right.text = f'As of {AS_OF.strftime("%d %b %Y")}'
@@ -105,55 +107,61 @@ ws.print_area = f'A1:J{5+len(branches)}'
 # Department sheets
 for b in branches:
     ws = wb.create_sheet(b['short'][:31])
-    setup_sheet(ws, f"{b['short']} · {b['name']}", b.get('tagline', 'Career pathway, certifications, CTC, roles and hiring companies'), 12)
+    setup_sheet(ws, f"{b['short']} · {b['name']}", b.get('tagline', 'Career pathway, certifications, CTC, roles and hiring companies'), 8)
     summary = [
         ('Cohort', b.get('cohort', '—')), ('Faculty', b.get('faculty', '—')),
         ('Average placement', f"₹{b.get('averageCTC', '—')} LPA"),
         ('Top CTC', b.get('topCTCLabel', f"₹{b.get('topCTC')}L")),
         ('Source date', b.get('salarySourceDate', 'Policy / market source')), ('Domains', len(b['domains']))
     ]
-    ws.merge_cells(start_row=4, start_column=1, end_row=4, end_column=12)
-    ws.cell(4,1,'  |  '.join(f'{k}: {v}' for k,v in summary)).font = Font(name='Aptos', size=10, bold=True, color='374151')
+    ws.merge_cells(start_row=4, start_column=1, end_row=4, end_column=8)
+    ws.cell(4,1,'  |  '.join(f'{k}: {v}' for k,v in summary)).font = Font(name='Aptos', size=9, bold=True, color='374151')
     ws.cell(4,1).alignment = Alignment(wrap_text=True, vertical='center')
 
-    headers = ['Domain', 'Priority', 'Top CTC', 'Average / role band', 'L0 Foundation', 'L1 Associate', 'L2 Professional', 'L3 Specialist', 'Tools / Technologies', 'Hiring Companies', 'Capstone', 'Source']
+    headers = ['Domain', 'Priority', 'Top CTC', 'L0 → L3 Certification Path', 'Tools / Technologies', 'Hiring Companies', 'Capstone', 'Source']
     add_header(ws, 5, headers)
     for r, d in enumerate(b['domains'], 6):
         source = ', '.join(d.get('resources', []))
-        values = [d['domain'], 'Priority' if d.get('priority') else 'Standard', f"₹{d.get('topCTC')}L", f"Start ₹{d.get('startLPA')}L" if d.get('startLPA') else '—', d.get('L0',''), d.get('L1',''), d.get('L2',''), d.get('L3',''), ', '.join(d.get('tools',[])), ', '.join(d.get('companies',[])), d.get('capstone',''), source]
+        cert_path = '\n'.join([f"L0  {d.get('L0','—')}", f"L1  {d.get('L1','—')}", f"L2  {d.get('L2','—')}", f"L3  {d.get('L3','—')}"])
+        values = [d['domain'], 'Priority' if d.get('priority') else 'Standard', f"₹{d.get('topCTC')}L", cert_path, ', '.join(d.get('tools',[])), ', '.join(d.get('companies',[])), d.get('capstone',''), source]
         for c, value in enumerate(values, 1):
             cell = ws.cell(r,c,value)
             cell.border = border
-            cell.alignment = Alignment(vertical='top', wrap_text=True)
+            cell.alignment = Alignment(vertical='top', wrap_text=True, horizontal='left')
             cell.font = Font(name='Aptos', size=8)
-        ws.row_dimensions[r].height = 68
-    add_table(ws, 5, 5+len(b['domains']), 12, f"{b['short'].replace(' ','')[:20]}Domains")
-    widths=[30,12,12,18,24,28,28,28,30,34,34,20]
+        ws.row_dimensions[r].height = 82
+        if d.get('priority'):
+            ws.cell(r,2).fill = PatternFill('solid', fgColor='FEF2F4')
+            ws.cell(r,2).font = Font(name='Aptos', size=8, bold=True, color='9F1239')
+    add_table(ws, 5, 5+len(b['domains']), 8, f"{b['short'].replace(' ','')[:20]}Domains")
+    widths=[30,12,12,34,32,36,38,22]
     for col,width in enumerate(widths,1):
         ws.column_dimensions[chr(64+col)].width=width
-    ws.print_area=f'A1:L{5+len(b["domains"])}'
+    ws.print_area=f'A1:H{5+len(b["domains"])}'
 
 # Master Index
 ws = wb.create_sheet('Master Index')
-setup_sheet(ws, 'Master Index', 'All departments, domains, role bands, CTC, companies and tools', 11)
-headers=['Department','Domain','Priority','Role / Career','Top CTC','L0','L1','L2','L3','Hiring Companies','Tools']
+setup_sheet(ws, 'Master Index', 'All departments, domains, role bands, CTC, companies and tools', 8)
+ws.page_setup.fitToHeight = 0
+headers=['Department','Domain','Priority','Role / Career','Top CTC','L0 → L3 Path','Hiring Companies','Tools']
 add_header(ws,5,headers)
 r=6
 for b in branches:
     for d in b['domains']:
-        role=d.get('role') or ', '.join(d.get('projects',[{}])[0].get('outcome','').split(' at ')[0:1]) or 'Career role mapped in policy domain'
-        values=[b['short'],d['domain'],'Yes' if d.get('priority') else 'No',role,f"₹{d.get('topCTC')}L",d.get('L0',''),d.get('L1',''),d.get('L2',''),d.get('L3',''),', '.join(d.get('companies',[])),', '.join(d.get('tools',[]))]
+        role=d.get('role') or 'Career role mapped in policy domain'
+        cert_path='\n'.join([f"L0  {d.get('L0','—')}",f"L1  {d.get('L1','—')}",f"L2  {d.get('L2','—')}",f"L3  {d.get('L3','—')}"])
+        values=[b['short'],d['domain'],'Yes' if d.get('priority') else 'No',role,f"₹{d.get('topCTC')}L",cert_path,', '.join(d.get('companies',[])),', '.join(d.get('tools',[]))]
         for c,value in enumerate(values,1):
             cell=ws.cell(r,c,value)
             cell.border=border
             cell.alignment=Alignment(vertical='top',wrap_text=True)
             cell.font=Font(name='Aptos',size=8)
-        ws.row_dimensions[r].height=56
+        ws.row_dimensions[r].height=48
         r+=1
-add_table(ws,5,r-1,11,'MasterIndex')
-widths=[16,30,12,34,12,24,26,26,26,38,32]
+add_table(ws,5,r-1,8,'MasterIndex')
+widths=[16,30,12,34,12,38,38,34]
 for col,width in enumerate(widths,1): ws.column_dimensions[chr(64+col)].width=width
-ws.print_area=f'A1:K{r-1}'
+ws.print_area=f'A1:H{r-1}'
 
 # Source documents
 ws=wb.create_sheet('Source Documents')
