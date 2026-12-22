@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KLEF Skill Development · UG Career Pathways 2026–2030</title>
-<meta name="description" content="KL Deemed to be University · Skill Development Centre · BBA · BCA · B.Com (Hons) ACCA/CMA · B.Sc Animation & Gaming — 4-year UG career pathways with global certifications, internships, placements (2026–2030)." />
+<meta name="description" content="KL Deemed to be University · Skill Development Centre · Six undergraduate career pathways with mapped certifications, employers, and policy-based salary bands (2026–2030)." />
 
 <link rel="icon" href="Havish new_logo_KL logo1 (1).png" />
 
@@ -433,6 +433,14 @@
   }
   .sec-nav a:hover{ background:#FFFFFF; color:#0F172A; box-shadow:0 1px 2px rgba(15,23,42,.06); }
   .sec-nav a.active{ background:#FFFFFF; color:#0F172A; box-shadow:0 1px 2px rgba(15,23,42,.08); }
+  @media(max-width:640px){
+    #pages .sec-nav{ width:100%; max-width:100%; box-sizing:border-box; }
+    #pages #sec-sources .surface{ max-width:100%; overflow:hidden; }
+    #pages #sec-sources ul{ grid-template-columns:minmax(0,1fr); }
+    #pages #sec-sources li,
+    #pages #sec-sources li a,
+    #pages #sec-sources li a > div{ min-width:0; }
+  }
 
   /* Anchor scroll offset for sticky header + tabs (~130px) */
   #sec-certpath, #sec-workbook, #sec-matrix, #sec-pkgs, #sec-roadmap, #sec-sources {
@@ -877,7 +885,6 @@
         Explore Pathways
       </a>
     </div>
-  </div>
 </header>
 
 <!-- HERO -->
@@ -890,9 +897,9 @@
         <span class="text-klef-700">UG Career Pathways</span>
       </h1>
       <p class="mt-5 text-ink-600 text-lg max-w-2xl leading-relaxed">
-        4-year industry readiness roadmap for KLEF undergraduate programs —
-        BBA · BCA · B.Com (Hons) with ACCA/CMA · B.Sc Animation & Gaming — with global
-        certifications from ACCA, IMA US CMA, Google, Meta, AWS, Autodesk, Unity, Unreal, Foundry.
+        Industry readiness roadmaps for six KLEF undergraduate programs — now including
+        Integrated BBA-LLB and B.Sc Agriculture — with certifications, hiring sectors,
+        role maps and salary targets grounded in the supplied policy books.
       </p>
       <div class="mt-6 flex flex-wrap items-center gap-3">
         <a href="#workbook" class="btn btn-primary">
@@ -904,10 +911,36 @@
     </div>
 
     <div class="lg:col-span-4 grid grid-cols-2 gap-3">
-      <div class="kpi"><div class="label">UG Programs</div><div class="val"><span data-counter="4">0</span></div><div class="sub">BBA · BCA · B.Com Hons · B.Sc Anim</div></div>
-      <div class="kpi"><div class="label">Total Students</div><div class="val"><span data-counter="600">0</span></div><div class="sub">180 BBA · 180 BCA · 120 B.Com · 60 B.Sc</div></div>
-      <div class="kpi"><div class="label">Global Certifications</div><div class="val"><span data-counter="50">0</span><span class="text-klef-700">+</span></div><div class="sub">ACCA · CMA · Google · AWS · Unity · Autodesk</div></div>
-      <div class="kpi"><div class="label">Top CTC · B.Com ACCA</div><div class="val">₹<span data-counter="30">0</span><span class="text-klef-700">L</span></div><div class="sub">2030 · Big 4 Senior / IB GCC</div></div>
+      <div class="kpi"><div class="label">UG Programs</div><div class="val"><span data-counter="6">0</span></div><div class="sub">BBA · BCA · B.Com · Animation · Law · Agriculture</div></div>
+      <div class="kpi"><div class="label">Policy Cohort</div><div class="val"><span data-counter="780">0</span></div><div class="sub">Combined planning cohorts across six policy books</div></div>
+      <div class="kpi"><div class="label">Mapped Domains</div><div class="val"><span data-counter="35">0</span></div><div class="sub">Career tracks across the six programs</div></div>
+      <div class="kpi"><div class="label">Highest Policy Target</div><div class="val">₹<span data-counter="30">0</span><span class="text-klef-700">L</span></div><div class="sub">B.Com ACCA / CMA · 2030 target, not a guarantee</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2026 MARKET CTC SNAPSHOT -->
+<section id="market-salary-snapshot" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12">
+  <div class="surface p-5 sm:p-7 lg:p-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Current market salary snapshot</div>
+        <h2 class="display text-3xl text-ink-900 mt-2">Latest role-market CTC · India</h2>
+        <p class="text-sm text-ink-600 mt-2">Source data checked 22 Dec 2026. Page date: <strong id="live-market-date"></strong>. These are role-market benchmarks; they are not campus placement guarantees or the UG policy target CTC.</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <a class="chip" href="https://www.ambitionbox.com/profile/software-engineer-salary" target="_blank" rel="noopener">Software · source ↗</a>
+        <a class="chip" href="https://www.ambitionbox.com/profile/data-analyst-salary" target="_blank" rel="noopener">Data · source ↗</a>
+        <a class="chip" href="https://www.ambitionbox.com/profile/financial-analyst-salary" target="_blank" rel="noopener">Finance · source ↗</a>
+      </div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      <article class="surface-inset p-4"><div class="flex justify-between"><span class="pill pill-info">Software / IT</span><span class="text-[10px] text-ink-500">2026</span></div><div class="ctc font-display text-2xl mt-3">₹8.25L avg</div><p class="text-[12px] text-ink-600 mt-1">Glassdoor India: ₹5.50–12.54L typical · Software Engineer</p></article>
+      <article class="surface-inset p-4"><div class="flex justify-between"><span class="pill pill-info">Data / Analytics</span><span class="text-[10px] text-ink-500">2026</span></div><div class="ctc font-display text-2xl mt-3">₹6.96L avg</div><p class="text-[12px] text-ink-600 mt-1">Glassdoor India: ₹4.86–10.62L typical · Data Analyst</p></article>
+      <article class="surface-inset p-4"><div class="flex justify-between"><span class="pill pill-info">Finance</span><span class="text-[10px] text-ink-500">2026</span></div><div class="ctc font-display text-2xl mt-3">₹6.6–7.3L range</div><p class="text-[12px] text-ink-600 mt-1">AmbitionBox Financial Analyst: 1–7 year reported range</p></article>
+      <article class="surface-inset p-4"><div class="flex justify-between"><span class="pill pill-warn">Digital Marketing</span><span class="text-[10px] text-ink-500">2026</span></div><div class="ctc font-display text-2xl mt-3">₹10.9–12.1L range</div><p class="text-[12px] text-ink-600 mt-1">AmbitionBox · 2–12 year reported role range</p></article>
+      <article class="surface-inset p-4"><div class="flex justify-between"><span class="pill pill-warn">HR Management</span><span class="text-[10px] text-ink-500">2026</span></div><div class="ctc font-display text-2xl mt-3">₹10.7–11.8L range</div><p class="text-[12px] text-ink-600 mt-1">AmbitionBox · 3–16 year reported role range</p></article>
+      <article class="surface-inset p-4"><div class="flex justify-between"><span class="pill pill-warn">Animation / Arts</span><span class="text-[10px] text-ink-500">2026</span></div><div class="ctc font-display text-2xl mt-3">₹3.2–3.6L range</div><p class="text-[12px] text-ink-600 mt-1">AmbitionBox Animation Artist · 0–9 year typical range</p></article>
     </div>
   </div>
 </section>
@@ -918,11 +951,75 @@
     <div>
       <div class="eyebrow"><span class="dot"></span> Departments</div>
       <h2 class="display text-3xl text-ink-900 mt-2">Choose your UG program</h2>
-      <p class="text-sm text-ink-600 mt-1.5">Select an undergraduate program to view its full 4-year roadmap, global certifications, internships and placement drives.</p>
+      <p class="text-sm text-ink-600 mt-1.5">Select a program to view its policy-length roadmap, certifications, employer pathways and salary targets.</p>
     </div>
     <a href="#workbook" class="text-sm text-klef-700 hover:underline font-semibold">Go to Career Pathways ↓</a>
   </div>
   <div id="branchGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+</section>
+
+<!-- MBA-REFERENCED STACKABLE CREDENTIAL WINDOWS -->
+<section id="credential-windows" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12" hidden>
+  <div class="surface p-5 sm:p-7 lg:p-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Y26 MBA reference · accessed 22 Dec 2026</div>
+        <h2 class="display text-3xl text-ink-900 mt-2">One stackable credential per trimester</h2>
+        <p class="text-sm text-ink-600 mt-2 max-w-3xl">The Y26 MBA sequence is cross-mapped to related UG domains below. Where a window lists multiple credentials, treat them as track options: select one primary credential for that window, not every option. These supplement, not replace, each program's policy pathway.</p>
+      </div>
+      <a class="btn btn-ghost" href="https://y26mba.klef.in/" target="_blank" rel="noopener">Open Y26 MBA reference ↗</a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T01</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Excel / Spreadsheet Modeling (Microsoft)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Foundations</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Analytics · B.Com Common Foundation · BBA-LLB business foundations</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-info">L0 · Foundation</span><span class="pill">Introductory</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T01</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Google Data Analytics (intro)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Statistics</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Analytics · BCA AI/ML &amp; Data Science · B.Com Power BI foundation</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-success">L1 · Associate</span><span class="pill">Introductory–Moderate</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T02</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Bloomberg Market Concepts (BMC)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Accounting / Finance</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Finance &amp; FinTech · B.Com ACCA / US CMA finance tracks</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-success">L1 · Associate</span><span class="pill">Introductory–Moderate</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T02</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">SQL (HackerRank / DataCamp)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Programming</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Analytics · BCA Database &amp; Backend Engineering</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-info">L0–L1 · Foundation / Associate</span><span class="pill">Introductory–Moderate</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T03</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Google Advanced Data Analytics</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> ML for Managers</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Analytics · BCA AI/ML &amp; Data Science</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 · Professional</span><span class="pill">Advanced</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T03</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">AWS Cloud Practitioner</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Data Engineering</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BCA Cloud Computing · entry credential in the existing path</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-info">L0 · Foundation</span><span class="pill">Introductory</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T04</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Generative AI (Google / Microsoft / NVIDIA DLI)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> GenAI &amp; Agentic AI</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BCA AI/ML &amp; Data Science · BBA Analytics (elective extension)</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 · Professional extension</span><span class="pill">Advanced</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T04</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Tableau / Power BI Certified</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> BI &amp; Data Viz</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Analytics · B.Com Common Foundation · BCA Data Science</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 Tableau / L2–L3 Power BI</span><span class="pill">Moderate–Advanced</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">1S</span><span class="text-[10px] font-semibold text-ink-500">Summer window</span></div><h3 class="font-semibold text-ink-900 mt-3">Sector-specific micro-credential (e.g., NISM for BFSI)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Sectoral Specialization</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Finance &amp; FinTech · B.Com finance tracks (BFSI choice only)</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-success">L1–L2 · Associate / Professional</span><span class="pill">Moderate · syllabus-dependent</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T05</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Financial Modeling &amp; Valuation (FMVA / WSP)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> FPE-1 / Corp Finance</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Finance &amp; FinTech · B.Com ACCA / US CMA finance pathways</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 · Professional</span><span class="pill">Advanced</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T05</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Lean Six Sigma Green Belt</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> CPE-5 / OSCM</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Project Management &amp; Operations · B.Sc Agri Agribusiness / Supply Chain (elective)</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 · Professional extension</span><span class="pill">Moderate–Advanced</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T06</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">PMP / CAPM or Scrum (PSM I)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Capstone / Venture</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Project Management &amp; Operations (CAPM → Scrum → PMP progression)</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-success">L1 CAPM · L2 PSM I · L3 PMP</span><span class="pill">Moderate → Advanced*</span></div></article>
+      <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T06</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Domain capstone certificate</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> CP-2</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> All programs · mapped to the domain's capstone / project credential</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 applied · L3 specialist</span><span class="pill">Advanced · rubric-based</span></div></article>
+    </div>
+    <div class="surface-inset p-3 mt-4 text-[11px] text-ink-600"><strong>UG level crosswalk:</strong> L0 = foundation; L1 = associate; L2 = professional; L3 = specialist. Difficulty is an indicative planning estimate, not the credential provider's official rating. Match only to the listed relevant domains; a crosswalk does not add the credential to a program's approved curriculum. <strong>*PMP:</strong> advanced and subject to PMI experience eligibility; CAPM or PSM I is the student-stage alternative.</div>
+    <p class="text-[11px] text-ink-500 mt-3">Credential names and trimester/course mappings are from the linked Y26 MBA pathway. Verify provider availability, exam requirements and fees before enrollment.</p>
+  </div>
+</section>
+
+<!-- CERTIFICATION MASTER MAP · MBA Y26 -->
+<section id="pt-certs-block" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12" hidden>
+  <div class="surface p-5 sm:p-7 lg:p-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Y26 MBA · Certification master map · 16 credentials</div>
+        <h2 class="display text-3xl text-ink-900 mt-2">Cost, effort, timing and role signal</h2>
+        <p class="text-sm text-ink-600 mt-2 max-w-3xl">Each credential is mapped to study effort and trimester timing. Pay figures appear only when a specific benchmark was supplied; access, screening and interview benefits are not presented as guaranteed salary uplifts.</p>
+      </div>
+      <a class="btn btn-ghost" href="https://y26mba.klef.in/#pt-certs-block" target="_blank" rel="noopener">View source master map ↗</a>
+    </div>
+    <div class="grid md:grid-cols-2 gap-3">
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Bloomberg Market Concepts (BMC)</strong><span class="pill pill-priority mt-2">Strongly recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · Free via institution</p><p><strong>Hours</strong> · ~8–12 hrs</p><p><strong>Timing</strong> · T01–T02</p><p><strong>Role / pay relevance</strong> · Terminal fluency and a pre-internship readiness signal; cited as a prerequisite for some GS/MS desks. No standalone salary uplift quantified.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">CFI Financial Modeling &amp; Valuation Analyst (FMVA)</strong><span class="pill pill-priority mt-2">Strongly recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $497–$847 / year</p><p><strong>Hours</strong> · ~100–200 hrs</p><p><strong>Timing</strong> · T03</p><p><strong>Role / pay relevance</strong> · Demonstrates modeling job-readiness for investment banking and FP&amp;A; supports moderate-bracket finance role applications. No specific pay delta quantified.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">CFA Level I</strong><span class="pill pill-info mt-2">Recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · ₹1.05–1.37L; enrollment fee reported waived in 2026</p><p><strong>Hours</strong> · ~300 hrs</p><p><strong>Timing</strong> · Register T02; attempt T03–T04</p><p><strong>Role / pay relevance</strong> · May open asset-management roles that require or prefer CFA progress. No numeric salary uplift is asserted here.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">FRM Part I (GARP)</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $400 enrollment + $600–$800 exam</p><p><strong>Hours</strong> · ~150–300 hrs</p><p><strong>Timing</strong> · T03–T04</p><p><strong>Role / pay relevance</strong> · Risk-role differentiator for BFSI risk desks; the source notes it is required at some desks. No pay uplift quantified.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Wall Street Prep / WSO Premium</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $199–$499 for modeling packs</p><p><strong>Hours</strong> · ~40–80 hrs</p><p><strong>Timing</strong> · T03</p><p><strong>Role / pay relevance</strong> · Modeling-test and Superday preparation; interview readiness, not a direct salary premium.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Microsoft Power BI (PL-300)</strong><span class="pill pill-priority mt-2">Strongly recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · ~$165 (about ₹4,800 India, as supplied)</p><p><strong>Hours</strong> · ~40–60 hrs</p><p><strong>Timing</strong> · T01–T03</p><p><strong>Role / pay relevance</strong> · GCC analytics screening signal. Supplied benchmarks: ~$70–90K US BI analyst roles and ₹8–15 LPA India entry roles; not a causal certification uplift or guaranteed offer.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Google Data Analytics Certificate</strong><span class="pill pill-info mt-2">Recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $49 / month on Coursera (~$294 at six months, as supplied)</p><p><strong>Hours</strong> · ~180–240 hrs</p><p><strong>Timing</strong> · T01–T03</p><p><strong>Role / pay relevance</strong> · Entry-level analytics signal and employer-consortium access; moderate role-access benefit, without a quantified pay uplift.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">AWS Cloud Practitioner → Solutions Architect Associate</strong><span class="pill pill-info mt-2">Recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $100 CCP → $150 SAA</p><p><strong>Hours</strong> · ~40 + ~80 hrs</p><p><strong>Timing</strong> · T03–T04</p><p><strong>Role / pay relevance</strong> · Strong India GCC cloud signal. Supplied US benchmark: ~$134.5K average for SAA holders (Indeed via JanbaskTraining, 2025); not an India fresher forecast or certification-only uplift.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Scrum PSM I</strong><span class="pill pill-info mt-2">Recommended</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $200; lifetime certification, no renewal</p><p><strong>Hours</strong> · ~20–30 hrs</p><p><strong>Timing</strong> · T03</p><p><strong>Role / pay relevance</strong> · Agile / project-management differentiator in product roles; no standalone pay uplift quantified.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Google Project Management Certificate</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $49 / month on Coursera</p><p><strong>Hours</strong> · ~140–240 hrs</p><p><strong>Timing</strong> · T02–T03</p><p><strong>Role / pay relevance</strong> · Entry PM preparation and CAPM credit; moderate role-access signal, no quantified uplift.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Six Sigma Green Belt</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · ~$70–$2,500 depending on provider; ASQ ~$438 (as supplied)</p><p><strong>Hours</strong> · ~30–60 hrs</p><p><strong>Timing</strong> · T03</p><p><strong>Role / pay relevance</strong> · Useful for process-improvement roles. Supplied India entry reference: ₹10–18 LPA; not attributed solely to the credential.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">HubSpot Inbound + Content Marketing</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · Free</p><p><strong>Hours</strong> · ~5–10 hrs each</p><p><strong>Timing</strong> · T01–T02</p><p><strong>Role / pay relevance</strong> · Low-friction marketing signal for D2C / SaaS roles; low standalone pay impact expected.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Meta Blueprint</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · $99–$150 / exam; courses free</p><p><strong>Hours</strong> · ~20–40 hrs</p><p><strong>Timing</strong> · T03</p><p><strong>Role / pay relevance</strong> · Digital-marketing signal; required by some agencies per supplied map. No general salary premium quantified.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">Salesforce Administrator</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · ~$200</p><p><strong>Hours</strong> · ~40–80 hrs</p><p><strong>Timing</strong> · T03–T04</p><p><strong>Role / pay relevance</strong> · CRM administration and SaaS GCC role signal; no numeric pay uplift asserted.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">IELTS / TOEFL</strong><span class="pill mt-2">As needed</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · IELTS about ₹18,000 India; ₹19,000 reported from Apr 2026</p><p><strong>Hours</strong> · ~20–40 hrs</p><p><strong>Timing</strong> · T04</p><p><strong>Role / pay relevance</strong> · Eligibility requirement for many global roles, immigration and postgraduate programs; not a salary premium by itself.</p></div></details>
+      <details class="surface-inset p-4"><summary class="flex cursor-pointer list-none items-start justify-between gap-3"><span><strong class="block text-sm text-ink-900">GMAT Focus Edition</strong><span class="pill mt-2">Optional</span></span><span class="text-xs font-semibold text-klef-700">See details ▸</span></summary><div class="mt-4 border-t border-line-200 pt-3 text-[12px] text-ink-700 space-y-2"><p><strong>Cost</strong> · ~$275 test centre / $300 online, plus 18% GST in India</p><p><strong>Hours</strong> · ~100–150 hrs</p><p><strong>Timing</strong> · T04</p><p><strong>Role / pay relevance</strong> · Select students; useful for global lateral hires and graduate admissions, not a direct salary uplift.</p></div></details>
+    </div>
+    <p class="text-[11px] text-ink-500 mt-4">Costs and salary benchmarks above are the figures supplied for this update; fees, taxes, exam formats and pay bands can change. Pay references are market / role benchmarks, not evidence that earning a credential alone causes that salary.</p>
+  </div>
 </section>
 
 <!-- WORKBOOK -->
@@ -943,8 +1040,8 @@
       <p class="mt-3 text-ink-600 leading-relaxed">
         Consolidates Strategic Policy Books v2.0–v4.0 issued by the Office of the Dean,
         Skill Development Centre, KL Deemed to be University, AY 2026–2027 onward.
-        Provides year-wise career pathways for all engineering departments — for faculty
-        and student guidance. Confidential — for internal use only.
+        Provides year-wise career pathways for six undergraduate programs — for faculty
+        and student guidance. Source salary figures are policy estimates, not placement guarantees.
       </p>
     </div>
     <div>
@@ -1020,11 +1117,22 @@ const SOURCES = {
   glassVC:    'https://www.glassdoor.co.in/Salaries/venture-capital-associate-salary-SRCH_KO0%2C25.htm',
   glassChem:  'https://www.glassdoor.co.in/Salaries/analytical-chemist-salary-SRCH_KO0%2C18.htm',
   glassERP:   'https://www.glassdoor.co.in/Salaries/workday-consultant-salary-SRCH_KO0%2C18.htm',
+  // 2026 market salary checkpoints
+  marketSE:'https://www.glassdoor.co.in/Salaries/india-software-engineer-salary-SRCH_IL.0%2C5_IN115_KO6%2C23.htm',
+  marketSE2026:'https://www.ambitionbox.com/profile/software-engineer-salary',
+  marketDA:'https://www.ambitionbox.com/profile/data-analyst-salary',
+  marketFin:'https://www.ambitionbox.com/profile/financial-analyst-salary',
+  marketDM:'https://www.ambitionbox.com/profile/digital-marketing-manager-salary',
+  marketHR:'https://www.ambitionbox.com/profile/hr-manager-salary',
+  marketAnim:'https://www.ambitionbox.com/profile/animation-artist-salary',
   // UG-specific sources
   bbaPolicy:  'https://www.kluniversity.in/business-school/bba',
   bcaPolicy:  'https://www.kluniversity.in/computer-applications/bca',
   bcomPolicy: 'https://www.kluniversity.in/commerce/bcom-hons',
   bscPolicy:  'https://www.kluniversity.in/animation/bsc',
+  bbaLlbPolicy:'BBA_LLB_Strategic_Policy_Book_2026_2030.pdf',
+  agriAddendum:'BSc_Agriculture_Certifications_Addendum_V2.pdf',
+  mbaY26:     'https://y26mba.klef.in/',
   accaSrc:    'https://www.accaglobal.com/in/en/qualifications.html',
   cmaSrc:     'https://www.imanet.org/cma-certification',
   bscMagazine:'https://www.creativebloq.com/animation',
@@ -1053,13 +1161,24 @@ const SRC_LABEL = {
   glassFin:'Glassdoor · Financial Analyst', glassMkt:'Glassdoor · Digital Marketing',
   glassOps:'Glassdoor · Operations', glassConsult:'Glassdoor · Consulting',
   glassPM:'Glassdoor · Product Mgmt', glassVC:'Glassdoor · VC Associate',
-  glassChem:'Glassdoor · Analytical Chemist', glassERP:'Glassdoor · Workday',
+  glassChem:'Glassdoor · Analytical Chemist', glassERP:'Glassdoor · Workday', marketSE:'Glassdoor · Software Engineer', marketSE2026:'AmbitionBox · Software Engineer · 2026', marketDA:'AmbitionBox · Data Analyst · 2026', marketFin:'AmbitionBox · Financial Analyst · 2026', marketDM:'AmbitionBox · Digital Marketing Manager · 2026', marketHR:'AmbitionBox · HR Manager · 2026', marketAnim:'AmbitionBox · Animation Artist · 2026',
   bbaPolicy:'KLEF BBA Policy 2026', bcaPolicy:'KLEF BCA Policy 2026',
   bcomPolicy:'KLEF B.Com Hons Policy 2026', bscPolicy:'KLEF B.Sc Animation Policy 2026',
+  bbaLlbPolicy:'BBA-LLB Strategic Policy Book · March 2026',
+  agriAddendum:'B.Sc Agriculture Certifications Addendum V2 · March 2026',
+  mbaY26:'Y26 MBA Master Document · accessed 22 Dec 2026',
   accaSrc:'ACCA Global (UK)', cmaSrc:'IMA US CMA',
   bscMagazine:'Creative Bloq · Animation', glassHR:'Glassdoor · HR Manager',
   glassMobile:'Glassdoor · Mobile Developer',
 };
+
+const MARKET_AS_OF = '22 Dec 2026';
+function livePageDate(){
+  return new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',year:'numeric'}).format(new Date());
+}
+function marketDataLabel(){
+  return `Source snapshot: ${MARKET_AS_OF} · Page viewed: ${livePageDate()}`;
+}
 
 function bulletColor(name){
   const palette = ['#3B82F6','#8B5CF6','#10B981','#F59E0B','#EF4444','#6366F1','#14B8A6','#EC4899','#0EA5E9','#84CC16'];
@@ -1485,6 +1604,11 @@ function certA(name, color){
   return `<a href="${url}" target="_blank" rel="noopener" class="cert-link" ${c} title="Open: ${name.replace(/"/g,'&quot;')}">${name}</a>`;
 }
 
+function certDisplay(name, branch, color){
+  if(branch?.policyYears) return `<span${color?` style="color:${color}"`:''}>${name}</span>`;
+  return certA(name,color);
+}
+
 /* Resolve job roles for a domain (from matrix or generic mapping) */
 function rolesForDomain(b, d){
   const roles = [];
@@ -1514,9 +1638,9 @@ function certAnimSection(b){
     { bg1:'#F0FDF4', bg2:'#DCFCE7', text:'#15803D', border:'#BBF7D0', badge:'#16A34A' },
   ];
 
-  // Compute total cost across all domains
+  // Use provider-price heuristics only for legacy chapters; policy chapters show source cost lists.
   let totalUsd = 0, totalInr = 0;
-  b.domains.forEach(d=>{
+  if(!b.policyYears) b.domains.forEach(d=>{
     [d.L0,d.L1,d.L2,d.L3].forEach(c=>{
       const p = certPrice(c);
       if(p){ totalUsd += p.usd||0; totalInr += p.inr||0; }
@@ -1533,7 +1657,7 @@ function certAnimSection(b){
       { k:'L2', cls:'lv2', cert:d.L2, color:'#B45309' },
       { k:'L3', cls:'lv3', cert:d.L3, color:'#9F1239' },
     ];
-    const totalDomainInr = levels.reduce((s,l)=>{
+    const totalDomainInr = b.policyYears ? null : levels.reduce((s,l)=>{
       const p = certPrice(l.cert); return s + (p?.inr || 0);
     }, 0);
     return `
@@ -1543,44 +1667,37 @@ function certAnimSection(b){
         <div class="cj-domain-name" title="${d.domain}">${d.domain}</div>
         <div class="cj-domain-stats">
           <span class="ctc">₹${d.topCTC}L</span>
-          <span>${fmt(d.openings)} open</span>
-          <span title="Total path cost">~₹${Math.round(totalDomainInr/1000)}K total</span>
+          <span>${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
+          <span title="Total path cost">${b.policyYears?'See policy cost list':`~₹${Math.round(totalDomainInr/1000)}K total`}</span>
         </div>
       </div>
       <div class="cj-flow">
         ${levels.map((lv,i)=>{
-          const p = certPrice(lv.cert);
-          const inrLabel = !p ? '?' : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
+          const certName = lv.cert || 'No credential specified in source pathway';
+          const p = b.policyYears ? null : certPrice(certName);
+          const inrLabel = b.policyYears ? 'Policy map' : !p ? '?' : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
           const isFree = p && p.inr===0;
+          const certCard = b.policyYears
+            ? `<div class="cj-card ${lv.cls}" title="${certName.replace(/"/g,'&quot;')}"><span class="cj-level-badge">${lv.k}</span><div class="cj-cert-name">${certName}</div><div class="cj-cert-foot"><span class="cj-cert-price">${inrLabel}</span></div></div>`
+            : `<a href="${lv.cert?certLink(certName):'#'}" ${lv.cert?'target="_blank" rel="noopener"':''} class="cj-card ${lv.cls}" title="${lv.cert?`Open ${certName.replace(/"/g,'&quot;')} — ${p?'~$'+p.usd+' / ₹'+(p.inr||'free'):'official site'}`:certName}"><span class="cj-level-badge">${lv.k}</span><div class="cj-cert-name">${certName}</div><div class="cj-cert-foot"><span class="cj-cert-price ${isFree?'free':''}">${lv.cert?inrLabel:'Not specified'}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></a>`;
           return `
-            <a href="${certLink(lv.cert)}" target="_blank" rel="noopener"
-               class="cj-card ${lv.cls}" title="Open ${lv.cert.replace(/"/g,'&quot;')} — ${p?'~$'+p.usd+' / ₹'+(p.inr||'free'):'official site'}">
-              <span class="cj-level-badge">${lv.k}</span>
-              <div class="cj-cert-name">${lv.cert}</div>
-              <div class="cj-cert-foot">
-                <span class="cj-cert-price ${isFree?'free':''}">${inrLabel}</span>
-                ${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}
-              </div>
-            </a>
+            ${certCard}
             ${i<3?`<span class="cj-arrow">→</span>`:''}
           `;
         }).join('')}
       </div>
     </div>`;
   }
-
   return `
   <section id="sec-certpath" class="mt-8">
     <div class="surface p-6 relative overflow-hidden">
-      <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 18% 70%,${ac}09,transparent 55%),radial-gradient(ellipse at 82% 30%,#C8102E09,transparent 55%)"></div>
-      <div class="relative">
 
         <!-- Header row -->
         <div class="flex items-start justify-between flex-wrap gap-4 mb-3">
           <div>
             <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Career Pathway Visualizer · All ${b.domains.length} Domains · L0 → L3</div>
-            <h3 class="display text-xl text-ink-900 mt-1.5">Certification Journey: Foundation → Specialist</h3>
-            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with full L0→L3 path. Click any cert to open the official certification page · <strong>price displayed in INR / USD</strong>.</p>
+              <h3 class="display text-xl text-ink-900 mt-1.5">Credential Journey: Foundations → Specialist</h3>
+            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. ${b.policyYears?'Source-listed fees and role salary bands are in each domain detail.':'Reference exam prices are shown in INR / USD.'}</p>
           </div>
           <div class="flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
@@ -1598,7 +1715,7 @@ function certAnimSection(b){
         </div>
 
         <!-- Cost summary -->
-        <div class="cj-cost-summary">
+        ${b.policyYears ? `<div class="cj-cost-summary"><div><div class="label">Certification fees</div><div><strong>See policy cost list</strong></div></div><div><div class="label">Salary basis</div><div><strong>Policy estimates · ${b.salarySourceDate}</strong></div></div><div><div class="label">Domains in ${b.short}</div><div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div></div><div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">Costs vary by provider and exam.<br>Review the source-linked detail table.</div></div>` : `<div class="cj-cost-summary">
           <div>
             <div class="label">Total path cost · all domains</div>
             <div><strong>~₹${Math.round(totalInr/1000)}K</strong> · <strong>~$${totalUsd.toLocaleString()}</strong></div>
@@ -1615,7 +1732,7 @@ function certAnimSection(b){
             Prices are typical exam fees from official vendor websites.<br>
             Tap any certification name to open the source.
           </div>
-        </div>
+        </div>`}
 
         <!-- CTC Tier summary strip -->
         <div class="mt-5 pt-4 border-t border-line-100">
@@ -1765,6 +1882,57 @@ function getIconKey(domainName, branchId){
 }
 function branchIconKey(id){ return 'br_'+id; }
 function icon(key){ return ICONS[key] || ICONS.fullstack; }
+
+const TRIMESTER_CREDENTIALS = [
+  {term:'T01',name:'Excel / Spreadsheet Modeling (Microsoft)',course:'Foundations',level:'L0 · Foundation',difficulty:'Introductory',matches:[['bba','Business Analytics & Data'],['bcom','Excel + Power BI + Tally'],['bballb','Corporate & Commercial Law']]},
+  {term:'T01',name:'Google Data Analytics (intro)',course:'Statistics',level:'L1 · Associate',difficulty:'Introductory–Moderate',matches:[['bba','Business Analytics & Data'],['bca','AI/ML & Data Science'],['bcom','Excel + Power BI + Tally']]},
+  {term:'T02',name:'Bloomberg Market Concepts (BMC)',course:'Accounting / Finance',level:'L1 · Associate',difficulty:'Introductory–Moderate',matches:[['bba','Finance & FinTech'],['bcom','ACCA Applied Knowledge'],['bcom','US CMA Part 1'],['bcom','US CMA Part 2']]},
+  {term:'T02',name:'SQL (HackerRank / DataCamp)',course:'Programming',level:'L0–L1 · Foundation / Associate',difficulty:'Introductory–Moderate',matches:[['bba','Business Analytics & Data'],['bca','Database & Backend Engineering']]},
+  {term:'T03',name:'Google Advanced Data Analytics',course:'ML for Managers',level:'L2 · Professional',difficulty:'Advanced',matches:[['bba','Business Analytics & Data'],['bca','AI/ML & Data Science']]},
+  {term:'T03',name:'AWS Cloud Practitioner',course:'Data Engineering',level:'L0 · Foundation',difficulty:'Introductory',matches:[['bca','Cloud Computing']]},
+  {term:'T04',name:'Generative AI (Google / Microsoft / NVIDIA DLI)',course:'GenAI & Agentic AI',level:'L2 · Professional extension',difficulty:'Advanced',matches:[['bca','AI/ML & Data Science'],['bba','Business Analytics & Data']]},
+  {term:'T04',name:'Tableau / Power BI Certified',course:'BI & Data Viz',level:'L2 Tableau · L2–L3 Power BI',difficulty:'Moderate–Advanced',matches:[['bba','Business Analytics & Data'],['bca','AI/ML & Data Science'],['bcom','Excel + Power BI + Tally']]},
+  {term:'1S',name:'Sector-specific micro-credential (e.g., NISM for BFSI)',course:'Sectoral Specialization',level:'L1–L2 · Associate / Professional',difficulty:'Moderate; depends on sector and syllabus',matches:[['bba','Finance & FinTech'],['bcom','ACCA Applied Knowledge'],['bcom','US CMA Part 1']]},
+  {term:'T05',name:'Financial Modeling & Valuation (FMVA / WSP)',course:'FPE-1 / Corp Finance',level:'L2 · Professional',difficulty:'Advanced',matches:[['bba','Finance & FinTech'],['bcom','ACCA Applied Knowledge'],['bcom','US CMA Part 1'],['bcom','US CMA Part 2']]},
+  {term:'T05',name:'Lean Six Sigma Green Belt',course:'CPE-5 / OSCM',level:'L2 · Professional extension',difficulty:'Moderate–Advanced',matches:[['bba','Project Management & Operations'],['agri','Agribusiness & Supply Chain']]},
+  {term:'T06',name:'PMP / CAPM or Scrum (PSM I)',course:'Capstone / Venture',level:'L1 CAPM · L2 PSM I · L3 PMP',difficulty:'Moderate → Advanced; PMP has experience eligibility',matches:[['bba','Project Management & Operations']]},
+  {term:'T06',name:'Domain capstone certificate',course:'CP-2',level:'L2 applied · L3 specialist',difficulty:'Advanced; assessed by project rubric',matches:'all'},
+];
+
+function makePolicyDomain(config){
+  const path = config.path || [config.certifications[0], config.certifications[1] || config.certifications[0], config.certifications[2] || config.certifications[1] || config.certifications[0], config.certifications[3] || config.certifications[2] || config.certifications[1] || config.certifications[0]];
+  return {
+    domain:config.domain, priority:!!config.priority,
+    L0:path[0], L1:path[1], L2:path[2], L3:path[3],
+    topCTC:config.high, openings:null, focus:config.focus, capstone:config.capstone,
+    companies:config.companies, tools:config.tools,
+    projects:[{title:config.project,brief:config.capstone,tools:config.tools.slice(0,3),outcome:`Suggested portfolio evidence for ${config.role}.`}],
+    resources:[config.source], certifications:config.certifications,
+    role:config.role, startLPA:config.start, studentTarget:config.students,
+  };
+}
+
+function policyMatrix(domains, source){
+  return domains.map((d,i)=>({key:`policy${i}`,spec:d.domain,role:d.role,openings:null,ctc:d.topCTC,companies:d.companies,sources:[source]}));
+}
+
+const BBA_LLB_DOMAINS = [
+  makePolicyDomain({domain:'Corporate & Commercial Law',role:'Corporate Lawyer / Legal Counsel',start:6,high:18,students:30,priority:true,source:'bbaLlbPolicy',path:['Legal and business foundations','Company Secretary (CS) Foundation','CS / corporate law specialisation','Corporate law practice readiness'],certifications:['Company Secretary (CS) Foundation · ICSI · ₹15,000 · ₹6–15 LPA','Patent Agent Examination · Indian Patent Office · ₹10,000 · ₹6–18 LPA','WIPO IP Certification · WIPO · free · ₹6–16 LPA'],companies:['AZB & Partners','Cyril Amarchand Mangaldas','Trilegal','Law Firms','Corporate Legal Departments'],focus:'Company law, corporate governance, mergers and acquisitions, SEBI compliance and commercial contracts.',capstone:'Draft a corporate compliance and governance pack for a simulated company transaction.',project:'Corporate compliance and M&A case portfolio',tools:['Companies Act','SEBI','M&A','Contract drafting','Legal research']}),
+  makePolicyDomain({domain:'Intellectual Property Rights',role:'IPR Lawyer / Patent Attorney',start:6,high:18,students:20,source:'bbaLlbPolicy',path:['IP law foundations','WIPO IP Certification','Patent Agent Examination','IP portfolio practice'],certifications:['Patent Agent Examination · Indian Patent Office · ₹10,000 · ₹6–18 LPA','WIPO IP Certification · WIPO · free · ₹6–16 LPA'],companies:['IP Law Firms','MNC Legal Departments','WIPO','IP Consultancies'],focus:'Patent, trademark and copyright practice aligned to innovation, technology transfer and IP portfolio work.',capstone:'Prepare a patentability search, claim outline and trademark clearance brief using a public case.',project:'Patent search and trademark clearance portfolio',tools:['Patent law','Trademark search','Copyright','WIPO resources','Legal databases']}),
+  makePolicyDomain({domain:'Cyber Law & Data Privacy',role:'Cyber Lawyer / Privacy Counsel',start:8,high:20,students:20,priority:true,source:'bbaLlbPolicy',path:['Cyber law foundations','Cyber Law Certification · ASCL','CIPP · IAPP','Privacy counsel practice'],certifications:['Certified Data Privacy Professional (CIPP) · IAPP · ₹40,000 · ₹8–20 LPA','Cyber Law Certification · Asian School of Cyber Laws · ₹20,000 · ₹6–14 LPA'],companies:['IT Companies','Law Firms','Cybersecurity Firms','Big 4 Legal Practices'],focus:'IT Act, India’s DPDP framework, GDPR concepts, incident response, privacy governance and cybercrime matters.',capstone:'Create a data-protection impact assessment and incident-response legal playbook for a sample service.',project:'Privacy impact assessment and cyber incident brief',tools:['DPDP Act','GDPR concepts','IT Act','Privacy impact assessment','Cyber law']}),
+  makePolicyDomain({domain:'ADR & Arbitration',role:'Arbitration Lawyer / Mediator',start:6,high:16,students:15,source:'bbaLlbPolicy',path:['ADR and mediation foundations','ADR Practitioner · ICADR / CIArb','Arbitration procedure','Dispute-resolution practice'],certifications:['ADR Practitioner Certification · ICADR / CIArb · ₹25,000 · ₹6–16 LPA'],companies:['Arbitration Centres','Law Firms','Corporate Dispute Teams'],focus:'Arbitration, mediation, negotiation, dispute resolution procedure and client representation.',capstone:'Prepare a dispute-resolution strategy and conduct a recorded mock mediation or arbitration.',project:'Mediation simulation and arbitration case file',tools:['Arbitration Act','Mediation','Negotiation','Case management','Moot court']}),
+  makePolicyDomain({domain:'Taxation & Compliance',role:'Tax Consultant / Compliance Officer',start:5,high:14,students:20,source:'bbaLlbPolicy',path:['Tax and compliance foundations','GST Practitioner Certificate','Corporate Compliance Certificate','Tax practice and filing readiness'],certifications:['GST Practitioner Certificate · GSTN / ICAI · ₹10,000 · ₹5–12 LPA','Corporate Compliance Certificate · ICSI · ₹15,000 · ₹6–14 LPA'],companies:['CA Firms','Tax Consultancies','Big 4','Corporate Compliance Departments'],focus:'GST, income tax, corporate tax, filings, company-secretarial compliance and regulatory workflows.',capstone:'Build a GST and corporate-compliance calendar with sample filing and audit-trail documentation.',project:'GST compliance calendar and filing simulation',tools:['GST','Income Tax','Corporate Tax','ICSI','Compliance calendar']}),
+  makePolicyDomain({domain:'Legal Technology',role:'LegalTech Specialist / Legal Analyst (AI)',start:6,high:18,students:15,priority:true,source:'bbaLlbPolicy',path:['Legal research and technology foundations','LegalTech Certification','AI contract review and e-discovery','Legal operations analytics'],certifications:['LegalTech Certification · Various / Stanford · ₹20,000 · ₹6–16 LPA','Legal Analyst (AI) career band · ₹8–18 LPA · policy role estimate'],companies:['LegalTech Startups','Kira','Luminance','Law Firms','Legal Analytics Teams'],focus:'AI-assisted contract review, e-discovery, legal analytics, document automation and responsible legal operations.',capstone:'Prototype a contract review workflow with human review checkpoints and an audit log.',project:'Human-reviewed contract analysis workflow',tools:['AI contract review','E-discovery','Legal analytics','Document automation','Responsible AI']}),
+];
+
+const AGRICULTURE_DOMAINS = [
+  makePolicyDomain({domain:'Precision Agriculture & Smart Farming',role:'Precision Agri Engineer / Farm Tech Specialist / Agri-Drone Pilot',start:5,high:14,students:25,priority:true,source:'agriAddendum',path:['Agriculture technology foundations','DGCA Remote Pilot Certificate','Trimble Ag Software Certified Professional','John Deere Precision Ag Specialist / Climate FieldView Advisor'],certifications:['DGCA Remote Pilot Certificate · DGCA · ₹65,000 · ₹5–12 LPA','DJI Enterprise Agriculture Drone Certification · DJI · ₹45,000 · ₹5–11 LPA','Trimble Ag Software Certified Professional · Trimble · ₹55,000 · ₹6–13 LPA','John Deere Precision Ag Specialist · John Deere University · ₹70,000 · ₹7–14 LPA','Climate FieldView Certified Advisor · Bayer · ₹40,000 · ₹6–12 LPA'],companies:['Garuda Aerospace','IoTechWorld','Marut Drones','Trimble Agriculture','John Deere India','CNH Industrial','Bayer','Corteva','Syngenta'],focus:'Remote sensing, agricultural drones, precision field operations and farm-management software.',capstone:'Create a precision-farming field plan using mapped observations, imagery and a decision-support report.',project:'Precision farm mapping and drone operations plan',tools:['DGCA RPAS','Agricultural drones','Trimble Ag Software','John Deere tools','Climate FieldView']}),
+  makePolicyDomain({domain:'Agricultural Biotechnology',role:'Agri Biotech Scientist / Plant Breeder / Tissue Culture Specialist',start:5,high:13,students:20,source:'agriAddendum',path:['Plant science foundations','ASCB Certified Plant Cell Biologist','CSP Certified Seed Professional','ISTA Seed Analyst / OECD Seed Scheme'],certifications:['ASCB Certified Plant Cell Biologist · ASCB · ₹55,000 · ₹5–11 LPA','CSP Certified Seed Professional · SCST · ₹60,000 · ₹6–12 LPA','ISTA Seed Analyst Certification · ISTA · ₹75,000 · ₹6–13 LPA','OECD Seed Scheme Certified Technologist · OECD · ₹50,000 · ₹5–12 LPA','ABRCMS Certified Biotechnology Researcher · ASM · ₹45,000 · ₹5–12 LPA'],companies:['Syngenta','Corteva','Bayer CropScience','Mahyco','Advanta Seeds','Kaveri Seeds','ISTA-accredited labs','National Seed Corporation'],focus:'Plant cell biology, seed quality, plant breeding, tissue culture and biotechnology research pathways.',capstone:'Document a seed-quality or plant-cell study with methods, quality controls and findings.',project:'Seed quality and plant biotechnology portfolio',tools:['Plant cell biology','Seed testing','Tissue culture','Biotechnology research','OECD seed standards']}),
+  makePolicyDomain({domain:'Food Science & Quality Assurance',role:'Food Technologist / QA Analyst / Food Safety Auditor',start:4,high:15,students:25,priority:true,source:'agriAddendum',path:['Food safety foundations','FSSAI Food Safety Supervisor (Advanced)','HACCP Level 3','SQF Practitioner / IFST Certified Food Scientist'],certifications:['FSSAI Food Safety Supervisor (Advanced) · FSSAI · ₹12,000 · ₹4–8 LPA','HACCP Level 3 · SGS / Bureau Veritas / TÜV SÜD · ₹28,000 · ₹5–12 LPA','SQF Practitioner · Safe Quality Food Institute · ₹50,000 · ₹6–13 LPA','IFST Certified Food Scientist · IFST · ₹60,000 · ₹7–15 LPA'],companies:['ITC Foods','Britannia','Parle','Amul','Mother Dairy','Nestlé','Unilever','PepsiCo','Coca-Cola'],focus:'Food safety systems, quality assurance, HACCP, GFSI-aligned standards and export-oriented food operations.',capstone:'Build a hazard analysis, audit checklist and corrective-action plan for a sample food production line.',project:'Food safety audit and HACCP plan',tools:['FSSAI standards','HACCP','SQF','Quality assurance','Food auditing']}),
+  makePolicyDomain({domain:'Agribusiness & Supply Chain',role:'Agribusiness Manager / Agri Consultant / Supply Chain Manager',start:6,high:18,students:20,priority:true,source:'agriAddendum',path:['Agribusiness foundations','MANAGE Certified Agribusiness Manager','APICS CSCP / CPIM','CAIA Commodities Track (optional)'],certifications:['MANAGE Certified Agribusiness Manager (CAM) · MANAGE · ₹45,000 · ₹6–13 LPA','CSCP Certified Supply Chain Professional · APICS / ASCM · ₹95,000 · ₹7–15 LPA','CPIM · APICS / ASCM · ₹85,000 · ₹6–14 LPA','CAIA Commodities Track · CAIA Association · ₹1,80,000 · ₹9–18 LPA'],companies:['ITC Agri','Mahindra Agri','Reliance Retail Agri','Cargill','ADM','Olam','Bunge','Louis Dreyfus','Nestlé Supply Chain'],focus:'Agribusiness operations, commodity markets, procurement, planning, inventory and agricultural supply chains.',capstone:'Map a crop-to-market supply chain and quantify procurement, logistics and inventory decisions.',project:'Agricultural supply-chain case and operations plan',tools:['MANAGE CAM','APICS CSCP','APICS CPIM','Commodity markets','Supply chain planning']}),
+  makePolicyDomain({domain:'Soil, Water & GIS Management',role:'Soil Scientist / GIS Analyst / Water Resource Engineer (Agriculture)',start:5,high:14,students:15,source:'agriAddendum',path:['Soil and spatial science foundations','CCA Certified Crop Adviser / Esri ArcGIS','CPSS / Esri Professional Associate','Trimble Agricultural Surveyor (optional)'],certifications:['CPSS Certified Professional Soil Scientist · SSSA · ₹65,000 · ₹6–13 LPA','CCA Certified Crop Adviser · ASA · ₹55,000 · ₹5–12 LPA','Esri ArcGIS Desktop Associate · Esri · ₹42,000 · ₹6–13 LPA','Esri ArcGIS Professional Associate / Spatial Analyst · Esri · ₹48,000 · ₹7–14 LPA','Trimble Certified Surveyor (Agricultural Applications) · Trimble · ₹60,000 · ₹6–13 LPA'],companies:['ICAR labs','Syngenta','Bayer CropScience','Corteva','Nutrien','FMC','Esri India','RMSI','NRSC partners'],focus:'Soil science, crop advisory, water resource management, GIS and precision irrigation.',capstone:'Develop a GIS-based soil and water assessment with a field sampling and management recommendation.',project:'GIS soil-water assessment and recommendation map',tools:['ArcGIS','GIS','Soil testing','Crop advisory','Precision irrigation']}),
+  makePolicyDomain({domain:'Organic & Sustainable Farming',role:'Organic Farm Consultant / Sustainability Auditor / Carbon-Market Analyst',start:5,high:16,students:15,priority:true,source:'agriAddendum',path:['Sustainable agriculture foundations','NPOP Certified Organic Inspector','GLOBALG.A.P. IFA Farm Auditor','USDA NOP / ECOCERT Lead Auditor / Verra VCS'],certifications:['NPOP Certified Organic Inspector · APEDA · ₹25,000 · ₹5–11 LPA','USDA NOP Accredited Organic Inspector · IOIA · ₹90,000 · ₹7–14 LPA','ECOCERT / Control Union Lead Auditor · ₹80,000 · ₹7–14 LPA','GLOBALG.A.P. IFA Certified Farm Auditor · ₹70,000 · ₹6–13 LPA','Verra VCS Agricultural Land Management · Verra · ₹1,10,000 · ₹8–16 LPA'],companies:['APEDA','OneCert','Control Union','ECOCERT India','Indocert','GLOBALG.A.P. certification bodies','Boomitra','Nurture.farm','South Pole'],focus:'Organic standards, farm audits, export compliance, sustainability assurance and emerging agricultural carbon markets.',capstone:'Prepare an organic farm audit plan with traceability records and a sustainability improvement brief.',project:'Organic farm certification and sustainability audit plan',tools:['APEDA NPOP','USDA NOP','ECOCERT','GLOBALG.A.P.','Verra VCS']}),
+];
 
 const BRANCHES = [
   /* ============================== BBA ============================== */
@@ -2343,12 +2511,75 @@ const BRANCHES = [
         companies:['Green Gold','Toonz Media','DQ Entertainment','Reliance Animation','Local Studios','Freelance'] },
     ],
   },
+  {
+    id:'bballb', name:'BBA-LLB (Integrated Law)', short:'BBA-LLB', accent:'#8B1E3F',
+    cohort:120, faculty:7, averageCTC:'6-15', topCTC:25,
+    topCTCLabel:'₹12–25 LPA · top performer policy range',
+    salarySourceDate:'Policy book · March 2026', openingsAvailable:false,
+    tagline:'Five-year integrated law pathway · six skill clusters · corporate law, IPR, cyber privacy, ADR, tax compliance and LegalTech, with salary bands and hiring sectors from the supplied policy book.',
+    domains:BBA_LLB_DOMAINS, matrix:policyMatrix(BBA_LLB_DOMAINS,'bbaLlbPolicy'),
+    policyNote:null,
+    tiers:[
+      {tier:'Premium · Top performers',ctc:'12 - 25',roles:['Cyber Lawyer / Privacy Counsel','Corporate Lawyer','IPR / Patent Attorney','Legal Analyst (AI)'],companies:['AZB & Partners','Cyril Amarchand Mangaldas','Trilegal','IT Companies','Big 4 Legal','Kira','Luminance']},
+      {tier:'Core · Certified pathways',ctc:'6 - 15',roles:['Corporate Legal Counsel','Privacy Associate','Arbitration Lawyer','LegalTech Specialist'],companies:['Law Firms','Corporate Legal Departments','Arbitration Centres','LegalTech Startups']},
+      {tier:'Entry · Early career range',ctc:'3 - 6',roles:['Legal Associate','Tax Trainee','Compliance Assistant'],companies:['Law Firms','CA / CS Firms','Tax Consultancies','Corporate Compliance Teams']},
+    ],
+    policyYears:[
+      {label:'Years 1–2 · Foundation',focus:'Build the combined business and law base.',items:['Constitutional, contract and tort law','Business economics, accounting and management','Legal research, writing and moot court','Company law and ethics introduction']},
+      {label:'Year 3 · Core practice',focus:'Move into core legal study and field exposure.',items:['Company, partnership and labour law','Civil procedure and criminal law','IP law and taxation electives','Legal internship with law firms']},
+      {label:'Year 4 · Specialization',focus:'Choose a specialist track and complete core credentials.',items:['CS Foundation / WIPO IP','Cyber law / CIPP privacy','ADR Practitioner certification','GST / corporate compliance','Patent Agent exam preparation']},
+      {label:'Year 5 · Practice readiness',focus:'Apply specialist skills and prepare for career entry.',items:['LegalTech certification','Advanced moot court and client counselling','Corporate law firm internship','Placement preparation and bar readiness']},
+    ],
+  },
+  {
+    id:'agri', name:'B.Sc Agriculture Science', short:'B.Sc Agri', accent:'#16805B',
+    cohort:120, faculty:12, averageCTC:'6-13', topCTC:18,
+    topCTCLabel:'₹14–18 LPA · highest mapped certification band',
+    salarySourceDate:'Certifications Addendum V2 · March 2026', openingsAvailable:false,
+    tagline:'Six specialization tracks · industry-recognized credentials across precision agriculture, biotechnology, food quality, agribusiness, GIS and sustainable farming.',
+    domains:AGRICULTURE_DOMAINS, matrix:policyMatrix(AGRICULTURE_DOMAINS,'agriAddendum'),
+    policyNote:'Source reconciliation: the addendum summary states 31 credentials, while the six domain tables enumerate 28 named certifications. This map follows the named table entries; verify the remaining three against the policy owner before presenting the inventory as complete.',
+    tiers:[
+      {tier:'Premium · Specialist tracks',ctc:'12 - 18',roles:['Commodity / Supply Chain Specialist','Carbon-Market Analyst','Food Scientist','Precision Agri Specialist'],companies:['Cargill','ADM','Olam','Verra ecosystem','IFST-aligned employers','Trimble Agriculture']},
+      {tier:'Core · Industry pathways',ctc:'6 - 13',roles:['Agribusiness Manager','QA Analyst','GIS Analyst','Seed Professional'],companies:['ITC Agri','Mahindra Agri','Syngenta','Bayer','Esri India','Nestlé']},
+      {tier:'Entry · Early career range',ctc:'4 - 6',roles:['Food Safety Supervisor','Agriculture Field Associate','Junior Lab Analyst'],companies:['FSSAI-regulated food businesses','Seed companies','Agri service firms','Food processors']},
+    ],
+    policyYears:[
+      {label:'Year 1 · Foundations',focus:'Build shared science and agriculture fundamentals.',items:['Agronomy, biology and soil basics','Food safety and farm systems orientation','Explore six specialization tracks','Core digital and field-data skills']},
+      {label:'Year 2 · Track selection',focus:'Select a domain and begin practical field or laboratory work.',items:['Choose one of six domains','Field, lab or supply-chain exposure','Build technical portfolio evidence','Plan provider, exam and budget']},
+      {label:'Year 3 · Core credentials',focus:'Start the recommended certification pair for the selected domain.',items:['Complete first core industry credential','Add a second relevant core credential','Domain internship or supervised practice','Document competency evidence']},
+      {label:'Year 4 · Advanced credentials',focus:'Complete advanced certification and placement preparation.',items:['Complete advanced credential(s)','Target minimum two credentials across Years 3–4','Industry capstone and employer engagement','Prepare for mapped roles and interviews']},
+    ],
+  },
 ];
 
 const $ = sel => document.querySelector(sel);
 const fmt = n => (+n).toLocaleString('en-IN');
-function totalOpenings(b){ return b.matrix.reduce((s,m)=>s+m.openings,0); }
+function totalOpenings(b){ return b.openingsAvailable===false ? null : b.matrix.reduce((s,m)=>s+m.openings,0); }
 function totalDomainProjections(b){ return b.domains.reduce((s,d)=>s+(d.openings||0),0); }
+
+function policyRoadmapHTML(b){
+  return `
+  <section id="sec-roadmap" class="mt-12">
+    <div class="mb-5">
+      <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Policy-aligned career roadmap</div>
+      <h3 class="display text-2xl text-ink-900 mt-1">${b.short} · Year-by-year certification plan</h3>
+      <p class="text-sm text-ink-600 mt-1">Milestones below follow the supplied ${b.salarySourceDate} policy source; employer and salary ranges are planning estimates, not placement guarantees.</p>
+    </div>
+    ${b.policyNote?`<p class="surface-inset p-3 text-[12px] text-ink-700 mb-4"><strong>Source reconciliation:</strong> ${b.policyNote.replace(/^Source reconciliation:\s*/,'')}</p>`:''}
+    <div class="grid gap-3" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
+      ${b.policyYears.map((year,index)=>`
+        <article class="surface p-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="pill" style="background:${b.accent}14;color:${b.accent};border-color:${b.accent}33">${year.label}</span>
+            <span class="text-[10px] font-semibold text-ink-400">${String(index+1).padStart(2,'0')}</span>
+          </div>
+          <p class="text-sm font-semibold text-ink-900 mt-3">${year.focus}</p>
+          <ul class="mt-3 space-y-2 text-[12px] text-ink-600">${year.items.map(item=>`<li class="flex gap-2"><span style="color:${b.accent}">•</span><span>${item}</span></li>`).join('')}</ul>
+        </article>`).join('')}
+    </div>
+  </section>`;
+}
 
 /* ─── YEAR-WISE CAREER ROADMAP ─── */
 function yearRoadmapHTML(b){
@@ -2840,7 +3071,7 @@ function pathStep3HTML(){
                 <div class="text-[12.5px] font-bold text-ink-900 leading-tight clamp-2">${d.domain}</div>
                 <div class="flex items-center gap-1.5 mt-2">
                   <span class="ctc-pill" style="font-size:.66rem;padding:.15rem .42rem">₹${d.topCTC}L</span>
-                  <span class="pill pill-info" style="font-size:.62rem;padding:.12rem .38rem">${fmt(d.openings)} open</span>
+                  <span class="pill pill-info" style="font-size:.62rem;padding:.12rem .38rem">${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
                 </div>
               </div>
             </div>
@@ -2864,7 +3095,7 @@ function pathStep3HTML(){
                 <div class="text-[12.5px] font-bold text-ink-900 leading-tight clamp-2">${d.domain}</div>
                 <div class="flex items-center gap-1.5 mt-2">
                   <span class="ctc-pill" style="font-size:.66rem;padding:.15rem .42rem">₹${d.topCTC}L</span>
-                  <span class="pill pill-info" style="font-size:.62rem;padding:.12rem .38rem">${fmt(d.openings)} open</span>
+                  <span class="pill pill-info" style="font-size:.62rem;padding:.12rem .38rem">${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
                 </div>
               </div>
             </div>
@@ -2924,7 +3155,7 @@ function pathStep4HTML(){
           <h3 class="display text-2xl text-ink-900 mt-1 leading-tight">${d.domain}</h3>
           <div class="mt-2 flex flex-wrap gap-2">
             <span class="ctc-pill">₹${d.topCTC}L · top CTC</span>
-            <span class="pill pill-info">${fmt(d.openings)} openings / yr</span>
+            <span class="pill pill-info">${d.openings==null?'Opening count not reported':`${fmt(d.openings)} openings / yr`}</span>
             ${d.priority?`<span class="pill pill-priority">★ Priority Domain</span>`:''}
             <span class="pill" style="background:${pathState.drive==='above50'?'#FEF2F4':'#ECFDF5'};color:${pathState.drive==='above50'?'#9F1239':'#047857'};border:1px solid ${pathState.drive==='above50'?'#FCE4E8':'#D1FAE5'}">${pathState.drive==='above50'?'★ Top ≥ ₹15L':'Below ₹15L'} · ${b.short}</span>
           </div>
@@ -2995,7 +3226,7 @@ function pathStep4HTML(){
             <span class="lv-num" style="background:${lv.color}">${lv.k}</span>
             <div>
               <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${lv.color}">${lv.label}</div>
-              <div class="text-[10px] text-ink-500 mt-0.5">Year ${i+1} target</div>
+              <div class="text-[10px] text-ink-500 mt-0.5">${b.policyYears?'Policy-mapped stage':'Year '+(i+1)+' target'}</div>
             </div>
           </div>
           <div class="text-[12.5px] font-bold text-ink-900 leading-snug mb-3" title="${lv.cert}">${certA(lv.cert, lv.color)}</div>
@@ -3156,9 +3387,10 @@ function openMasterIndex(scroll=false){
 
 function masterIndexHTML(){
   const totalDomains = BRANCHES.reduce((s,b)=>s+b.domains.length,0);
-  const totalCerts = totalDomains * 4;
+  const totalCerts = BRANCHES.reduce((sum,b)=>sum+b.domains.reduce((count,d)=>count+(d.certifications?.length||4),0),0);
   const totalCompanies = new Set(BRANCHES.flatMap(b=>b.domains.flatMap(d=>d.companies))).size;
-  const totalOpens = BRANCHES.reduce((s,b)=>s+b.domains.reduce((q,d)=>q+(d.openings||0),0), 0);
+  const totalOpens = BRANCHES.filter(b=>b.openingsAvailable!==false).reduce((s,b)=>s+b.domains.reduce((q,d)=>q+(d.openings||0),0), 0);
+  const openingsMissing = BRANCHES.filter(b=>b.openingsAvailable===false).length;
 
   return `
   <header class="mb-6">
@@ -3177,7 +3409,7 @@ function masterIndexHTML(){
         <div class="kpi" style="min-width:120px"><div class="label">Departments</div><div class="val">${BRANCHES.length}</div></div>
         <div class="kpi" style="min-width:120px"><div class="label">Domains</div><div class="val">${totalDomains}</div></div>
         <div class="kpi" style="min-width:120px"><div class="label">Certifications</div><div class="val">${totalCerts}<span class="text-klef-700 text-sm">+</span></div></div>
-        <div class="kpi" style="min-width:120px"><div class="label">India Openings</div><div class="val">${(totalOpens/100000).toFixed(1)}<span class="text-klef-700 text-sm">L</span></div></div>
+        <div class="kpi" style="min-width:120px"><div class="label">Reported Openings</div><div class="val">${(totalOpens/100000).toFixed(1)}<span class="text-klef-700 text-sm">L</span></div><div class="sub">${openingsMissing} added policies do not quantify this</div></div>
       </div>
     </div>
   </header>
@@ -3289,17 +3521,17 @@ function miRowsHTML(){
             </div>
           </div>
         </td>
-        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certA(d.L0)}</div></td>
-        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certA(d.L1)}</div></td>
-        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certA(d.L2)}</div></td>
-        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certA(d.L3)}</div></td>
+        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certDisplay(d.L0,b)}</div></td>
+        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certDisplay(d.L1,b)}</div></td>
+        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certDisplay(d.L2,b)}</div></td>
+        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certDisplay(d.L3,b)}</div></td>
         <td>
           <div class="ctc-pill" style="font-size:.72rem;padding:.18rem .45rem">₹${d.topCTC}L</div>
           <div style="font-size:.62rem;color:#9CA3AF;margin-top:3px">top CTC</div>
         </td>
         <td>
-          <div class="num" style="font-weight:700;font-size:.85rem;color:#0F172A">${fmt(d.openings)}</div>
-          <div style="font-size:.62rem;color:#9CA3AF;margin-top:1px">/yr · India</div>
+          <div class="num" style="font-weight:700;font-size:.85rem;color:#0F172A">${d.openings==null?'—':fmt(d.openings)}</div>
+          <div style="font-size:.62rem;color:#9CA3AF;margin-top:1px">${d.openings==null?'not reported':'/yr · India'}</div>
         </td>
         <td>
           <div style="display:flex;flex-direction:column;gap:3px">
@@ -3373,16 +3605,16 @@ function chapterHTML(b){
       </div>
       <div class="flex flex-wrap gap-3">
         <div class="kpi" style="min-width:148px">
-          <div class="label">Top CTC</div><div class="val">${b.topCTCLabel}</div><div class="sub">2030 horizon</div>
+          <div class="label">Top CTC</div><div class="val">${b.topCTCLabel}</div><div class="sub">${b.salarySourceDate||'Policy horizon · 2026–2030'}</div>
         </div>
         <div class="kpi" style="min-width:148px">
-          <div class="label">Avg Placement</div><div class="val">₹${b.averageCTC}<span class="text-ink-500 text-sm"> LPA</span></div><div class="sub">target average</div>
+          <div class="label">Avg Placement</div><div class="val">₹${b.averageCTC}<span class="text-ink-500 text-sm"> LPA</span></div><div class="sub">Policy target · ${b.salarySourceDate||'2026–2030'}</div>
         </div>
         <div class="kpi" style="min-width:148px">
           <div class="label">Cohort · Faculty</div><div class="val">${fmt(b.cohort)}<span class="text-klef-700">+</span></div><div class="sub">${b.faculty}+ faculty</div>
         </div>
         <div class="kpi" style="min-width:148px">
-          <div class="label">India Openings · 2030</div><div class="val">${fmt(total)}</div><div class="sub">across this branch</div>
+          <div class="label">India Openings · 2030</div><div class="val">${total===null?'—':fmt(total)}</div><div class="sub">${total===null?'Not quantified in policy source':'Across this branch'}</div>
         </div>
       </div>
     </div>
@@ -3517,7 +3749,7 @@ function chapterHTML(b){
     </div>
   </section>
 
-  ${yearRoadmapHTML(b)}
+  ${b.policyYears ? policyRoadmapHTML(b) : yearRoadmapHTML(b)}
 
   <!-- BACK TO TOP -->
   <div class="mt-10 pt-6 border-t border-line-100 flex items-center justify-between flex-wrap gap-3">
@@ -3575,10 +3807,10 @@ function domainRowsHTML(b, state){
         </td>
         <td>
           <div class="cell cert-stack" onclick="event.stopPropagation()">
-            <div class="cert-line lv0"><span class="k">L0</span><span class="v" title="${d.L0}">${certA(d.L0)}</span></div>
-            <div class="cert-line lv1"><span class="k">L1</span><span class="v" title="${d.L1}">${certA(d.L1)}</span></div>
-            <div class="cert-line lv2"><span class="k">L2</span><span class="v" title="${d.L2}">${certA(d.L2)}</span></div>
-            <div class="cert-line lv3"><span class="k">L3</span><span class="v" title="${d.L3}">${certA(d.L3)}</span></div>
+            <div class="cert-line lv0"><span class="k">L0</span><span class="v" title="${d.L0}">${certDisplay(d.L0,b)}</span></div>
+            <div class="cert-line lv1"><span class="k">L1</span><span class="v" title="${d.L1}">${certDisplay(d.L1,b)}</span></div>
+            <div class="cert-line lv2"><span class="k">L2</span><span class="v" title="${d.L2}">${certDisplay(d.L2,b)}</span></div>
+            <div class="cert-line lv3"><span class="k">L3</span><span class="v" title="${d.L3}">${certDisplay(d.L3,b)}</span></div>
           </div>
         </td>
         <td>
@@ -3589,8 +3821,8 @@ function domainRowsHTML(b, state){
         </td>
         <td>
           <div class="cell">
-            <div class="num text-ink-900 font-semibold text-base">${fmt(d.openings)}</div>
-            <div class="text-[10.5px] text-ink-500">/ year · India</div>
+            <div class="num text-ink-900 font-semibold text-base">${d.openings==null?'—':fmt(d.openings)}</div>
+            <div class="text-[10.5px] text-ink-500">${d.openings==null?'not reported':'/ year · India'}</div>
           </div>
         </td>
         <td>
@@ -3642,7 +3874,7 @@ function domainDetailHTML(d, b){
       <h4 class="display text-2xl text-ink-900 mt-1.5 leading-tight">${d.domain}</h4>
       <div class="mt-2 flex flex-wrap items-center gap-2">
         <span class="ctc-pill">₹${d.topCTC}L · top CTC</span>
-        <span class="pill pill-info">${fmt(d.openings)} openings / yr</span>
+        <span class="pill pill-info">${d.openings==null?'Opening count not reported':`${fmt(d.openings)} openings / yr`}</span>
         ${d.priority?`<span class="pill pill-priority">★ Priority Domain</span>`:''}
       </div>
     </div>
@@ -3663,7 +3895,7 @@ function domainDetailHTML(d, b){
       </div>
 
       <div>
-        <div class="eyebrow"><span class="dot"></span> Certification Sequence — full vendor names</div>
+        <div class="eyebrow"><span class="dot"></span> Credential sequence · core skills → specialization</div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 mt-2">
           ${[
             {k:'L0',label:'Foundation',v:d.L0,cls:'lv0'},
@@ -3676,11 +3908,33 @@ function domainDetailHTML(d, b){
                 <span class="k">${l.k}</span>
                 <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label}</span>
               </div>
-              <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certA(l.v)}</div>
+              <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certDisplay(l.v,b,l.color)}</div>
             </div>
           `).join('')}
         </div>
       </div>
+
+      ${(()=>{
+        const mapped = TRIMESTER_CREDENTIALS.filter(item => item.matches==='all' || item.matches.some(([branchId,domainText]) => branchId===b.id && d.domain.includes(domainText)));
+        if(!mapped.length) return '';
+        return `<div>
+          <div class="eyebrow"><span class="dot"></span> Trimester add-ons mapped to ${d.domain}</div>
+          <ul class="mt-2 divide-y divide-line-100">${mapped.map(item=>`<li class="py-2.5">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+              <span class="text-[12.5px] font-semibold text-ink-900"><span class="text-klef-700">${item.term}</span> · ${item.name}</span>
+              <span class="pill pill-info">${item.level}</span>
+            </div>
+            <div class="mt-1 text-[11px] text-ink-600">Course: ${item.course} · Difficulty: ${item.difficulty}</div>
+          </li>`).join('')}</ul>
+          <p class="text-[10.5px] text-ink-500 mt-1">Stackable suggestions from the Y26 MBA sequence; choose the relevant option for this domain. Difficulty is indicative, and does not replace the program policy pathway. <a href="https://y26mba.klef.in/" target="_blank" rel="noopener" class="underline underline-offset-2">MBA source ↗</a></p>
+        </div>`;
+      })()}
+
+      ${d.certifications?.length?`<div>
+        <div class="eyebrow"><span class="dot"></span> Certification options · cost · policy salary band</div>
+        <ul class="mt-2 space-y-2">${d.certifications.map(cert=>`<li class="surface-inset p-3 text-[12px] text-ink-700">${cert}</li>`).join('')}</ul>
+        <p class="text-[10.5px] text-ink-500 mt-2">Salary ranges are policy-source role bands, not an uplift guaranteed by earning the credential.</p>
+      </div>`:''}
 
       <div>
         <div class="eyebrow"><span class="dot"></span> Hiring Companies (${d.companies.length})</div>
@@ -3763,7 +4017,8 @@ function matrixRolesHTML(b){
           <div class="grid grid-cols-2 gap-2 mt-4">
             <div class="surface-inset p-3">
               <div class="eyebrow"><span class="dot"></span> Annual Openings</div>
-              <div class="num font-display text-xl mt-1 text-ink-900">${fmt(m.openings)}</div>
+              <div class="num font-display text-xl mt-1 text-ink-900">${m.openings==null?'—':fmt(m.openings)}</div>
+              ${m.openings==null?'<div class="text-[10.5px] text-ink-500">Not stated in policy</div>':''}
             </div>
             <div class="surface-inset p-3">
               <div class="eyebrow"><span class="dot"></span> Top Hirers</div>
@@ -3802,7 +4057,7 @@ function matrixGridHTML(b){
               <div>
                 <div class="font-semibold text-ink-800 text-[11px] leading-tight">${r.spec.split('/')[0].trim()}</div>
                 <div class="ctc text-xs mt-1">₹${r.ctc}L</div>
-                <div class="text-[10px] text-ink-500">${(r.openings/1000).toFixed(0)}K open</div>
+                <div class="text-[10px] text-ink-500">${r.openings==null?'Volume not stated':`${(r.openings/1000).toFixed(0)}K open`}</div>
               </div>
             </div>
           `).join('')}
