@@ -52,6 +52,12 @@ else:
 LEVELS = [('L0', 'FOUNDATION'), ('L1', 'ASSOCIATE'), ('L2', 'PROFESSIONAL'), ('L3', 'SPECIALIST')]
 
 
+def cert_options(d, key, joiner):
+    """Both either/or credentials for one level: the listed one plus its same-level alternative."""
+    opts = [c for c in (d.get(key), (d.get('alt') or {}).get(key)) if c]
+    return joiner.join(opts) if opts else '—'
+
+
 # ---------- helpers ----------
 def fix(value):
     """Repair UTF-8 text that was saved as cp1252 mojibake (â‚¹ -> ₹, Â· -> ·)."""
@@ -333,7 +339,7 @@ def department_sheet(b, sub_w, index):
     # Certification ladder L0 -> L3, deepening tint
     for step, (key, name) in enumerate(LEVELS):
         strength = [0.55, 0.38, 0.2, 0.0][step]
-        grid_row(f'{key} · {name}', [d.get(key) or '—' for d in domains], bold=True,
+        grid_row(f'{key} · {name}\nany one of the two', [cert_options(d, key, '\n— or —\n') for d in domains], bold=True,
                  fill=tint(accent, [0.95, 0.9, 0.84, 0.78][step]), label_fill=tint(accent, strength),
                  label_color=INK if step < 2 else WHITE, h='center', v='center', minimum=28)
 
@@ -391,7 +397,7 @@ def department_sheet(b, sub_w, index):
     if b.get('policyNote'):
         notes.append(f"Note: {b['policyNote']}")
     notes.append(f"Salary source: {b.get('salarySourceDate', 'policy / market snapshot')}  ·  "
-                 'Level key: L0 = foundation, L1 = associate, L2 = professional, L3 = specialist  ·  '
+                 'Level key: L0 = foundation, L1 = associate, L2 = professional, L3 = specialist  ·  Each level lists two equivalent certifications: complete either one  ·  '
                  '★ = priority domain')
     note = '\n'.join(notes)
     box(ws, r, 1, r, last, note, size=8, italic=True, color=GREY, fill=GOLD_SOFT if b.get('policyNote') else SOFT,
@@ -506,7 +512,7 @@ def master_sheet():
     ws = wb.create_sheet('Master Data')
     ws.sheet_properties.tabColor = GREY
     heads = ['Department', 'Domain', 'Priority', 'Career role', 'Top CTC\n(LPA)', 'Market\nopenings',
-             'L0 · Foundation', 'L1 · Associate', 'L2 · Professional', 'L3 · Specialist',
+             'L0 · Foundation\n(either one)', 'L1 · Associate\n(either one)', 'L2 · Professional\n(either one)', 'L3 · Specialist\n(either one)',
              'Tools & technologies', 'Hiring companies', 'Capstone', 'Projects']
     widths = [13, 26, 9, 26, 9, 11, 24, 24, 24, 24, 30, 34, 36, 36]
     last = len(heads)
@@ -526,7 +532,7 @@ def master_sheet():
             role = d.get('role') or (matrix[i].get('role') if i < len(matrix) else '') or '—'
             vals = [b['short'], d['domain'], '★ Yes' if d.get('priority') else 'No', role,
                     d.get('topCTC'), d.get('openings') or '—',
-                    d.get('L0') or '—', d.get('L1') or '—', d.get('L2') or '—', d.get('L3') or '—',
+                    *[cert_options(d, key, '\nor  ') for key, _ in LEVELS],
                     ', '.join(d.get('tools', [])), ', '.join(d.get('companies', [])), d.get('capstone', ''),
                     '\n'.join(f"• {p['title']}" for p in d.get('projects', []))]
             stripe = tint(accent, 0.94) if i % 2 == 0 else WHITE

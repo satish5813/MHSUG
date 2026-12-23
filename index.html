@@ -223,10 +223,10 @@
   .truncate-1{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; }
   .clamp-2{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; line-height:1.25; }
 
-  /* Vertical L0-L3 stack — single line each, ellipsis if too long */
+  /* Vertical L0-L3 stack — each level lists its two either/or options */
   .cert-stack{ display:flex; flex-direction:column; gap:4px; min-width:0; }
   .cert-line{
-    display:flex; align-items:center; gap:.45rem; min-width:0;
+    display:flex; align-items:flex-start; gap:.45rem; min-width:0;
     padding:.25rem .5rem; border-radius:6px; border:1px solid;
   }
   .cert-line.lv0{ background:#EFF6FF; border-color:#DBEAFE; }
@@ -243,7 +243,7 @@
   .cert-line.lv3 .k{ background:#9F1239; }
   .cert-line .v{
     font-size:.72rem; font-weight:600; color:#0F172A;
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0;
+    min-width:0; line-height:1.3;
   }
 
   /* tighter chip for inside-cell use */
@@ -796,7 +796,7 @@
   }
   .cj-card:hover{ transform:translateY(-3px); box-shadow:0 6px 14px -4px rgba(15,23,42,.12); }
   .cj-card::after{
-    content:'↗'; position:absolute; top:7px; right:9px;
+    content:'↗'; position:absolute; top:7px; right:9px; pointer-events:none;
     opacity:.35; font-size:.78rem; transition:opacity .2s ease;
   }
   .cj-card:hover::after{ opacity:1; }
@@ -823,6 +823,18 @@
     display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
     min-height:1.8rem;
   }
+  .cert-or{
+    display:inline-block; margin:0 .4em; padding:0 .38em; border-radius:999px;
+    font-size:.82em; font-weight:800; font-style:italic; letter-spacing:.04em;
+    color:#6B7280; background:rgba(15,23,42,.06); vertical-align:baseline;
+  }
+  .cj-or{
+    display:flex; align-items:center; gap:6px; margin:3px 0 -2px;
+    font-size:.55rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#94A3B8;
+  }
+  .cj-or::before, .cj-or::after{ content:''; flex:1; height:1px; background:rgba(15,23,42,.12); }
+  a.cj-cert-name{ text-decoration:none; }
+  a.cj-cert-name:hover{ text-decoration:underline; }
   .cj-cert-foot{
     display:flex; align-items:center; justify-content:space-between;
     margin-top:auto; padding-top:6px;
@@ -1609,6 +1621,17 @@ function certDisplay(name, branch, color){
   return certA(name,color);
 }
 
+/* Either/or options at one level: the listed credential plus its same-level alternative */
+function certOptions(d, k){ return [d[k], d.alt && d.alt[k]].filter(Boolean); }
+function allCertNames(d){ return ['L0','L1','L2','L3'].flatMap(k=>certOptions(d,k)); }
+const CERT_OR = '<span class="cert-or">or</span>';
+function certPair(d, k, b, color){
+  const opts = certOptions(d,k);
+  if(!opts.length) return '<span class="text-ink-400">Not specified</span>';
+  return opts.map(c=>certDisplay(c,b,color)).join(CERT_OR);
+}
+function certPairTitle(d, k){ return certOptions(d,k).join('  OR  ').replace(/"/g,'&quot;'); }
+
 /* Resolve job roles for a domain (from matrix or generic mapping) */
 function rolesForDomain(b, d){
   const roles = [];
@@ -1668,18 +1691,23 @@ function certAnimSection(b){
         <div class="cj-domain-stats">
           <span class="ctc">₹${d.topCTC}L</span>
           <span>${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
-          <span title="Total path cost">${b.policyYears?'See policy cost list':`~₹${Math.round(totalDomainInr/1000)}K total`}</span>
+          <span title="Total path cost, taking the first option at each level">${b.policyYears?'See policy cost list':`~₹${Math.round(totalDomainInr/1000)}K total`}</span>
         </div>
       </div>
       <div class="cj-flow">
         ${levels.map((lv,i)=>{
-          const certName = lv.cert || 'No credential specified in source pathway';
-          const p = b.policyYears ? null : certPrice(certName);
-          const inrLabel = b.policyYears ? 'Policy map' : !p ? '?' : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
-          const isFree = p && p.inr===0;
-          const certCard = b.policyYears
-            ? `<div class="cj-card ${lv.cls}" title="${certName.replace(/"/g,'&quot;')}"><span class="cj-level-badge">${lv.k}</span><div class="cj-cert-name">${certName}</div><div class="cj-cert-foot"><span class="cj-cert-price">${inrLabel}</span></div></div>`
-            : `<a href="${lv.cert?certLink(certName):'#'}" ${lv.cert?'target="_blank" rel="noopener"':''} class="cj-card ${lv.cls}" title="${lv.cert?`Open ${certName.replace(/"/g,'&quot;')} — ${p?'~$'+p.usd+' / ₹'+(p.inr||'free'):'official site'}`:certName}"><span class="cj-level-badge">${lv.k}</span><div class="cj-cert-name">${certName}</div><div class="cj-cert-foot"><span class="cj-cert-price ${isFree?'free':''}">${lv.cert?inrLabel:'Not specified'}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></a>`;
+          const opts = certOptions(d, lv.k);
+          const certName = lv.cert || opts[0] || 'No credential specified in source pathway';
+          const p = b.policyYears ? null : (lv.cert ? certPrice(lv.cert) : null);
+          const inrLabel = b.policyYears ? 'Policy map' : !p ? (/\(.*free.*\)/i.test(certName)?'FREE':'Fee varies') : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
+          const isFree = inrLabel==='FREE';
+          const optHTML = opts.length
+            ? opts.map(c=> b.policyYears
+                ? `<div class="cj-cert-name" title="${c.replace(/"/g,'&quot;')}">${c}</div>`
+                : `<a href="${certLink(c)}" target="_blank" rel="noopener" class="cj-cert-name" title="Open ${c.replace(/"/g,'&quot;')}">${c}</a>`
+              ).join('<div class="cj-or">or</div>')
+            : `<div class="cj-cert-name">${certName}</div>`;
+          const certCard = `<div class="cj-card ${lv.cls}" title="${opts.length>1?'Complete either one of these two credentials':''}"><span class="cj-level-badge">${lv.k}${opts.length>1?' · ANY ONE':''}</span>${optHTML}<div class="cj-cert-foot"><span class="cj-cert-price ${isFree?'free':''}" title="${opts.length>1&&!b.policyYears?'Reference fee for the first option':''}">${opts.length>1&&!b.policyYears?'Option 1 · ':''}${inrLabel}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></div>`;
           return `
             ${certCard}
             ${i<3?`<span class="cj-arrow">→</span>`:''}
@@ -1697,7 +1725,7 @@ function certAnimSection(b){
           <div>
             <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Career Pathway Visualizer · All ${b.domains.length} Domains · L0 → L3</div>
               <h3 class="display text-xl text-ink-900 mt-1.5">Credential Journey: Foundations → Specialist</h3>
-            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. ${b.policyYears?'Source-listed fees and role salary bands are in each domain detail.':'Reference exam prices are shown in INR / USD.'}</p>
+            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. Each level offers two equivalent credentials — complete <strong class="text-ink-800">either one</strong>. ${b.policyYears?'Source-listed fees and role salary bands are in each domain detail.':'Reference exam prices are shown in INR / USD.'}</p>
           </div>
           <div class="flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
@@ -1717,7 +1745,7 @@ function certAnimSection(b){
         <!-- Cost summary -->
         ${b.policyYears ? `<div class="cj-cost-summary"><div><div class="label">Certification fees</div><div><strong>See policy cost list</strong></div></div><div><div class="label">Salary basis</div><div><strong>Policy estimates · ${b.salarySourceDate}</strong></div></div><div><div class="label">Domains in ${b.short}</div><div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div></div><div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">Costs vary by provider and exam.<br>Review the source-linked detail table.</div></div>` : `<div class="cj-cost-summary">
           <div>
-            <div class="label">Total path cost · all domains</div>
+            <div class="label">Total path cost · all domains · first option</div>
             <div><strong>~₹${Math.round(totalInr/1000)}K</strong> · <strong>~$${totalUsd.toLocaleString()}</strong></div>
           </div>
           <div>
@@ -2553,6 +2581,64 @@ const BRANCHES = [
   },
 ];
 
+/* ALT-CERTS:START */
+/* Second certification option at the same level: a student completes EITHER the listed L0-L3 credential OR this one. */
+const CERT_ALTERNATIVES = {
+  bba: {
+    'Digital Marketing & Social Media': ['Google Ads Search Certification (Skillshop · Free)', 'Meta Social Media Marketing Professional Certificate', 'DMI Certified Digital Marketing Professional (CDMP)', 'Meta Certified Media Buying Professional'],
+    'Business Analytics & Data': ['Microsoft Office Specialist: Excel Associate (MO-210)', 'IBM Data Analyst Professional Certificate', 'Alteryx Designer Core Certification (Free)', 'Tableau Certified Data Analyst'],
+    'Finance & FinTech': ['NSE Academy NCFM Financial Markets: A Beginner\'s Module', 'NISM Series V-A: Mutual Fund Distributors', 'Wall Street Prep Financial & Valuation Modeling', 'FRM Part I (GARP)'],
+    'Project Management & Operations': ['Lean Six Sigma Yellow Belt', 'Google Project Management Professional Certificate', 'Professional Scrum Master I (PSM I)', 'PRINCE2 Practitioner'],
+    'Human Resource Management': ['LinkedIn Learning Human Resources Foundations', 'aPHR - Associate Professional in Human Resources (HRCI)', 'SAP SuccessFactors Employee Central Associate', 'PHR - Professional in Human Resources (HRCI)'],
+    'Entrepreneurship & Strategy': ['Startup India Learning Program (Free)', 'Wharton Entrepreneurship Specialization (Coursera)', 'IIMBx Entrepreneurship MicroMasters (edX)', 'Venture Deals (Kauffman Fellows · Techstars)'],
+  },
+  bca: {
+    'Full Stack Web Development': ['freeCodeCamp Responsive Web Design Certification (Free)', 'IBM Front-End Developer Professional Certificate', 'Java Full Stack Developer (Oracle Java SE 17 OCP + Spring Boot)', 'AWS Certified Developer - Associate'],
+    'Cloud Computing': ['Microsoft Azure Fundamentals (AZ-900)', 'Microsoft Azure Administrator Associate (AZ-104)', 'Google Associate Cloud Engineer', 'Microsoft Azure Solutions Architect Expert (AZ-305)'],
+    'AI/ML & Data Science': ['PCEP - Certified Entry-Level Python Programmer', 'IBM Data Analyst Professional Certificate', 'Google Advanced Data Analytics Certificate', 'Google Cloud Professional Machine Learning Engineer'],
+    'Cybersecurity & Ethical Hacking': ['ISC2 Certified in Cybersecurity (CC)', 'Google Cybersecurity Professional Certificate', 'CompTIA PenTest+', 'Practical Network Penetration Tester (PNPT · TCM Security)'],
+    'Mobile App Development': ['Google Android Basics with Compose (Free)', 'Meta Android Developer Professional Certificate', 'Meta React Native Specialization', 'Meta iOS Developer Professional Certificate'],
+    'Database & Backend Engineering': ['HackerRank SQL (Basic) Skill Certification (Free)', 'Oracle Database SQL Certified Associate (1Z0-071)', 'Microsoft Azure Database Administrator Associate (DP-300)', 'Google Cloud Professional Cloud Database Engineer'],
+  },
+  bcom: {
+    'ACCA Applied Knowledge (Year 1 Foundation)': ['CIMA Certificate in Business Accounting (Registration)', 'CIMA BA1 Fundamentals of Business Economics', 'CIMA BA2 Fundamentals of Management Accounting', 'CIMA BA3 Fundamentals of Financial Accounting'],
+    'ACCA Applied Skills (Year 2 Associate)': ['CIMA BA4 Ethics, Corporate Governance & Business Law', 'CIMA Operational Level (E1 · P1 · F1)', 'ACCA Diploma in IFRS (DipIFR)', 'CIMA Management Level (E2 · P2 · F2)'],
+    'ACCA Strategic Professional (Year 3-4 Specialist)': ['ACCA Ethics & Professional Skills Module (EPSM)', 'CIMA E3 Strategic Management', 'CIMA F3 Financial Strategy', 'CIMA Strategic Case Study (CGMA)'],
+    'US CMA Part 1 (FP&A Track)': ['CFI Accounting Fundamentals (Free)', 'IMA FMAA - Financial & Managerial Accounting Associate', 'CFI FP&A Professional (FPAP)', 'AFP Certified Corporate FP&A Professional (FPAC) Part I'],
+    'US CMA Part 2 (Strategic Finance)': ['CFI Reading Financial Statements (Free)', 'CFI Corporate Finance Fundamentals', 'FRM Part I (GARP)', 'CFA Level I'],
+    'Excel + Power BI + Tally (Common Foundation)': ['Excel Skills for Business Specialization (Macquarie · Coursera)', 'QuickBooks Online ProAdvisor Certification (Free)', 'Google Data Analytics Certificate', 'Qlik Sense Business Analyst Certification'],
+  },
+  bsc: {
+    '3D Animation & Character Art': ['Blender 3D Modelling Essentials (Blender Studio)', 'Autodesk Certified User 3ds Max', 'Autodesk 3ds Max Certified Professional + Substance 3D Painter', 'Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)'],
+    'Game Development': ['Unreal Engine: Your First Game (Epic Developer Community · Free)', 'Epic Games Game Design Professional Certificate', 'Unreal Engine 5 C++ Developer (Unreal Authorized Training)', 'Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)'],
+    'VFX & Compositing': ['Blackmagic DaVinci Resolve Certified User', 'Blackmagic Fusion VFX Certified User', 'Boris FX Mocha Pro + Silhouette Certified Artist', 'Unreal Engine Virtual Production Specialist (Unreal Authorized Training)'],
+    'Motion Graphics': ['Adobe Certified Professional: Animate', 'Blackmagic DaVinci Resolve Certified User (Edit + Fusion)', 'Blender for Motion Design (Blender Studio)', 'School of Motion Advanced Motion Methods'],
+    'AR/VR Development': ['Google AR & VR: Introduction to Augmented Reality and ARCore', 'Meta AR Developer Professional Certificate', 'Extended Reality (XR) Specialization (University of Michigan · Coursera)', 'Unreal Engine XR Development Specialist (Unreal Authorized Training)'],
+  },
+  bballb: {
+    'Corporate & Commercial Law': ['SWAYAM / NPTEL Business & Corporate Law certificate', 'Contract Drafting & Negotiation Certificate (NUJS)', 'NISM Series III-A: Securities Intermediaries Compliance', 'Mergers & Acquisitions Certificate (NSE Academy)'],
+    'Intellectual Property Rights': ['NPTEL IP Rights & Patent Law certificate', 'FICCI IPEC Online Certificate Course on IPR', 'Trade Marks Agent Examination (CGPDTM)', 'WIPO Advanced Course on Patent Drafting / IP Management'],
+    'Cyber Law & Data Privacy': ['SWAYAM Cyber Law certificate', 'DSCI Certified Privacy Professional (DCPP)', 'CIPM · IAPP', 'ISO/IEC 27701 Lead Implementer (PECB)'],
+    'ADR & Arbitration': ['SWAYAM / NPTEL Alternative Dispute Resolution certificate', '40-hour Mediation Training · IIAM', 'CIArb Module 1: Law, Practice & Procedure of International Arbitration', 'SIMI Accredited Mediator (Level 1)'],
+    'Taxation & Compliance': ['Tally Prime with GST certificate', 'Certificate Course on GST · ICMAI', 'Certificate Course on TDS · ICMAI', 'ADIT - Advanced Diploma in International Taxation (CIOT)'],
+    'Legal Technology': ['Manupatra / SCC Online legal research certification', 'Legal Tech & Startups · IE Business School (Coursera)', 'Relativity Certified Pro (RelativityOne Review)', 'CEDS - Certified E-Discovery Specialist (ACEDS)'],
+  },
+  agri: {
+    'Precision Agriculture & Smart Farming': ['SWAYAM / NPTEL Precision Agriculture certificate', 'DJI Enterprise Agriculture Drone Certification', 'CCA Precision Agriculture Specialty (ASA)', 'ASPRS Certified Mapping Scientist - UAS'],
+    'Agricultural Biotechnology': ['SWAYAM / NPTEL Plant Biotechnology certificate', 'ABRCMS Certified Biotechnology Researcher', 'DBT NCS-TCP Tissue Culture Production training certificate', 'Registered Seed Technologist (RST · SCST)'],
+    'Food Science & Quality Assurance': ['FSSAI FoSTaC Basic Food Safety Supervisor', 'ISO 22000:2018 Internal Auditor', 'ISO 22000 Lead Auditor (CQI-IRCA)', 'BRCGS Food Safety / FSSC 22000 Lead Auditor'],
+    'Agribusiness & Supply Chain': ['SWAYAM Agricultural Marketing & Agribusiness certificate', 'NISM Series XVI: Commodity Derivatives', 'CILT International Diploma in Logistics & Transport', 'APICS CLTD - Logistics, Transportation & Distribution'],
+    'Soil, Water & GIS Management': ['IIRS-ISRO Basics of Remote Sensing, GIS & GNSS (Free)', 'Esri ArcGIS Pro Foundation', 'ASPRS Certified Remote Sensing Technologist', 'Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)'],
+    'Organic & Sustainable Farming': ['NCONF Certificate Course on Organic Farming', 'IFOAM Organic Academy - Organic Foundation Course', 'Rainforest Alliance Sustainable Agriculture Standard Auditor', 'ISO 14064 GHG Lead Verifier'],
+  },
+};
+const LEVEL_KEYS = ['L0','L1','L2','L3'];
+BRANCHES.forEach(b=>b.domains.forEach(d=>{
+  const alts = (CERT_ALTERNATIVES[b.id]||{})[d.domain];
+  if(alts) d.alt = Object.fromEntries(LEVEL_KEYS.map((k,i)=>[k, alts[i]]));
+}));
+/* ALT-CERTS:END */
+
 const $ = sel => document.querySelector(sel);
 const fmt = n => (+n).toLocaleString('en-IN');
 function totalOpenings(b){ return b.openingsAvailable===false ? null : b.matrix.reduce((s,m)=>s+m.openings,0); }
@@ -2594,7 +2680,7 @@ function yearRoadmapHTML(b){
       yr:1, level:'L0', label:'Year 1 — Foundation',
       color:'#1D4ED8', bg:'linear-gradient(135deg,#EFF6FF,#DBEAFE)', border:'#BFDBFE', yac:'rgba(29,78,216,.12)',
       tagline:'Build fundamentals, earn first certifications, explore domains.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L0})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L0')})).filter(x=>x.c.length),
       activities:['Domain orientation seminars','Core tool installation & lab setup','Internal Hackathon (KLEF HackFest)','MERN / domain tech familiarization','Competitive Programming (LeetCode Easy 50)','GitHub student pack activation'],
       internship: null,
       skills:['Programming fundamentals','Git & GitHub','Problem-solving basics','Domain tool exposure','Technical communication'],
@@ -2608,7 +2694,7 @@ function yearRoadmapHTML(b){
       yr:2, level:'L1', label:'Year 2 — Associate + Internship',
       color:'#047857', bg:'linear-gradient(135deg,#ECFDF5,#D1FAE5)', border:'#A7F3D0', yac:'rgba(4,120,87,.12)',
       tagline:'Earn associate certifications, build first portfolio projects, first internship.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L1})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L1')})).filter(x=>x.c.length),
       activities:['Domain capstone project (starter)','Open-source contribution (1 merged PR)','Resume v1.0 + LinkedIn + GitHub portfolio','Technical blog / LinkedIn article writing','External Hackathon participation','Industry guest lecture series'],
       internship:{
         label:'Summer Internship (Mandatory)',
@@ -2628,7 +2714,7 @@ function yearRoadmapHTML(b){
       yr:3, level:'L2', label:'Year 3 — Professional',
       color:'#B45309', bg:'linear-gradient(135deg,#FFFBEB,#FDE68A44)', border:'#FDE68A', yac:'rgba(180,83,9,.1)',
       tagline:'Professional certifications, 6-month internship, core campus drives.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L2})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L2')})).filter(x=>x.c.length),
       activities:['Major industry-grade capstone project','System design study (HLD/LLD)','LeetCode Medium × 150 + Mock Interviews','Resume v2.0 + portfolio site (GitHub Pages)','Core campus drive preparation','Technical article / research paper'],
       internship:{
         label:'6-Month Internship / Co-op (Strongly Recommended)',
@@ -2648,7 +2734,7 @@ function yearRoadmapHTML(b){
       yr:4, level:'L3', label:'Year 4 — Specialist & Placement',
       color:'#9F1239', bg:'linear-gradient(135deg,#FEF2F4,#FCE4E8)', border:'#FECDD3', yac:'rgba(159,18,57,.1)',
       tagline:'Specialist certifications, final year project, premium placement drives.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L3})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L3')})).filter(x=>x.c.length),
       activities:['Final year capstone / thesis (industry partner)','Mock interviews × 20 + HR rounds','Off-campus applications: GCCs, product firms, startups','LeetCode Hard + System Design (Grokking)','Salary negotiation workshop','Alumni mentorship sessions'],
       internship:{
         label:'Pre-Placement Offer (PPO) Conversion',
@@ -2702,7 +2788,7 @@ function yearRoadmapHTML(b){
           ${yr.certs.map(c=>`
             <div class="year-cert-item">
               <span class="year-cert-dot" style="background:${yr.color}88"></span>
-              <span><strong>${c.d}</strong> · ${certA(c.c)}</span>
+              <span><strong>${c.d}</strong> · ${c.c.map(n=>certDisplay(n,b)).join(CERT_OR)}</span>
             </div>
           `).join('')}
         </div>
@@ -3208,7 +3294,7 @@ function pathStep4HTML(){
           <g class="cg-label cg-label-${i}">
             <foreignObject x="${lv.cx-95}" y="${lv.cy+50}" width="190" height="90">
               <div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font-family:Inter,sans-serif;color:${lv.color}">
-                <div style="font-size:11px;font-weight:700;line-height:1.3;color:#0F172A;background:${lv.light};padding:5px 8px;border-radius:6px;border:1px solid ${lv.color}33;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${lv.cert}</div>
+                <div style="font-size:11px;font-weight:700;line-height:1.3;color:#0F172A;background:${lv.light};padding:5px 8px;border-radius:6px;border:1px solid ${lv.color}33;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden">${certOptions(d,lv.k).join(' <span style="font-weight:800;font-style:italic;color:'+lv.color+'">or</span> ') || 'Not specified'}</div>
               </div>
             </foreignObject>
           </g>
@@ -3229,7 +3315,8 @@ function pathStep4HTML(){
               <div class="text-[10px] text-ink-500 mt-0.5">${b.policyYears?'Policy-mapped stage':'Year '+(i+1)+' target'}</div>
             </div>
           </div>
-          <div class="text-[12.5px] font-bold text-ink-900 leading-snug mb-3" title="${lv.cert}">${certA(lv.cert, lv.color)}</div>
+          <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1">${certOptions(d,lv.k).length>1?'Complete either one':'Credential'}</div>
+          <div class="text-[12.5px] font-bold text-ink-900 leading-snug mb-3" title="${certPairTitle(d,lv.k)}">${certPair(d, lv.k, b, lv.color)}</div>
           <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1.5">Companies hiring at this level</div>
           <div class="flex flex-wrap gap-1">
             ${compsForLv.map(c=>`<span class="chip chip-comp" style="font-size:.62rem;padding:.12rem .42rem"><span class="b" style="background:${bulletColor(c)};width:14px;height:14px">${c[0]}</span>${c}</span>`).join('')}
@@ -3387,7 +3474,7 @@ function openMasterIndex(scroll=false){
 
 function masterIndexHTML(){
   const totalDomains = BRANCHES.reduce((s,b)=>s+b.domains.length,0);
-  const totalCerts = BRANCHES.reduce((sum,b)=>sum+b.domains.reduce((count,d)=>count+(d.certifications?.length||4),0),0);
+  const totalCerts = BRANCHES.reduce((sum,b)=>sum+b.domains.reduce((count,d)=>count+allCertNames(d).length,0),0);
   const totalCompanies = new Set(BRANCHES.flatMap(b=>b.domains.flatMap(d=>d.companies))).size;
   const totalOpens = BRANCHES.filter(b=>b.openingsAvailable!==false).reduce((s,b)=>s+b.domains.reduce((q,d)=>q+(d.openings||0),0), 0);
   const openingsMissing = BRANCHES.filter(b=>b.openingsAvailable===false).length;
@@ -3483,7 +3570,7 @@ function miRowsHTML(){
     if(q){
       domains = domains.filter(d=>{
         return d.domain.toLowerCase().includes(q) ||
-          [d.L0,d.L1,d.L2,d.L3].some(c=>c.toLowerCase().includes(q)) ||
+          allCertNames(d).some(c=>c.toLowerCase().includes(q)) ||
           d.companies.some(c=>c.toLowerCase().includes(q)) ||
           rolesForDomain(b,d).some(r=>r.toLowerCase().includes(q));
       });
@@ -3521,10 +3608,10 @@ function miRowsHTML(){
             </div>
           </div>
         </td>
-        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certDisplay(d.L0,b)}</div></td>
-        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certDisplay(d.L1,b)}</div></td>
-        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certDisplay(d.L2,b)}</div></td>
-        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certDisplay(d.L3,b)}</div></td>
+        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certPair(d,'L0',b)}</div></td>
+        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certPair(d,'L1',b)}</div></td>
+        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certPair(d,'L2',b)}</div></td>
+        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certPair(d,'L3',b)}</div></td>
         <td>
           <div class="ctc-pill" style="font-size:.72rem;padding:.18rem .45rem">₹${d.topCTC}L</div>
           <div style="font-size:.62rem;color:#9CA3AF;margin-top:3px">top CTC</div>
@@ -3769,7 +3856,7 @@ function domainRowsHTML(b, state){
     const q = state.filter.toLowerCase();
     rows = rows.filter(d=>{
       return d.domain.toLowerCase().includes(q) ||
-        [d.L0,d.L1,d.L2,d.L3].some(c=>c.toLowerCase().includes(q)) ||
+        allCertNames(d).some(c=>c.toLowerCase().includes(q)) ||
         d.tools.some(t=>t.toLowerCase().includes(q)) ||
         d.companies.some(c=>c.toLowerCase().includes(q));
     });
@@ -3807,10 +3894,10 @@ function domainRowsHTML(b, state){
         </td>
         <td>
           <div class="cell cert-stack" onclick="event.stopPropagation()">
-            <div class="cert-line lv0"><span class="k">L0</span><span class="v" title="${d.L0}">${certDisplay(d.L0,b)}</span></div>
-            <div class="cert-line lv1"><span class="k">L1</span><span class="v" title="${d.L1}">${certDisplay(d.L1,b)}</span></div>
-            <div class="cert-line lv2"><span class="k">L2</span><span class="v" title="${d.L2}">${certDisplay(d.L2,b)}</span></div>
-            <div class="cert-line lv3"><span class="k">L3</span><span class="v" title="${d.L3}">${certDisplay(d.L3,b)}</span></div>
+            <div class="cert-line lv0"><span class="k">L0</span><span class="v" title="${certPairTitle(d,'L0')}">${certPair(d,'L0',b)}</span></div>
+            <div class="cert-line lv1"><span class="k">L1</span><span class="v" title="${certPairTitle(d,'L1')}">${certPair(d,'L1',b)}</span></div>
+            <div class="cert-line lv2"><span class="k">L2</span><span class="v" title="${certPairTitle(d,'L2')}">${certPair(d,'L2',b)}</span></div>
+            <div class="cert-line lv3"><span class="k">L3</span><span class="v" title="${certPairTitle(d,'L3')}">${certPair(d,'L3',b)}</span></div>
           </div>
         </td>
         <td>
@@ -3895,7 +3982,7 @@ function domainDetailHTML(d, b){
       </div>
 
       <div>
-        <div class="eyebrow"><span class="dot"></span> Credential sequence · core skills → specialization</div>
+        <div class="eyebrow"><span class="dot"></span> Credential sequence · core skills → specialization · either option per level</div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 mt-2">
           ${[
             {k:'L0',label:'Foundation',v:d.L0,cls:'lv0'},
@@ -3908,7 +3995,7 @@ function domainDetailHTML(d, b){
                 <span class="k">${l.k}</span>
                 <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label}</span>
               </div>
-              <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certDisplay(l.v,b,l.color)}</div>
+              <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certPair(d,l.k,b,l.color)}</div>
             </div>
           `).join('')}
         </div>

@@ -26,6 +26,12 @@ wb = Workbook()
 wb.remove(wb.active)
 
 
+def cert_options(d, key, joiner):
+    """Both either/or credentials for one level: the listed one plus its same-level alternative."""
+    opts = [c for c in (d.get(key), (d.get('alt') or {}).get(key)) if c]
+    return joiner.join(opts) if opts else '—'
+
+
 def setup_sheet(ws, title, subtitle, end_col):
     ws.sheet_view.showGridLines = False
     ws.sheet_view.zoomScale = 75
@@ -118,23 +124,23 @@ for b in branches:
     ws.cell(4,1,'  |  '.join(f'{k}: {v}' for k,v in summary)).font = Font(name='Aptos', size=9, bold=True, color='374151')
     ws.cell(4,1).alignment = Alignment(wrap_text=True, vertical='center')
 
-    headers = ['Domain', 'Priority', 'Top CTC', 'L0 → L3 Certification Path', 'Tools / Technologies', 'Hiring Companies', 'Capstone', 'Source']
+    headers = ['Domain', 'Priority', 'Top CTC', 'L0 → L3 Certification Path\n(either option per level)', 'Tools / Technologies', 'Hiring Companies', 'Capstone', 'Source']
     add_header(ws, 5, headers)
     for r, d in enumerate(b['domains'], 6):
         source = ', '.join(d.get('resources', []))
-        cert_path = '\n'.join([f"L0  {d.get('L0','—')}", f"L1  {d.get('L1','—')}", f"L2  {d.get('L2','—')}", f"L3  {d.get('L3','—')}"])
+        cert_path = '\n'.join(f"{k}  {cert_options(d, k, '  OR  ')}" for k in ('L0', 'L1', 'L2', 'L3'))
         values = [d['domain'], 'Priority' if d.get('priority') else 'Standard', f"₹{d.get('topCTC')}L", cert_path, ', '.join(d.get('tools',[])), ', '.join(d.get('companies',[])), d.get('capstone',''), source]
         for c, value in enumerate(values, 1):
             cell = ws.cell(r,c,value)
             cell.border = border
             cell.alignment = Alignment(vertical='top', wrap_text=True, horizontal='left')
             cell.font = Font(name='Aptos', size=8)
-        ws.row_dimensions[r].height = 82
+        ws.row_dimensions[r].height = 128
         if d.get('priority'):
             ws.cell(r,2).fill = PatternFill('solid', fgColor='FEF2F4')
             ws.cell(r,2).font = Font(name='Aptos', size=8, bold=True, color='9F1239')
     add_table(ws, 5, 5+len(b['domains']), 8, f"{b['short'].replace(' ','')[:20]}Domains")
-    widths=[30,12,12,34,32,36,38,22]
+    widths=[28,11,11,54,28,32,34,18]
     for col,width in enumerate(widths,1):
         ws.column_dimensions[chr(64+col)].width=width
     ws.print_area=f'A1:H{5+len(b["domains"])}'
@@ -143,23 +149,23 @@ for b in branches:
 ws = wb.create_sheet('Master Index')
 setup_sheet(ws, 'Master Index', 'All departments, domains, role bands, CTC, companies and tools', 8)
 ws.page_setup.fitToHeight = 0
-headers=['Department','Domain','Priority','Role / Career','Top CTC','L0 → L3 Path','Hiring Companies','Tools']
+headers=['Department','Domain','Priority','Role / Career','Top CTC','L0 → L3 Path\n(either option per level)','Hiring Companies','Tools']
 add_header(ws,5,headers)
 r=6
 for b in branches:
     for d in b['domains']:
         role=d.get('role') or 'Career role mapped in policy domain'
-        cert_path='\n'.join([f"L0  {d.get('L0','—')}",f"L1  {d.get('L1','—')}",f"L2  {d.get('L2','—')}",f"L3  {d.get('L3','—')}"])
+        cert_path = '\n'.join(f"{k}  {cert_options(d, k, '  OR  ')}" for k in ('L0', 'L1', 'L2', 'L3'))
         values=[b['short'],d['domain'],'Yes' if d.get('priority') else 'No',role,f"₹{d.get('topCTC')}L",cert_path,', '.join(d.get('companies',[])),', '.join(d.get('tools',[]))]
         for c,value in enumerate(values,1):
             cell=ws.cell(r,c,value)
             cell.border=border
             cell.alignment=Alignment(vertical='top',wrap_text=True)
             cell.font=Font(name='Aptos',size=8)
-        ws.row_dimensions[r].height=48
+        ws.row_dimensions[r].height=104
         r+=1
 add_table(ws,5,r-1,8,'MasterIndex')
-widths=[16,30,12,34,12,38,38,34]
+widths=[14,26,10,28,10,56,34,30]
 for col,width in enumerate(widths,1): ws.column_dimensions[chr(64+col)].width=width
 ws.print_area=f'A1:H{r-1}'
 

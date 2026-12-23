@@ -18,6 +18,12 @@
         "L1": "Google Digital Marketing & E-commerce",
         "L2": "Meta Certified Digital Marketing Associate",
         "L3": "SEMrush SEO Toolkit Certification",
+        "alt": {
+          "L0": "Google Ads Search Certification (Skillshop · Free)",
+          "L1": "Meta Social Media Marketing Professional Certificate",
+          "L2": "DMI Certified Digital Marketing Professional (CDMP)",
+          "L3": "Meta Certified Media Buying Professional"
+        },
         "topCTC": 12,
         "openings": 60000,
         "focus": "Performance marketing, social media, SEO, MarTech, content strategy, AI-personalization for digital growth.",
@@ -78,6 +84,12 @@
         "L1": "Google Data Analytics Certificate",
         "L2": "Tableau Desktop Certified Specialist",
         "L3": "Power BI Data Analyst Associate (PL-300)",
+        "alt": {
+          "L0": "Microsoft Office Specialist: Excel Associate (MO-210)",
+          "L1": "IBM Data Analyst Professional Certificate",
+          "L2": "Alteryx Designer Core Certification (Free)",
+          "L3": "Tableau Certified Data Analyst"
+        },
         "topCTC": 14,
         "openings": 55000,
         "focus": "Excel, SQL, Tableau, Power BI for data-driven decision making and business intelligence.",
@@ -137,6 +149,12 @@
         "L1": "Bloomberg Market Concepts (BMC)",
         "L2": "Financial Modeling (FMVA) by CFI",
         "L3": "CFA Level I Foundation",
+        "alt": {
+          "L0": "NSE Academy NCFM Financial Markets: A Beginner's Module",
+          "L1": "NISM Series V-A: Mutual Fund Distributors",
+          "L2": "Wall Street Prep Financial & Valuation Modeling",
+          "L3": "FRM Part I (GARP)"
+        },
         "topCTC": 18,
         "openings": 35000,
         "focus": "Financial modeling, valuation, FinTech platforms, banking, equity research, Tally + SAP for finance roles.",
@@ -183,6 +201,12 @@
         "L1": "CAPM (Certified Associate Project Manager)",
         "L2": "Scrum Master Certification (CSM)",
         "L3": "PMP Preparation",
+        "alt": {
+          "L0": "Lean Six Sigma Yellow Belt",
+          "L1": "Google Project Management Professional Certificate",
+          "L2": "Professional Scrum Master I (PSM I)",
+          "L3": "PRINCE2 Practitioner"
+        },
         "topCTC": 14,
         "openings": 40000,
         "focus": "Agile, Scrum, project planning, operations excellence, Lean Six Sigma basics for business operations.",
@@ -230,6 +254,12 @@
         "L1": "LinkedIn Talent Solutions Certified",
         "L2": "SAP HCM Certification",
         "L3": "SHRM-CP / HR Analytics Pro",
+        "alt": {
+          "L0": "LinkedIn Learning Human Resources Foundations",
+          "L1": "aPHR - Associate Professional in Human Resources (HRCI)",
+          "L2": "SAP SuccessFactors Employee Central Associate",
+          "L3": "PHR - Professional in Human Resources (HRCI)"
+        },
         "topCTC": 12,
         "openings": 30000,
         "focus": "Talent acquisition, performance management, SAP HCM, HR analytics, compensation & benefits.",
@@ -274,6 +304,12 @@
         "L1": "Wadhwani Foundation Entrepreneur",
         "L2": "Y Combinator Startup School",
         "L3": "NSE Academy Startup Valuation",
+        "alt": {
+          "L0": "Startup India Learning Program (Free)",
+          "L1": "Wharton Entrepreneurship Specialization (Coursera)",
+          "L2": "IIMBx Entrepreneurship MicroMasters (edX)",
+          "L3": "Venture Deals (Kauffman Fellows · Techstars)"
+        },
         "topCTC": 15,
         "openings": 15000,
         "focus": "Business model design, lean startup, MVP, fundraising, pitch decks, founder mindset.",
@@ -502,6 +538,12 @@
         "L1": "Meta Front-End Developer Certificate",
         "L2": "MERN Stack Developer (MongoDB, Express, React, Node.js)",
         "L3": "Full Stack Architect (Advanced)",
+        "alt": {
+          "L0": "freeCodeCamp Responsive Web Design Certification (Free)",
+          "L1": "IBM Front-End Developer Professional Certificate",
+          "L2": "Java Full Stack Developer (Oracle Java SE 17 OCP + Spring Boot)",
+          "L3": "AWS Certified Developer - Associate"
+        },
         "topCTC": 14,
         "openings": 80000,
         "focus": "React, Node.js, MongoDB, Express, REST APIs, modern web frameworks for software industry hiring.",
@@ -563,6 +605,12 @@
         "L1": "AWS Solutions Architect Associate",
         "L2": "Google Cloud Digital Leader",
         "L3": "AWS Solutions Architect Professional",
+        "alt": {
+          "L0": "Microsoft Azure Fundamentals (AZ-900)",
+          "L1": "Microsoft Azure Administrator Associate (AZ-104)",
+          "L2": "Google Associate Cloud Engineer",
+          "L3": "Microsoft Azure Solutions Architect Expert (AZ-305)"
+        },
         "topCTC": 15,
         "openings": 50000,
         "focus": "AWS, Azure, GCP architecture, infrastructure as code, deployment, cloud security basics.",
@@ -611,6 +659,12 @@
         "L0": "Python for Data Science",
         "L1": "Google Data Analytics Certificate",
         "L2": "IBM Data Science Professional",
+        "alt": {
+          "L0": "PCEP - Certified Entry-Level Python Programmer",
+          "L1": "IBM Data Analyst Professional Certificate",
+          "L2": "Google Advanced Data Analytics Certificate",
+          "L3": "Google Cloud Professional Machine Learning Engineer"
+        },
         "topCTC": 14,
         "openings": 60000,
         "focus": "Python, TensorFlow, Pandas, ML algorithms, data visualization, basic deep learning.",
@@ -658,6 +712,12 @@
         "L1": "CompTIA Security+",
         "L2": "EC-Council CEH (Certified Ethical Hacker)",
         "L3": "Offensive Security OSCP",
+        "alt": {
+          "L0": "ISC2 Certified in Cybersecurity (CC)",
+          "L1": "Google Cybersecurity Professional Certificate",
+          "L2": "CompTIA PenTest+",
+          "L3": "Practical Network Penetration Tester (PNPT · TCM Security)"
+        },
         "topCTC": 18,
         "openings": 35000,
         "focus": "Penetration testing, ethical hacking, network security, vulnerability assessment, SOC operations.",
@@ -703,6 +763,12 @@
         "L1": "Google Associate Android Developer",
         "L2": "Flutter Development Certification",
         "L3": "iOS / Cross-Platform Architect",
+        "alt": {
+          "L0": "Google Android Basics with Compose (Free)",
+          "L1": "Meta Android Developer Professional Certificate",
+          "L2": "Meta React Native Specialization",
+          "L3": "Meta iOS Developer Professional Certificate"
+        },
         "topCTC": 12,
         "openings": 40000,
         "focus": "Flutter, React Native, native Android/iOS development for mobile-first applications.",
@@ -747,6 +813,12 @@
         "L1": "MySQL / PostgreSQL Developer",
         "L2": "MongoDB Associate Developer",
         "L3": "Database Architect (Oracle / SQL Server)",
+        "alt": {
+          "L0": "HackerRank SQL (Basic) Skill Certification (Free)",
+          "L1": "Oracle Database SQL Certified Associate (1Z0-071)",
+          "L2": "Microsoft Azure Database Administrator Associate (DP-300)",
+          "L3": "Google Cloud Professional Cloud Database Engineer"
+        },
         "topCTC": 12,
         "openings": 45000,
         "focus": "SQL, MongoDB, PostgreSQL, Firebase, REST APIs, microservices, database design.",
@@ -970,6 +1042,12 @@
         "L1": "Business & Technology (BT/F1)",
         "L2": "Management Accounting (MA/F2)",
         "L3": "Financial Accounting (FA/F3)",
+        "alt": {
+          "L0": "CIMA Certificate in Business Accounting (Registration)",
+          "L1": "CIMA BA1 Fundamentals of Business Economics",
+          "L2": "CIMA BA2 Fundamentals of Management Accounting",
+          "L3": "CIMA BA3 Fundamentals of Financial Accounting"
+        },
         "topCTC": 5,
         "openings": 18000,
         "focus": "ACCA Applied Knowledge - 3 papers covering organizational structure, costing, financial statements (B.Com Hons typically gets exemptions for these).",
@@ -1015,6 +1093,12 @@
         "L1": "Performance Management + Taxation (PM, TX)",
         "L2": "Financial Reporting + Audit & Assurance (FR, AA)",
         "L3": "Financial Management (FM/F9)",
+        "alt": {
+          "L0": "CIMA BA4 Ethics, Corporate Governance & Business Law",
+          "L1": "CIMA Operational Level (E1 · P1 · F1)",
+          "L2": "ACCA Diploma in IFRS (DipIFR)",
+          "L3": "CIMA Management Level (E2 · P2 · F2)"
+        },
         "topCTC": 8,
         "openings": 25000,
         "focus": "ACCA Applied Skills - 6 papers covering law, performance, tax, IFRS reporting, audit, financial management.",
@@ -1071,6 +1155,12 @@
         "L1": "Strategic Business Leader (SBL)",
         "L2": "Strategic Business Reporting (SBR)",
         "L3": "Optional Papers (AFM/APM/ATX/AAA)",
+        "alt": {
+          "L0": "ACCA Ethics & Professional Skills Module (EPSM)",
+          "L1": "CIMA E3 Strategic Management",
+          "L2": "CIMA F3 Financial Strategy",
+          "L3": "CIMA Strategic Case Study (CGMA)"
+        },
         "topCTC": 14,
         "openings": 15000,
         "focus": "ACCA Strategic Professional - 4 papers (2 essential + 2 optional). Case-based integrated leadership, advanced IFRS, specialization.",
@@ -1117,6 +1207,12 @@
         "L1": "External Financial Reporting + Cost Management",
         "L2": "Planning, Budgeting & Forecasting",
         "L3": "CMA Part 1 (FP&A) Full Exam Cleared",
+        "alt": {
+          "L0": "CFI Accounting Fundamentals (Free)",
+          "L1": "IMA FMAA - Financial & Managerial Accounting Associate",
+          "L2": "CFI FP&A Professional (FPAP)",
+          "L3": "AFP Certified Corporate FP&A Professional (FPAC) Part I"
+        },
         "topCTC": 9,
         "openings": 12000,
         "focus": "CMA Part 1 - Financial Planning, Performance, and Analytics. FP&A, costing, budgeting, internal controls, technology.",
@@ -1164,6 +1260,12 @@
         "L1": "Corporate Finance + Decision Analysis",
         "L2": "Risk Management + Investment Decisions",
         "L3": "CMA Part 2 (Strategic Financial Mgmt) Cleared",
+        "alt": {
+          "L0": "CFI Reading Financial Statements (Free)",
+          "L1": "CFI Corporate Finance Fundamentals",
+          "L2": "FRM Part I (GARP)",
+          "L3": "CFA Level I"
+        },
         "topCTC": 14,
         "openings": 10000,
         "focus": "CMA Part 2 - Strategic Financial Management. FSA, corporate finance, decision analysis, risk, investment, ethics.",
@@ -1208,6 +1310,12 @@
         "L1": "Tally Prime Professional",
         "L2": "Power BI Data Analyst (PL-300)",
         "L3": "Tableau Specialist",
+        "alt": {
+          "L0": "Excel Skills for Business Specialization (Macquarie · Coursera)",
+          "L1": "QuickBooks Online ProAdvisor Certification (Free)",
+          "L2": "Google Data Analytics Certificate",
+          "L3": "Qlik Sense Business Analyst Certification"
+        },
         "topCTC": 8,
         "openings": 30000,
         "focus": "Excel VBA + Power Query, Tally Prime for Indian taxation, Power BI for finance dashboards, Tableau.",
@@ -1443,6 +1551,12 @@
         "L1": "Autodesk Certified User Maya",
         "L2": "Autodesk Maya Certified Professional + ZBrush Pro",
         "L3": "SideFX Houdini Certified Artist (Character FX)",
+        "alt": {
+          "L0": "Blender 3D Modelling Essentials (Blender Studio)",
+          "L1": "Autodesk Certified User 3ds Max",
+          "L2": "Autodesk 3ds Max Certified Professional + Substance 3D Painter",
+          "L3": "Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)"
+        },
         "topCTC": 18,
         "openings": 8000,
         "focus": "Character modeling, rigging, animation pipelines using Maya, ZBrush, Substance Painter, Houdini for AAA studios.",
@@ -1503,6 +1617,12 @@
         "L1": "Unity Certified Associate: Game Developer",
         "L2": "Unity Certified Professional: Programmer",
         "L3": "Unity Certified Expert + Unreal Advanced Developer",
+        "alt": {
+          "L0": "Unreal Engine: Your First Game (Epic Developer Community · Free)",
+          "L1": "Epic Games Game Design Professional Certificate",
+          "L2": "Unreal Engine 5 C++ Developer (Unreal Authorized Training)",
+          "L3": "Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)"
+        },
         "topCTC": 22,
         "openings": 12000,
         "focus": "Unity, Unreal Engine, C#, C++, Blueprints, multiplayer, mobile, console, PC game development.",
@@ -1564,6 +1684,12 @@
         "L1": "Foundry Nuke Certified User",
         "L2": "Foundry Nuke Compositor + SideFX Houdini Artist FX",
         "L3": "Foundry Nuke Master + Houdini Effects TD",
+        "alt": {
+          "L0": "Blackmagic DaVinci Resolve Certified User",
+          "L1": "Blackmagic Fusion VFX Certified User",
+          "L2": "Boris FX Mocha Pro + Silhouette Certified Artist",
+          "L3": "Unreal Engine Virtual Production Specialist (Unreal Authorized Training)"
+        },
         "topCTC": 22,
         "openings": 7000,
         "focus": "Nuke, Houdini, After Effects for film, TV, OTT VFX. Compositing, FX, lighting, color grading.",
@@ -1620,6 +1746,12 @@
         "L1": "Adobe Certified After Effects + Premiere",
         "L2": "Maxon Cinema 4D Certified User",
         "L3": "Adobe Certified Expert AE + C4D Professional",
+        "alt": {
+          "L0": "Adobe Certified Professional: Animate",
+          "L1": "Blackmagic DaVinci Resolve Certified User (Edit + Fusion)",
+          "L2": "Blender for Motion Design (Blender Studio)",
+          "L3": "School of Motion Advanced Motion Methods"
+        },
         "topCTC": 14,
         "openings": 15000,
         "focus": "After Effects, Cinema 4D, kinetic typography, broadcast graphics for product / agency / OTT.",
@@ -1678,6 +1810,12 @@
         "L1": "Unity Certified Associate (VR) + Meta Spark Developer",
         "L2": "Unity Certified Professional VR + Google ARCore Pro",
         "L3": "Unity Expert XR + Meta Quest Advanced Developer",
+        "alt": {
+          "L0": "Google AR & VR: Introduction to Augmented Reality and ARCore",
+          "L1": "Meta AR Developer Professional Certificate",
+          "L2": "Extended Reality (XR) Specialization (University of Michigan · Coursera)",
+          "L3": "Unreal Engine XR Development Specialist (Unreal Authorized Training)"
+        },
         "topCTC": 20,
         "openings": 6000,
         "focus": "Unity XR, Unreal VR, ARKit, ARCore, Meta Spark, Vision Pro for immersive gaming, enterprise XR, education.",
@@ -1912,6 +2050,12 @@
         "L1": "Company Secretary (CS) Foundation",
         "L2": "CS / corporate law specialisation",
         "L3": "Corporate law practice readiness",
+        "alt": {
+          "L0": "SWAYAM / NPTEL Business & Corporate Law certificate",
+          "L1": "Contract Drafting & Negotiation Certificate (NUJS)",
+          "L2": "NISM Series III-A: Securities Intermediaries Compliance",
+          "L3": "Mergers & Acquisitions Certificate (NSE Academy)"
+        },
         "topCTC": 18,
         "openings": null,
         "focus": "Company law, corporate governance, mergers and acquisitions, SEBI compliance and commercial contracts.",
@@ -1961,6 +2105,12 @@
         "L1": "WIPO IP Certification",
         "L2": "Patent Agent Examination",
         "L3": "IP portfolio practice",
+        "alt": {
+          "L0": "NPTEL IP Rights & Patent Law certificate",
+          "L1": "FICCI IPEC Online Certificate Course on IPR",
+          "L2": "Trade Marks Agent Examination (CGPDTM)",
+          "L3": "WIPO Advanced Course on Patent Drafting / IP Management"
+        },
         "topCTC": 18,
         "openings": null,
         "focus": "Patent, trademark and copyright practice aligned to innovation, technology transfer and IP portfolio work.",
@@ -2008,6 +2158,12 @@
         "L1": "Cyber Law Certification Â· ASCL",
         "L2": "CIPP Â· IAPP",
         "L3": "Privacy counsel practice",
+        "alt": {
+          "L0": "SWAYAM Cyber Law certificate",
+          "L1": "DSCI Certified Privacy Professional (DCPP)",
+          "L2": "CIPM · IAPP",
+          "L3": "ISO/IEC 27701 Lead Implementer (PECB)"
+        },
         "topCTC": 20,
         "openings": null,
         "focus": "IT Act, Indiaâ€™s DPDP framework, GDPR concepts, incident response, privacy governance and cybercrime matters.",
@@ -2055,6 +2211,12 @@
         "L1": "ADR Practitioner Â· ICADR / CIArb",
         "L2": "Arbitration procedure",
         "L3": "Dispute-resolution practice",
+        "alt": {
+          "L0": "SWAYAM / NPTEL Alternative Dispute Resolution certificate",
+          "L1": "40-hour Mediation Training · IIAM",
+          "L2": "CIArb Module 1: Law, Practice & Procedure of International Arbitration",
+          "L3": "SIMI Accredited Mediator (Level 1)"
+        },
         "topCTC": 16,
         "openings": null,
         "focus": "Arbitration, mediation, negotiation, dispute resolution procedure and client representation.",
@@ -2100,6 +2262,12 @@
         "L1": "GST Practitioner Certificate",
         "L2": "Corporate Compliance Certificate",
         "L3": "Tax practice and filing readiness",
+        "alt": {
+          "L0": "Tally Prime with GST certificate",
+          "L1": "Certificate Course on GST · ICMAI",
+          "L2": "Certificate Course on TDS · ICMAI",
+          "L3": "ADIT - Advanced Diploma in International Taxation (CIOT)"
+        },
         "topCTC": 14,
         "openings": null,
         "focus": "GST, income tax, corporate tax, filings, company-secretarial compliance and regulatory workflows.",
@@ -2147,6 +2315,12 @@
         "L1": "LegalTech Certification",
         "L2": "AI contract review and e-discovery",
         "L3": "Legal operations analytics",
+        "alt": {
+          "L0": "Manupatra / SCC Online legal research certification",
+          "L1": "Legal Tech & Startups · IE Business School (Coursera)",
+          "L2": "Relativity Certified Pro (RelativityOne Review)",
+          "L3": "CEDS - Certified E-Discovery Specialist (ACEDS)"
+        },
         "topCTC": 18,
         "openings": null,
         "focus": "AI-assisted contract review, e-discovery, legal analytics, document automation and responsible legal operations.",
@@ -2406,6 +2580,12 @@
         "L1": "DGCA Remote Pilot Certificate",
         "L2": "Trimble Ag Software Certified Professional",
         "L3": "John Deere Precision Ag Specialist / Climate FieldView Advisor",
+        "alt": {
+          "L0": "SWAYAM / NPTEL Precision Agriculture certificate",
+          "L1": "DJI Enterprise Agriculture Drone Certification",
+          "L2": "CCA Precision Agriculture Specialty (ASA)",
+          "L3": "ASPRS Certified Mapping Scientist - UAS"
+        },
         "topCTC": 14,
         "openings": null,
         "focus": "Remote sensing, agricultural drones, precision field operations and farm-management software.",
@@ -2461,6 +2641,12 @@
         "L1": "ASCB Certified Plant Cell Biologist",
         "L2": "CSP Certified Seed Professional",
         "L3": "ISTA Seed Analyst / OECD Seed Scheme",
+        "alt": {
+          "L0": "SWAYAM / NPTEL Plant Biotechnology certificate",
+          "L1": "ABRCMS Certified Biotechnology Researcher",
+          "L2": "DBT NCS-TCP Tissue Culture Production training certificate",
+          "L3": "Registered Seed Technologist (RST · SCST)"
+        },
         "topCTC": 13,
         "openings": null,
         "focus": "Plant cell biology, seed quality, plant breeding, tissue culture and biotechnology research pathways.",
@@ -2515,6 +2701,12 @@
         "L1": "FSSAI Food Safety Supervisor (Advanced)",
         "L2": "HACCP Level 3",
         "L3": "SQF Practitioner / IFST Certified Food Scientist",
+        "alt": {
+          "L0": "FSSAI FoSTaC Basic Food Safety Supervisor",
+          "L1": "ISO 22000:2018 Internal Auditor",
+          "L2": "ISO 22000 Lead Auditor (CQI-IRCA)",
+          "L3": "BRCGS Food Safety / FSSC 22000 Lead Auditor"
+        },
         "topCTC": 15,
         "openings": null,
         "focus": "Food safety systems, quality assurance, HACCP, GFSI-aligned standards and export-oriented food operations.",
@@ -2569,6 +2761,12 @@
         "L1": "MANAGE Certified Agribusiness Manager",
         "L2": "APICS CSCP / CPIM",
         "L3": "CAIA Commodities Track (optional)",
+        "alt": {
+          "L0": "SWAYAM Agricultural Marketing & Agribusiness certificate",
+          "L1": "NISM Series XVI: Commodity Derivatives",
+          "L2": "CILT International Diploma in Logistics & Transport",
+          "L3": "APICS CLTD - Logistics, Transportation & Distribution"
+        },
         "topCTC": 18,
         "openings": null,
         "focus": "Agribusiness operations, commodity markets, procurement, planning, inventory and agricultural supply chains.",
@@ -2623,6 +2821,12 @@
         "L1": "CCA Certified Crop Adviser / Esri ArcGIS",
         "L2": "CPSS / Esri Professional Associate",
         "L3": "Trimble Agricultural Surveyor (optional)",
+        "alt": {
+          "L0": "IIRS-ISRO Basics of Remote Sensing, GIS & GNSS (Free)",
+          "L1": "Esri ArcGIS Pro Foundation",
+          "L2": "ASPRS Certified Remote Sensing Technologist",
+          "L3": "Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)"
+        },
         "topCTC": 14,
         "openings": null,
         "focus": "Soil science, crop advisory, water resource management, GIS and precision irrigation.",
@@ -2678,6 +2882,12 @@
         "L1": "NPOP Certified Organic Inspector",
         "L2": "GLOBALG.A.P. IFA Farm Auditor",
         "L3": "USDA NOP / ECOCERT Lead Auditor / Verra VCS",
+        "alt": {
+          "L0": "NCONF Certificate Course on Organic Farming",
+          "L1": "IFOAM Organic Academy - Organic Foundation Course",
+          "L2": "Rainforest Alliance Sustainable Agriculture Standard Auditor",
+          "L3": "ISO 14064 GHG Lead Verifier"
+        },
         "topCTC": 16,
         "openings": null,
         "focus": "Organic standards, farm audits, export compliance, sustainability assurance and emerging agricultural carbon markets.",
