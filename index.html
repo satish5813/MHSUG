@@ -1069,6 +1069,62 @@
     .year-card{ padding:16px 14px; }
   }
 
+  /* ── ≥1180px : desktop tables size to their container instead of scrolling ── */
+  @media(min-width:1180px){
+    .protbl, .mi-table{ table-layout:fixed; width:100%; min-width:0 !important; }
+    .protbl thead th, .mi-table thead th{
+      min-width:0 !important; white-space:normal; letter-spacing:.06em; overflow-wrap:break-word;
+    }
+    .protbl thead th, .protbl tbody td{ padding-left:9px; padding-right:9px; }
+    .protbl tbody td{ overflow-wrap:break-word; }
+    .protbl thead th:nth-child(1){ width:19% !important; }
+    .protbl thead th:nth-child(2){ width:27% !important; }
+    .protbl thead th:nth-child(3){ width:7% !important; }
+    .protbl thead th:nth-child(4){ width:9% !important; }
+    .protbl thead th:nth-child(5){ width:11% !important; }
+    .protbl thead th:nth-child(6){ width:12% !important; }
+    .protbl thead th:nth-child(7){ width:11% !important; }
+    .protbl thead th:nth-child(8){ display:none; }
+    .protbl tbody tr.dom-row > td:nth-child(8){ display:none; }
+    .protbl thead th:nth-child(9){ width:4% !important; }
+    .protbl thead th:last-child, .protbl tbody td:last-child{ padding-right:12px; padding-left:0; }
+    .protbl tbody tr.dom-row .clamp-2{ -webkit-line-clamp:4; }
+    .protbl .dicon{ width:34px; height:34px; border-radius:9px; }
+    .protbl .dicon svg{ width:19px; height:19px; }
+    .protbl td > .cell.flex{ gap:.6rem; }
+    .tool-cluster .chip{ display:inline-block; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+    .mi-table thead th, .mi-table tbody td{ padding-left:8px; padding-right:8px; overflow-wrap:break-word; }
+    .mi-table thead th{ font-size:.62rem; }
+    .mi-table thead th:nth-child(1){ width:13.5%; }
+    .mi-table thead th:nth-child(n+2):nth-child(-n+5){ width:13.5%; }
+    .mi-table thead th:nth-child(6){ width:7%; }
+    .mi-table thead th:nth-child(7){ width:7%; }
+    .mi-table thead th:nth-child(8){ width:9.5%; }
+    .mi-table thead th:nth-child(9){ width:9%; }
+    .mi-table thead th:nth-child(10),
+    .mi-table tbody tr > td:nth-child(10){ display:none; }
+    .mi-cert-cell{ max-width:none; }
+    .mi-table tbody tr:not(.mi-dept-row) > td:first-child .dicon{ display:none; }
+  }
+  /* wide desktop: room for the reference / source columns again */
+  @media(min-width:1440px){
+    .protbl thead th:nth-child(1){ width:18% !important; }
+    .protbl thead th:nth-child(2){ width:26% !important; }
+    .protbl thead th:nth-child(7){ width:10% !important; }
+    .protbl thead th:nth-child(8){ display:table-cell; width:4% !important; }
+    .protbl tbody tr.dom-row > td:nth-child(8){ display:table-cell; }
+    .protbl thead th:nth-child(9){ width:3% !important; }
+
+    .mi-table thead th:nth-child(1){ width:13%; }
+    .mi-table thead th:nth-child(n+2):nth-child(-n+5){ width:12.5%; }
+    .mi-table thead th:nth-child(8){ width:9%; }
+    .mi-table thead th:nth-child(9){ width:9%; }
+    .mi-table thead th:nth-child(10){ display:table-cell; width:6%; }
+    .mi-table tbody tr > td:nth-child(10){ display:table-cell; }
+    .mi-table tbody tr:not(.mi-dept-row) > td:first-child .dicon{ display:grid; }
+  }
+
   @media(max-width:380px){
     .logo-band img{ height:26px; }
     .sticky-top .btn{ padding:.55rem .75rem; font-size:.82rem; }
