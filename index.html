@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#FFFFFF" />
 <title>KLEF Skill Development · UG Career Pathways 2026–2030</title>
 <meta name="description" content="KL Deemed to be University · Skill Development Centre · Six undergraduate career pathways with mapped certifications, employers, and policy-based salary bands (2026–2030)." />
 
@@ -433,14 +434,6 @@
   }
   .sec-nav a:hover{ background:#FFFFFF; color:#0F172A; box-shadow:0 1px 2px rgba(15,23,42,.06); }
   .sec-nav a.active{ background:#FFFFFF; color:#0F172A; box-shadow:0 1px 2px rgba(15,23,42,.08); }
-  @media(max-width:640px){
-    #pages .sec-nav{ width:100%; max-width:100%; box-sizing:border-box; }
-    #pages #sec-sources .surface{ max-width:100%; overflow:hidden; }
-    #pages #sec-sources ul{ grid-template-columns:minmax(0,1fr); }
-    #pages #sec-sources li,
-    #pages #sec-sources li a,
-    #pages #sec-sources li a > div{ min-width:0; }
-  }
 
   /* Anchor scroll offset for sticky header + tabs (~130px) */
   #sec-certpath, #sec-workbook, #sec-matrix, #sec-pkgs, #sec-roadmap, #sec-sources {
@@ -871,6 +864,218 @@
     font-size:.62rem; font-weight:700; letter-spacing:.1em;
     text-transform:uppercase; color:#9CA3AF;
   }
+  /* ═══════════════════════════════════════
+     RESPONSIVE LAYER · phone / tablet
+  ════════════════════════════════════════ */
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; overflow-x:clip; }
+  body{ overflow-x:clip; }
+  img{ max-width:100%; }
+  button, a, .tab, .wiz-step{ -webkit-tap-highlight-color:transparent; }
+
+  /* long words / URLs never push a card wider than the screen */
+  #pages, #pages .surface, #pages .surface-inset{ min-width:0; }
+  #pages h2, #pages h3, #pages h4, #pages p{ overflow-wrap:break-word; }
+  #pages #sec-sources .surface{ max-width:100%; overflow:hidden; }
+  #pages #sec-sources li,
+  #pages #sec-sources li a,
+  #pages #sec-sources li a > div{ min-width:0; }
+
+  /* matrix grid sizing (role count comes from --roles) */
+  .matrix-grid{
+    grid-template-columns:minmax(200px,240px) repeat(var(--roles,4), minmax(110px,1fr));
+    min-width:calc(200px + var(--roles,4) * 120px);
+  }
+
+  /* mobile menu */
+  .menu-btn{
+    display:inline-grid; place-content:center; width:42px; height:42px; flex-shrink:0;
+    border-radius:10px; border:1px solid #E5E7EB; background:#FFFFFF; color:#0F172A;
+  }
+  .menu-btn[aria-expanded="true"]{ background:#0F172A; color:#FFFFFF; border-color:#0F172A; }
+  .mobile-menu{
+    display:grid; gap:4px; padding:8px 16px 14px;
+    border-top:1px solid #EEF0F3; background:#FFFFFF;
+  }
+  .mobile-menu[hidden]{ display:none; }
+  .mobile-menu a{
+    display:flex; align-items:center; justify-content:space-between; min-height:46px;
+    padding:.5rem .85rem; border-radius:10px; font-weight:600; font-size:.95rem; color:#1F2937;
+  }
+  .mobile-menu a:active{ background:#F5F6F8; }
+  .mobile-menu a.special{ background:linear-gradient(135deg,#FBF7E6,#FCE4E8); color:#9F1239; }
+  .mobile-menu a.master{ background:linear-gradient(135deg,#EFF6FF,#DBEAFE); color:#1D4ED8; }
+  @media(min-width:1180px){ .menu-btn, .mobile-menu{ display:none !important; } }
+
+  /* ── ≤1179px : journey rows stack, cards form a grid ── */
+  @media(max-width:1179px){
+    #branchTabs{ scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+    #branchTabs::-webkit-scrollbar{ display:none; }
+
+    .cj-row{ grid-template-columns:minmax(0,1fr); gap:12px; }
+    .cj-domain-meta{ flex-direction:row; flex-wrap:wrap; align-items:center; gap:8px 10px; }
+    .cj-domain-icon{ margin-bottom:0; flex-shrink:0; }
+    .cj-domain-name{ flex:1 1 60%; font-size:.9rem; }
+    .cj-domain-stats{ flex-basis:100%; margin-top:0; }
+    .cj-domain-stats > *{ font-size:.68rem; padding:.16rem .5rem; }
+    .cj-flow{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; overflow:visible; }
+    .cj-arrow{ display:none; }
+    .cj-card{ min-width:0; }
+    .cj-cert-name{ font-size:.76rem; -webkit-line-clamp:3; min-height:0; }
+    .cj-level-badge{ font-size:.6rem; }
+  }
+
+  @media(max-width:1023px){
+    .cj-flow{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  }
+
+  /* ── ≤1179px : wide tables become stacked cards ── */
+  @media(max-width:1179px){
+    .tbl-wrap{ overflow:visible; padding-bottom:0; }
+
+    /* Domain table */
+    .protbl{ display:block; min-width:0 !important; }
+    .protbl thead, .protbl tbody{ display:block; }
+    .protbl thead tr{
+      display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+      padding:10px 12px; background:#FAFAFA; border-bottom:1px solid #EEF0F3; border-radius:13px 13px 0 0;
+    }
+    .protbl thead tr::before{
+      content:'Sort by'; font-size:.66rem; font-weight:700; letter-spacing:.12em;
+      text-transform:uppercase; color:#9CA3AF;
+    }
+    .protbl thead th{ display:none; position:static; width:auto !important; min-width:0 !important; }
+    .protbl thead th.sortable{
+      display:inline-flex; align-items:center; gap:.35rem; min-height:36px;
+      padding:.4rem .85rem !important; border:1px solid #E5E7EB; border-radius:9999px;
+      background:#FFFFFF; color:#374151;
+    }
+    .protbl tbody tr{ display:block; }
+    .protbl tbody tr[hidden]{ display:none !important; }
+    .protbl tbody tr > td{ display:block; }
+    .protbl tbody tr.dom-row{
+      display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px;
+      position:relative; padding:16px 12px 16px 16px;
+      border-bottom:1px solid #EEF0F3; box-shadow:inset 4px 0 0 var(--ac, transparent);
+    }
+    .protbl tbody tr.dom-row > td{
+      padding:0 !important; border:0; min-width:0; box-shadow:none !important; grid-column:1 / -1;
+    }
+    .protbl tbody tr.dom-row > td:nth-child(1){ padding-right:34px !important; }
+    .protbl tbody tr.dom-row > td:nth-child(3),
+    .protbl tbody tr.dom-row > td:nth-child(4){
+      grid-column:auto; background:#FAFAFA; border:1px solid #EEF0F3; border-radius:10px; padding:10px 12px !important;
+    }
+    .protbl tbody tr.dom-row > td:nth-child(8){ display:none; }
+    .protbl tbody tr.dom-row > td:nth-child(9){
+      position:absolute; top:16px; right:10px; width:28px; height:28px;
+      display:grid; place-content:center; border-radius:8px; background:#F5F6F8;
+    }
+    .protbl tbody td[data-label]::before,
+    .mi-table tbody td[data-label]::before{
+      content:attr(data-label); display:block; margin-bottom:5px;
+      font-size:.62rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#9CA3AF;
+    }
+    .cert-line{ padding:.4rem .55rem; }
+    .cert-line .v{ font-size:.78rem; }
+    .protbl tbody tr.expand-row .pad{ padding:16px 12px 20px; }
+
+    /* Master index */
+    .mi-table{ display:block; min-width:0 !important; }
+    .mi-table thead{ display:none; }
+    .mi-table tbody{ display:block; }
+    .mi-table tbody tr{
+      display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px;
+      padding:14px 12px; border-bottom:1px solid #EEF0F3;
+    }
+    .mi-table tbody tr > td{ display:block; padding:0; border:0; min-width:0; grid-column:1 / -1; }
+    .mi-table tbody tr:hover td{ background:transparent; }
+    .mi-table tbody tr > td:nth-child(n+2):nth-child(-n+5){ grid-column:span 2; }
+    .mi-table tbody tr > td:nth-child(6),
+    .mi-table tbody tr > td:nth-child(7){
+      grid-column:span 2; background:#FAFAFA; border:1px solid #EEF0F3; border-radius:10px; padding:9px 12px;
+    }
+    .mi-table tbody tr.mi-dept-row{ display:block; padding:0; }
+    .mi-table tbody tr.mi-dept-row > td{ position:static; padding:14px 12px; }
+    .mi-cert-cell{ max-width:none; height:100%; padding:8px 10px; border-radius:9px; font-size:.76rem; }
+    .mi-table td[data-label="Job Roles"] > div{ flex-direction:row !important; flex-wrap:wrap; }
+  }
+
+  /* the SVG graph is unreadable when scaled this small; the level cards below carry the same path */
+  @media(max-width:760px){ .cert-graph-wrap{ display:none; } }
+
+  /* ── ≤640px : phone ── */
+  @media(max-width:640px){
+    #pages{ padding:18px 12px; border-radius:14px; }
+    #pages h2.display{ font-size:1.65rem; line-height:1.15; }
+    #pages h3.display{ font-size:1.3rem; line-height:1.2; }
+    #pages h4.display{ font-size:1.25rem; }
+    #pages .surface.p-5, #pages .surface.p-6{ padding:14px 12px; }
+    .dicon.lg{ width:46px; height:46px; border-radius:12px; }
+    .dicon.lg svg{ width:25px; height:25px; }
+    .eyebrow{ letter-spacing:.12em; }
+
+    /* KPI tiles: 2-up grid that always fits */
+    .kpi-row{ display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; width:100%; }
+    .kpi-row .kpi{ min-width:0 !important; }
+    .kpi{ padding:.8rem .85rem; }
+    .kpi .label{ font-size:.62rem; letter-spacing:.08em; }
+    .kpi .val{ font-size:1.45rem; overflow-wrap:anywhere; }
+    .kpi-row .kpi .val{ font-size:1.25rem; }
+
+    /* controls: full width, finger sized, no iOS zoom-on-focus */
+    .input{ font-size:16px !important; min-height:44px; }
+    #miDept{ width:100% !important; }
+    #pages .seg, #pages .drive-seg{ display:flex; width:100%; }
+    #pages .seg button, #pages .drive-seg button{ flex:1 1 0; min-height:40px; padding:.45rem .3rem; font-size:.78rem; text-align:center; }
+    .drive-box{ width:100%; align-items:stretch !important; }
+    .mi-filters > *{ width:100%; }
+    .mi-filters .mi-stat-pill{ justify-content:center; }
+    .btn{ min-height:44px; }
+    .tab{ min-height:40px; }
+
+    /* section jump nav: 2-column grid instead of a sideways scroller */
+    #pages .sec-nav{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; max-width:100%; box-sizing:border-box; overflow:visible; margin-bottom:20px; }
+    #pages .sec-nav a{ justify-content:center; min-height:40px; padding:.4rem .3rem; }
+
+    /* journey */
+    .cj-row{ padding:14px 12px; }
+    .cj-flow{ grid-template-columns:minmax(0,1fr); }
+    .cj-cost-summary{ flex-direction:column; align-items:flex-start; gap:10px; padding:12px; }
+    .cj-cost-summary > div:last-child{ margin-left:0 !important; }
+
+    /* domain / master cards */
+    .mi-table tbody tr > td:nth-child(n+2):nth-child(-n+5){ grid-column:1 / -1; }
+    #pages #sec-sources ul{ grid-template-columns:minmax(0,1fr); }
+
+    /* matrix grid: narrower columns + pinned company column */
+    .matrix-grid{
+      overflow:clip;
+      grid-template-columns:minmax(128px,150px) repeat(var(--roles,4), minmax(88px,1fr));
+      min-width:calc(128px + var(--roles,4) * 88px);
+    }
+    .matrix-cell{ padding:8px; }
+    .matrix-cell.row-head{ position:sticky; left:0; z-index:1; box-shadow:1px 0 0 #EEF0F3; }
+
+    /* wizard */
+    .wiz-stepper{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; padding:8px; margin-bottom:18px; }
+    .wiz-arrow{ display:none; }
+    .wiz-step{ padding:8px; min-width:0; }
+    .wiz-step > span:last-child{ min-width:0; overflow:hidden; }
+    .wiz-step > span:last-child > div{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .drive-choice-card{ padding:20px 16px; border-radius:16px; width:100%; }
+    .dept-pick-tile, .dom-pick-card{ width:100%; }
+    .wiz-actions{ width:100%; }
+    .wiz-actions .btn{ flex:1 1 auto; justify-content:center; }
+    .year-card{ padding:16px 14px; }
+  }
+
+  @media(max-width:380px){
+    .logo-band img{ height:26px; }
+    .sticky-top .btn{ padding:.55rem .75rem; font-size:.82rem; }
+  }
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{ animation-duration:.01ms !important; animation-delay:0s !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
+  }
 </style>
 </head>
 
@@ -884,7 +1089,7 @@
       <span class="hidden sm:inline-block w-px h-7 bg-line-200"></span>
       <img src="Skill Development Logo-01.png" alt="KLEF Skill Development" class="hidden sm:inline-block" />
     </a>
-    <nav class="hidden md:flex items-center gap-1 text-sm">
+    <nav class="hidden min-[1180px]:flex items-center gap-1 text-sm">
       <a href="#overview" class="tab">Departments</a>
       <a href="#workbook" class="tab">Career Pathways</a>
       <a href="#certpath" class="tab tab-special">★ Choose Cert Path</a>
@@ -894,9 +1099,20 @@
     <div class="flex items-center gap-2">
       <a href="#workbook" class="btn btn-primary">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        Explore Pathways
+        <span class="sm:hidden">Explore</span><span class="hidden sm:inline">Explore Pathways</span>
       </a>
+      <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
+  </div>
+  <nav id="mobileMenu" class="mobile-menu" aria-label="Site" hidden>
+    <a href="#overview">Departments <span aria-hidden="true">›</span></a>
+    <a href="#workbook">Career Pathways <span aria-hidden="true">›</span></a>
+    <a href="#certpath" class="special">★ Choose Cert Path <span aria-hidden="true">›</span></a>
+    <a href="#masterindex" class="master">▦ Master Index <span aria-hidden="true">›</span></a>
+    <a href="#colophon">About <span aria-hidden="true">›</span></a>
+  </nav>
 </header>
 
 <!-- HERO -->
@@ -1727,7 +1943,7 @@ function certAnimSection(b){
               <h3 class="display text-xl text-ink-900 mt-1.5">Credential Journey: Foundations → Specialist</h3>
             <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. Each level offers two equivalent credentials — complete <strong class="text-ink-800">either one</strong>. ${b.policyYears?'Source-listed fees and role salary bands are in each domain detail.':'Reference exam prices are shown in INR / USD.'}</p>
           </div>
-          <div class="flex flex-col items-end gap-2">
+          <div class="drive-box flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
             <div class="drive-seg" id="drivePathway">
               <button data-drive="all" class="active">All Drives</button>
@@ -2948,6 +3164,8 @@ function renderTabs(activeId){
     </button>
   `;
   branchTabs.innerHTML = branchHTML + specialTab;
+  const activeTab = branchTabs.querySelector('.tab.active');
+  if(activeTab) branchTabs.scrollLeft = activeTab.offsetLeft - (branchTabs.clientWidth - activeTab.offsetWidth)/2;
   branchTabs.querySelectorAll('[data-branch]').forEach(el=> el.addEventListener('click', ()=> openBranch(el.dataset.branch, true)));
   branchTabs.querySelectorAll('[data-pickpath]').forEach(el=> el.addEventListener('click', ()=> openCertPathPicker(true)));
   branchTabs.querySelectorAll('[data-pickmaster]').forEach(el=> el.addEventListener('click', ()=> openMasterIndex(true)));
@@ -3236,7 +3454,7 @@ function pathStep4HTML(){
       <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 18% 70%,${ac}10,transparent 60%),radial-gradient(ellipse at 82% 30%,#9F123910,transparent 60%)"></div>
       <div class="relative flex items-start gap-4 flex-wrap">
         <div class="dicon lg" style="--ac:${ac};background:${ac}14;border-color:${ac}33;color:${ac}">${icon(ic)}</div>
-        <div class="min-w-0 flex-1">
+        <div class="min-w-0 flex-1 basis-[190px]">
           <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Step 4 of 4 · Your Pathway</div>
           <h3 class="display text-2xl text-ink-900 mt-1 leading-tight">${d.domain}</h3>
           <div class="mt-2 flex flex-wrap gap-2">
@@ -3247,7 +3465,7 @@ function pathStep4HTML(){
           </div>
           <p class="mt-3 text-sm text-ink-600 leading-relaxed">${d.focus||''}</p>
         </div>
-        <div class="flex flex-col gap-2">
+        <div class="wiz-actions flex flex-row flex-wrap md:flex-col gap-2">
           <button class="btn btn-ghost text-xs" data-pick-back="3">← Pick another domain</button>
           <button class="btn btn-ghost text-xs" data-pick-restart="1">⟲ Restart wizard</button>
         </div>
@@ -3379,7 +3597,7 @@ function pathStep4HTML(){
       <div class="text-xs text-ink-500">
         Pathway built on KLEF Skill Development Centre · Career Pathways · 2026 – 2030
       </div>
-      <div class="flex gap-2">
+      <div class="wiz-actions flex flex-wrap gap-2">
         <button class="btn btn-ghost" data-pick-back="3">← Change domain</button>
         <button class="btn btn-primary" data-pick-restart="1">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 0 1 16-5l3-3v8h-8l3-3a6 6 0 0 0-11 3"/></svg>
@@ -3492,7 +3710,7 @@ function masterIndexHTML(){
           <p class="mt-2 text-ink-600 max-w-2xl">Every department · every domain · every certification level — with package, job roles, hiring companies and source links. Click any cert name to open the official certification page.</p>
         </div>
       </div>
-      <div class="grid grid-cols-2 gap-2">
+      <div class="kpi-row grid grid-cols-2 gap-2">
         <div class="kpi" style="min-width:120px"><div class="label">Departments</div><div class="val">${BRANCHES.length}</div></div>
         <div class="kpi" style="min-width:120px"><div class="label">Domains</div><div class="val">${totalDomains}</div></div>
         <div class="kpi" style="min-width:120px"><div class="label">Certifications</div><div class="val">${totalCerts}<span class="text-klef-700 text-sm">+</span></div></div>
@@ -3503,9 +3721,9 @@ function masterIndexHTML(){
 
   <!-- FILTERS -->
   <div class="mi-filters">
-    <div class="relative">
+    <div class="relative w-full sm:w-auto">
       <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-400" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="miSearch" class="input pl-9 text-sm w-72" placeholder="Search domain, cert, company, role…" />
+      <input id="miSearch" class="input pl-9 text-sm w-full sm:w-72" placeholder="Search domain, cert, company, role…" />
     </div>
     <div class="seg" id="miDrive">
       <button data-drive="all" class="active">All Drives</button>
@@ -3620,18 +3838,18 @@ function miRowsHTML(){
           <div class="num" style="font-weight:700;font-size:.85rem;color:#0F172A">${d.openings==null?'—':fmt(d.openings)}</div>
           <div style="font-size:.62rem;color:#9CA3AF;margin-top:1px">${d.openings==null?'not reported':'/yr · India'}</div>
         </td>
-        <td>
+        <td data-label="Job Roles">
           <div style="display:flex;flex-direction:column;gap:3px">
             ${roles.slice(0,3).map(r=>`<span style="font-size:.66rem;font-weight:600;color:#374151;background:#FAFAFA;border:1px solid #EEF0F3;padding:.16rem .42rem;border-radius:5px;line-height:1.25">${r}</span>`).join('')}
           </div>
         </td>
-        <td>
+        <td data-label="Top Companies">
           <div class="lchip-stack mb-1">
             ${topComp.map(c=>`<span class="lchip" style="background:${bulletColor(c)};width:18px;height:18px;font-size:.56rem" title="${c}">${c[0]}</span>`).join('')}
           </div>
           <div style="font-size:.66rem;color:#374151;line-height:1.25">${topComp.join(' · ')}${d.companies.length>4?' <span style="color:#9F1239;font-weight:600">+'+(d.companies.length-4)+'</span>':''}</div>
         </td>
-        <td>
+        <td data-label="Sources">
           <div style="display:flex;flex-wrap:wrap;gap:3px">
             ${d.resources.slice(0,3).map(s=>`<a href="${SOURCES[s]}" target="_blank" rel="noopener" style="font-size:.6rem;font-weight:600;background:#FAFAFA;color:#374151;padding:.14rem .42rem;border-radius:4px;border:1px solid #EEF0F3;text-decoration:none" title="${SRC_LABEL[s]||s}">${(SRC_LABEL[s]||s).split(' ')[0]} ↗</a>`).join('')}
             ${d.resources.length>3?`<span style="font-size:.6rem;color:#9F1239;font-weight:600">+${d.resources.length-3}</span>`:''}
@@ -3690,7 +3908,7 @@ function chapterHTML(b){
           <p class="mt-2 text-ink-600 max-w-2xl">${b.tagline}</p>
         </div>
       </div>
-      <div class="flex flex-wrap gap-3">
+      <div class="kpi-row flex flex-wrap gap-3">
         <div class="kpi" style="min-width:148px">
           <div class="label">Top CTC</div><div class="val">${b.topCTCLabel}</div><div class="sub">${b.salarySourceDate||'Policy horizon · 2026–2030'}</div>
         </div>
@@ -3747,10 +3965,10 @@ function chapterHTML(b){
         <h3 class="display text-2xl text-ink-900 mt-1">Domain-wise Certification Path, Companies, Tools & Projects</h3>
         <p class="text-sm text-ink-600 mt-1">One row per domain — cert path · packages · openings · companies · tools · projects · resources. Click any row to expand.</p>
       </div>
-      <div class="flex items-center gap-2 flex-wrap">
-        <div class="relative">
+      <div class="flex items-center gap-2 flex-wrap w-full sm:w-auto">
+        <div class="relative w-full sm:w-auto">
           <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-400" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="domFilter" class="input pl-9 text-sm w-52" placeholder="Filter domains, tools, companies…" />
+          <input id="domFilter" class="input pl-9 text-sm w-full sm:w-52" placeholder="Filter domains, tools, companies…" />
         </div>
         <div class="seg" id="ctcFilter">
           <button data-min="0" class="active">All</button>
@@ -3793,7 +4011,7 @@ function chapterHTML(b){
         <h3 class="display text-2xl text-ink-900 mt-1">Companies × Roles Matrix</h3>
         <p class="text-sm text-ink-600 mt-1">Which companies hire for which roles, with openings and CTC per role.</p>
       </div>
-      <div class="seg" id="matrixView">
+      <div class="seg w-full sm:w-auto" id="matrixView">
         <button data-view="roles" class="active">Role View</button>
         <button data-view="grid">Companies × Roles Grid</button>
       </div>
@@ -3912,7 +4130,7 @@ function domainRowsHTML(b, state){
             <div class="text-[10.5px] text-ink-500">${d.openings==null?'not reported':'/ year · India'}</div>
           </div>
         </td>
-        <td>
+        <td data-label="Companies">
           <div class="cell">
             <div class="lchip-stack mb-1.5">
               ${compPreview.map(c=>`<span class="lchip" style="background:${bulletColor(c)}" title="${c}">${c[0]}</span>`).join('')}
@@ -3921,13 +4139,13 @@ function domainRowsHTML(b, state){
             ${compMore>0?`<div class="text-[10.5px] text-klef-700 font-semibold mt-0.5">+${compMore} more</div>`:''}
           </div>
         </td>
-        <td>
+        <td data-label="Tools &amp; Tech">
           <div class="cell tool-cluster">
             ${toolPreview.map(t=>`<span class="chip chip-xs" title="${t}">${t}</span>`).join('')}
             ${toolMore>0?`<span class="chip chip-xs" style="background:#FEF2F4;color:#9F1239;border-color:#FCE4E8">+${toolMore}</span>`:''}
           </div>
         </td>
-        <td>
+        <td data-label="Projects">
           <div class="cell">
             <div class="text-[12px] text-ink-800 font-medium clamp-2 leading-snug" title="${d.projects[0]?.title||''}">${d.projects[0]?.title||'—'}</div>
             ${d.projects.length>1?`<div class="text-[10.5px] text-klef-700 font-semibold mt-1">+${d.projects.length-1} more</div>`:''}
@@ -4137,7 +4355,7 @@ function matrixGridHTML(b){
     <div class="surface p-4">
       <p class="text-xs text-ink-500 mb-3">Each cell shows whether the company hires for that role (●). Roles ordered by CTC.</p>
       <div class="overflow-x-auto">
-        <div class="matrix-grid" style="grid-template-columns: minmax(200px, 240px) repeat(${roles.length}, minmax(110px, 1fr)); min-width:${200 + roles.length*120}px">
+        <div class="matrix-grid" style="--roles:${roles.length}">
           <div class="matrix-cell head row-head" style="font-size:.7rem">Company</div>
           ${roles.map(r=>`
             <div class="matrix-cell head">
@@ -4316,6 +4534,7 @@ function runCounters(){
 }
 
 /* boot */
+document.getElementById('live-market-date').textContent = livePageDate();
 renderBranchGrid();
 const hash = location.hash;
 if(hash === '#certpath'){
@@ -4328,6 +4547,19 @@ if(hash === '#certpath'){
 }
 runCounters();
 new IntersectionObserver(entries=>{ if(entries.some(e=>e.isIntersecting)) runCounters(); },{ threshold:.4 }).observe(document.getElementById('top'));
+
+/* Mobile menu */
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+function setMenu(open){
+  mobileMenu.hidden = !open;
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+menuBtn.addEventListener('click', ()=> setMenu(mobileMenu.hidden));
+mobileMenu.addEventListener('click', e=>{ if(e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') setMenu(false); });
+window.addEventListener('resize', ()=>{ if(window.innerWidth>=1180) setMenu(false); });
 
 /* Intercept clicks on top-nav special links */
 document.querySelectorAll('a[href="#certpath"]').forEach(a=>{
