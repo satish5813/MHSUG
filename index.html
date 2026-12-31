@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#FFFFFF" />
 <title>KLEF Skill Development · UG Career Pathways 2026–2030</title>
-<meta name="description" content="KL Deemed to be University · Skill Development Centre · Six undergraduate career pathways with mapped certifications, employers, and policy-based salary bands (2026–2030)." />
+<meta name="description" content="KL Deemed to be University · Skill Development Centre · Seven undergraduate programs, 37 career pathways with industry certifications at every level, and campus-wise student and faculty targets (2026–2030)." />
 
 <link rel="icon" href="Havish new_logo_KL logo1 (1).png" />
 
@@ -1132,6 +1132,108 @@
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{ animation-duration:.01ms !important; animation-delay:0s !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
   }
+
+  /* Campus-wise targets inside each Credential Journey row */
+  .cj-targets{ margin-top:8px; border-collapse:separate; border-spacing:0; font-size:.66rem; border:1px solid #E5E7EB; border-radius:8px; overflow:hidden; background:#FFFFFF; }
+  .cj-targets th, .cj-targets td{ padding:3px 7px; text-align:center; border-bottom:1px solid #F3F4F6; font-variant-numeric:tabular-nums; }
+  .cj-targets thead th{ background:#1F2937; color:#FFFFFF; font-size:.56rem; font-weight:700; letter-spacing:.06em; border-bottom:0; }
+  .cj-targets tbody th{ text-align:left; font-weight:700; color:#4B5563; background:#FAFAFA; }
+  .cj-targets tbody tr:last-child th, .cj-targets tbody tr:last-child td{ border-bottom:0; }
+  .cj-targets td{ font-weight:800; font-size:.74rem; }
+  .cj-targets td.vza{ color:#1D4ED8; } .cj-targets td.hyd{ color:#9F1239; }
+  .cj-targets td.tot{ color:#0F172A; background:#F5F6F8; }
+  .cj-targets td.zero{ color:#C2C7CF; font-weight:600; }
+
+  /* ── Target tables: programme × campus, and pathway × level plan ── */
+  .tgt-wrap{ border:1px solid #E5E7EB; border-radius:14px; overflow:hidden; background:#FFFFFF; box-shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 24px -16px rgba(15,23,42,.12); }
+  .tgt-scroll{ overflow-x:auto; }
+  .tgt{ width:100%; border-collapse:separate; border-spacing:0; table-layout:fixed; font-size:.8rem; }
+  .tgt-plan{ min-width:1060px; }
+  .tgt-ov{ min-width:860px; }
+  .tgt th{
+    background:#1F2937; color:#FFFFFF; font-weight:700; font-size:.7rem; line-height:1.25;
+    padding:9px 6px; text-align:center; vertical-align:middle;
+    border-right:1px solid rgba(255,255,255,.14); border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  .tgt th.left{ text-align:left; padding-left:14px; }
+  .tgt th.grp{ font-size:.62rem; letter-spacing:.12em; text-transform:uppercase; }
+  .tgt th.lv0{ background:#1D4ED8; } .tgt th.lv1{ background:#047857; }
+  .tgt th.lv2{ background:#B45309; } .tgt th.lv3{ background:#9F1239; }
+  .tgt th small{ display:block; font-size:.64rem; font-weight:600; opacity:.86; margin-top:1px; }
+  .tgt thead tr:first-child th:last-child, .tgt thead tr:last-child th:last-child{ border-right:0; }
+  .tgt td{ padding:12px 10px; border-bottom:1px solid #EEF0F3; border-right:1px solid #F3F4F6; vertical-align:middle; color:#1F2937; }
+  .tgt td:last-child{ border-right:0; }
+  .tgt tbody tr:last-child td{ border-bottom:0; }
+  .tgt .t-sno{ text-align:center; color:#6B7280; font-variant-numeric:tabular-nums; font-weight:600; padding-left:4px; padding-right:4px; }
+  .tgt .t-name{ font-weight:700; color:#0F172A; background:#FAFAFA; line-height:1.3; }
+  .tgt .t-prog{ display:flex; align-items:center; gap:.6rem; min-width:0; }
+  .tgt .t-prog .dicon{ width:30px; height:30px; border-radius:8px; flex:none; }
+  .tgt .t-sub{ display:block; font-size:.68rem; font-weight:500; color:#6B7280; margin-top:2px; }
+  .tgt .t-only-m{ display:none; }
+  .tgt .t-num{ text-align:center; font-weight:700; font-size:.92rem; font-variant-numeric:tabular-nums; padding-left:2px; padding-right:2px; }
+  .tgt .t-num.vza{ color:#1D4ED8; } .tgt .t-num.hyd{ color:#9F1239; }
+  .tgt .t-num.tot{ color:#0F172A; background:#F5F6F8; }
+  .tgt .t-num.zero{ color:#C2C7CF; font-weight:600; }
+  .tgt .t-cert{ font-size:.76rem; line-height:1.38; font-weight:500; overflow-wrap:break-word; }
+  .tgt .t-cert.lv0{ background:#F3F8FF; } .tgt .t-cert.lv1{ background:#EFFBF5; }
+  .tgt .t-cert.lv2{ background:#FFFAEB; } .tgt .t-cert.lv3{ background:#FFF3F5; }
+  .tgt .t-cert a{ color:#1F2937; text-decoration:none; }
+  .tgt .t-cert a:hover{ text-decoration:underline; text-underline-offset:2px; }
+  .tgt .t-cert.lv0 a:hover{ color:#1D4ED8; } .tgt .t-cert.lv1 a:hover{ color:#047857; }
+  .tgt .t-cert.lv2 a:hover{ color:#B45309; } .tgt .t-cert.lv3 a:hover{ color:#9F1239; }
+  .tgt tr.t-link{ cursor:pointer; }
+  .tgt tr.t-link:hover td.t-name, .tgt tr.t-link:focus-visible td.t-name{ background:#F1F5F9; box-shadow:inset 3px 0 0 #C8102E; }
+  .tgt tr.t-link:focus-visible{ outline:2px solid #C8102E; outline-offset:-2px; }
+  .tgt tr.t-total td{ background:#1F2937; color:#FFFFFF; font-weight:800; border-color:rgba(255,255,255,.14); }
+  .tgt tr.t-total .t-num, .tgt tr.t-total .t-num.zero{ color:#FFFFFF; background:#1F2937; }
+  .tgt tr.t-total .t-total-label{ text-align:center; letter-spacing:.12em; text-transform:uppercase; font-size:.76rem; }
+  .tgt tr.t-total .t-total-note{ font-size:.72rem; font-weight:600; color:#CBD5E1; text-align:center; }
+  .tgt .t-bar{ display:flex; height:10px; min-width:14px; border-radius:99px; overflow:hidden; gap:2px; }
+  .tgt .t-bar span{ display:block; height:100%; }
+  .t-legend{ display:flex; flex-wrap:wrap; gap:.4rem 1rem; font-size:.72rem; font-weight:600; color:#4B5563; }
+  .t-legend span{ display:inline-flex; align-items:center; gap:.4rem; }
+  .t-legend i{ width:10px; height:10px; border-radius:3px; display:inline-block; }
+  .t-stats{ display:flex; flex-wrap:wrap; gap:.6rem; }
+  .t-stats > div{ background:#FFFFFF; border:1px solid #EEF0F3; border-radius:12px; padding:.6rem .9rem; min-width:128px; }
+  .t-stats .l{ display:block; font-size:.6rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#6B7280; }
+  .t-stats .v{ display:block; font-family:'Newsreader','Inter',serif; font-size:1.55rem; line-height:1.15; color:#0F172A; font-variant-numeric:tabular-nums; }
+  .t-stats .s{ display:block; font-size:.68rem; color:#6B7280; }
+  .t-stats .s b{ font-weight:700; }
+
+  /* Below 900px each row becomes a card: name, six target figures, then the four levels */
+  @media(max-width:899px){
+    .tgt-scroll{ overflow:visible; }
+    .tgt, .tgt tbody{ display:block; min-width:0 !important; }
+    .tgt thead, .tgt colgroup, .tgt .t-sno, .tgt .t-hide-m{ display:none; }
+    .tgt .t-only-m{ display:inline; }
+    .tgt tbody tr{ display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); border-bottom:8px solid #F5F6F8; }
+    .tgt tbody tr:last-child{ border-bottom:0; }
+    .tgt td{ border-right:0; }
+    .tgt .t-name, .tgt .t-total-label{ grid-column:1 / -1; }
+    .tgt .t-name{ padding:12px 14px; font-size:.9rem; }
+    .tgt .t-num{ padding:8px 2px 10px; font-size:1rem; border-right:1px solid #F3F4F6; }
+    .tgt .t-num::before{
+      content:attr(data-group) "\A" attr(data-label); white-space:pre; display:block; margin-bottom:3px;
+      font-size:.54rem; line-height:1.3; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#9CA3AF;
+    }
+    .tgt .t-cert{ grid-column:span 3; padding:10px 14px 12px; font-size:.8rem; }
+    .tgt .t-cert::before{
+      content:attr(data-label); display:block; margin-bottom:3px;
+      font-size:.6rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
+    }
+    .tgt .t-cert.lv0::before{ color:#1D4ED8; } .tgt .t-cert.lv1::before{ color:#047857; }
+    .tgt .t-cert.lv2::before{ color:#B45309; } .tgt .t-cert.lv3::before{ color:#9F1239; }
+    .tgt tr.t-total .t-total-label{ padding:10px 14px 4px; text-align:left; border-bottom:0; }
+    .tgt tr.t-total .t-num{ border-color:rgba(255,255,255,.14); }
+    .tgt tr.t-total .t-num::before{ color:#94A3B8; }
+    .tgt tr.t-total .t-total-note{ display:none; }
+    .t-stats{ width:100%; }
+    .t-stats > div{ flex:1 1 0; min-width:0; padding:.55rem .7rem; }
+  }
+  @media(max-width:559px){
+    .tgt .t-cert{ grid-column:1 / -1; }
+    .tgt .t-num::before{ font-size:.5rem; letter-spacing:.02em; }
+  }
 </style>
 </head>
 
@@ -1147,6 +1249,7 @@
     </a>
     <nav class="hidden min-[1180px]:flex items-center gap-1 text-sm">
       <a href="#overview" class="tab">Departments</a>
+      <a href="#targets" class="tab">Targets</a>
       <a href="#workbook" class="tab">Career Pathways</a>
       <a href="#certpath" class="tab tab-special">★ Choose Cert Path</a>
       <a href="#masterindex" class="tab tab-master">▦ Master Index</a>
@@ -1164,6 +1267,7 @@
   </div>
   <nav id="mobileMenu" class="mobile-menu" aria-label="Site" hidden>
     <a href="#overview">Departments <span aria-hidden="true">›</span></a>
+    <a href="#targets">Targets <span aria-hidden="true">›</span></a>
     <a href="#workbook">Career Pathways <span aria-hidden="true">›</span></a>
     <a href="#certpath" class="special">★ Choose Cert Path <span aria-hidden="true">›</span></a>
     <a href="#masterindex" class="master">▦ Master Index <span aria-hidden="true">›</span></a>
@@ -1181,9 +1285,9 @@
         <span class="text-klef-700">UG Career Pathways</span>
       </h1>
       <p class="mt-5 text-ink-600 text-lg max-w-2xl leading-relaxed">
-        Industry readiness roadmaps for six KLEF undergraduate programs — now including
-        Integrated BBA-LLB and B.Sc Agriculture — with certifications, hiring sectors,
-        role maps and salary targets grounded in the supplied policy books.
+        Level-wise certification pathways for seven KLEF undergraduate programs —
+        37 career pathways with industry certifications at every level (L0 to L3) and no MOOC courses,
+        campus-wise student and faculty targets, hiring sectors and role maps.
       </p>
       <div class="mt-6 flex flex-wrap items-center gap-3">
         <a href="#workbook" class="btn btn-primary">
@@ -1195,10 +1299,10 @@
     </div>
 
     <div class="lg:col-span-4 grid grid-cols-2 gap-3">
-      <div class="kpi"><div class="label">UG Programs</div><div class="val"><span data-counter="6">0</span></div><div class="sub">BBA · BCA · B.Com · Animation · Law · Agriculture</div></div>
-      <div class="kpi"><div class="label">Policy Cohort</div><div class="val"><span data-counter="780">0</span></div><div class="sub">Combined planning cohorts across six policy books</div></div>
-      <div class="kpi"><div class="label">Mapped Domains</div><div class="val"><span data-counter="35">0</span></div><div class="sub">Career tracks across the six programs</div></div>
-      <div class="kpi"><div class="label">Highest Policy Target</div><div class="val">₹<span data-counter="30">0</span><span class="text-klef-700">L</span></div><div class="sub">B.Com ACCA / CMA · 2030 target, not a guarantee</div></div>
+      <div class="kpi"><div class="label">UG Programs</div><div class="val"><span data-counter="7">0</span></div><div class="sub">BBA · BCA · B.Com · Law · Animation · Agriculture · Architecture</div></div>
+      <div class="kpi"><div class="label">Career Pathways</div><div class="val"><span data-counter="37">0</span></div><div class="sub">Industry certifications, L0 to L3 · no MOOCs</div></div>
+      <div class="kpi"><div class="label">Target Students</div><div class="val"><span data-counter="860">0</span></div><div class="sub">VZA 668 · HYD 192</div></div>
+      <div class="kpi"><div class="label">Target Faculty</div><div class="val"><span data-counter="72">0</span></div><div class="sub">VZA 56 · HYD 16</div></div>
     </div>
   </div>
 </section>
@@ -1235,11 +1339,16 @@
     <div>
       <div class="eyebrow"><span class="dot"></span> Departments</div>
       <h2 class="display text-3xl text-ink-900 mt-2">Choose your UG program</h2>
-      <p class="text-sm text-ink-600 mt-1.5">Select a program to view its policy-length roadmap, certifications, employer pathways and salary targets.</p>
+      <p class="text-sm text-ink-600 mt-1.5">Select a program to view its certification pathways, student and faculty targets, employer pathways and roadmap.</p>
     </div>
     <a href="#workbook" class="text-sm text-klef-700 hover:underline font-semibold">Go to Career Pathways ↓</a>
   </div>
-  <div id="branchGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+  <div id="branchGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3"></div>
+</section>
+
+<!-- TARGETS · PROGRAM × CAMPUS -->
+<section id="targets" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12">
+  <div id="targetsOverview"></div>
 </section>
 
 <!-- MBA-REFERENCED STACKABLE CREDENTIAL WINDOWS -->
@@ -1324,7 +1433,7 @@
       <p class="mt-3 text-ink-600 leading-relaxed">
         Consolidates Strategic Policy Books v2.0–v4.0 issued by the Office of the Dean,
         Skill Development Centre, KL Deemed to be University, AY 2026–2027 onward.
-        Provides year-wise career pathways for six undergraduate programs — for faculty
+        Provides year-wise career pathways for seven undergraduate programs — for faculty
         and student guidance. Source salary figures are policy estimates, not placement guarantees.
       </p>
     </div>
@@ -1339,6 +1448,7 @@
     <div>
       <div class="eyebrow"><span class="dot"></span> Data Sources</div>
       <ul class="mt-3 space-y-1 text-ink-700">
+        <li>· KLEF UG Career Pathways · Level-wise plan 2026–2030</li>
         <li>· KLEF UG Strategic Policy Books 2026–2030</li>
         <li>· ACCA Global UK · IMA US CMA · India Skills Report</li>
         <li>· Big 4 Hiring Reports · NASSCOM Animation Industry</li>
@@ -1416,6 +1526,9 @@ const SOURCES = {
   bscPolicy:  'https://www.kluniversity.in/animation/bsc',
   bbaLlbPolicy:'BBA_LLB_Strategic_Policy_Book_2026_2030.pdf',
   agriAddendum:'BSc_Agriculture_Certifications_Addendum_V2.pdf',
+  autodeskCert:'https://www.autodesk.com/certification', buildingSmart:'https://education.buildingsmart.org/',
+  rhinoMcNeel:'https://www.rhino3d.com/learn/', usgbc:'https://www.usgbc.org/credentials', igbc:'https://igbc.in/',
+  chaosVray:'https://www.chaos.com/education', esriTraining:'https://www.esri.com/training/',
   mbaY26:     'https://y26mba.klef.in/',
   accaSrc:    'https://www.accaglobal.com/in/en/qualifications.html',
   cmaSrc:     'https://www.imanet.org/cma-certification',
@@ -1450,6 +1563,9 @@ const SRC_LABEL = {
   bcomPolicy:'KLEF B.Com Hons Policy 2026', bscPolicy:'KLEF B.Sc Animation Policy 2026',
   bbaLlbPolicy:'BBA-LLB Strategic Policy Book · March 2026',
   agriAddendum:'B.Sc Agriculture Certifications Addendum V2 · March 2026',
+  autodeskCert:'Autodesk Certification', buildingSmart:'buildingSMART Professional Certification',
+  rhinoMcNeel:'Rhino · McNeel Learning', usgbc:'USGBC LEED Credentials', igbc:'Indian Green Building Council',
+  chaosVray:'Chaos V-Ray Education', esriTraining:'Esri Training',
   mbaY26:'Y26 MBA Master Document · accessed 22 Dec 2026',
   accaSrc:'ACCA Global (UK)', cmaSrc:'IMA US CMA',
   bscMagazine:'Creative Bloq · Animation', glassHR:'Glassdoor · HR Manager',
@@ -1701,6 +1817,63 @@ function certLink(name){
   if(/schrodinger/.test(k))            return 'https://www.schrodinger.com/training';
   if(/cresset/.test(k))                return 'https://www.cresset-group.com/training/';
   if(/biobuilder/.test(k))             return 'https://www.biobuilder.org/';
+  // Providers used in the level-wise pathway plan
+  if(/adobe certified|it specialist|entrepreneurship and small business|app development with swift|intuit certified/.test(k)) return 'https://certiport.pearsonvue.com/';
+  if(/omca/.test(k)) return 'https://omcp.org/';
+  if(/meta certified/.test(k)) return 'https://www.facebook.com/business/learn/certification';
+  if(/tableau/.test(k)) return 'https://www.tableau.com/learn/certification';
+  if(/nse academy|ncfm/.test(k)) return 'https://www.nseindia.com/';
+  if(/nism/.test(k)) return 'https://www.nism.ac.in/';
+  if(/fmva|\bcfi\b/.test(k)) return 'https://corporatefinanceinstitute.com/certifications/';
+  if(/\bcfa\b/.test(k)) return 'https://www.cfainstitute.org/programs/cfa-program';
+  if(/\bcaia\b/.test(k)) return 'https://caia.org/';
+  if(/gini certified/.test(k)) return 'https://www.gini.org/';
+  if(/six sigma/.test(k)) return 'https://asq.org/cert';
+  if(/pcep/.test(k)) return 'https://pythoninstitute.org/pcep';
+  if(/flutter certified/.test(k)) return 'https://www.androidatc.com/';
+  if(/\bacca\b/.test(k)) return 'https://www.accaglobal.com/';
+  if(/\bima\b|us cma/.test(k)) return 'https://www.imanet.org/';
+  if(/icsi|cseet/.test(k)) return 'https://www.icsi.edu/';
+  if(/\bili\b/.test(k)) return 'https://ili.ac.in/';
+  if(/cgpdtm/.test(k)) return 'https://ipindia.gov.in/';
+  if(/dsci/.test(k)) return 'https://www.dsci.in/';
+  if(/iapp|cipp/.test(k)) return 'https://iapp.org/certify/';
+  if(/pecb/.test(k)) return 'https://pecb.com/';
+  if(/ciarb/.test(k)) return 'https://www.ciarb.org/';
+  if(/\bsimi\b/.test(k)) return 'https://www.simi.org.sg/';
+  if(/tally/.test(k)) return 'https://tallyeducation.com/';
+  if(/icmai/.test(k)) return 'https://icmai.in/';
+  if(/\badit\b/.test(k)) return 'https://www.tax.org.uk/adit';
+  if(/relativity/.test(k)) return 'https://www.relativity.com/';
+  if(/aceds|\bceds\b/.test(k)) return 'https://aceds.org/';
+  if(/unity certified/.test(k)) return 'https://unity.com/products/unity-certifications';
+  if(/sidefx|houdini/.test(k)) return 'https://www.sidefx.com/';
+  if(/unreal/.test(k)) return 'https://www.unrealengine.com/';
+  if(/blackmagic|davinci/.test(k)) return 'https://www.blackmagicdesign.com/products/davinciresolve/training';
+  if(/foundry|nuke/.test(k)) return 'https://www.foundry.com/';
+  if(/maxon|cinema 4d/.test(k)) return 'https://www.maxon.net/';
+  if(/cpux|uxqb/.test(k)) return 'https://uxqb.org/';
+  if(/\basci\b/.test(k)) return 'https://asci-india.com/';
+  if(/dgca/.test(k)) return 'https://www.dgca.gov.in/';
+  if(/john deere/.test(k)) return 'https://www.deere.com/';
+  if(/\bascb\b/.test(k)) return 'https://www.ascb.org/';
+  if(/\bista\b/.test(k)) return 'https://www.seedtest.org/';
+  if(/fssai|fostac/.test(k)) return 'https://fostac.fssai.gov.in/';
+  if(/\bsqf\b/.test(k)) return 'https://www.sqfi.com/';
+  if(/manage certified/.test(k)) return 'https://www.manage.gov.in/';
+  if(/\bascm\b/.test(k)) return 'https://www.ascm.org/';
+  if(/certified crop adviser/.test(k)) return 'https://www.certifiedcropadviser.org/';
+  if(/\bcpss\b/.test(k)) return 'https://www.soils.org/';
+  if(/nconf/.test(k)) return 'https://nconf.dac.gov.in/';
+  if(/\bnpop\b/.test(k)) return 'https://apeda.gov.in/';
+  if(/globalg\.a\.p/.test(k)) return 'https://www.globalgap.org/';
+  if(/usda nop|\bioia\b/.test(k)) return 'https://www.ioia.net/';
+  if(/archicad/.test(k)) return 'https://graphisoft.com/';
+  if(/buildingsmart/.test(k)) return 'https://education.buildingsmart.org/';
+  if(/rhino|grasshopper/.test(k)) return 'https://www.rhino3d.com/learn/';
+  if(/lumion/.test(k)) return 'https://lumion.com/';
+  if(/v-ray|chaos/.test(k)) return 'https://www.chaos.com/';
+  if(/\bitpi\b/.test(k)) return 'https://www.itpi.org.in/';
   // Fallback: Google search
   return 'https://www.google.com/search?q=' + encodeURIComponent(name + ' certification official');
 }
@@ -1889,7 +2062,6 @@ function certA(name, color){
 }
 
 function certDisplay(name, branch, color){
-  if(branch?.policyYears) return `<span${color?` style="color:${color}"`:''}>${name}</span>`;
   return certA(name,color);
 }
 
@@ -1906,25 +2078,96 @@ function certPairTitle(d, k){ return certOptions(d,k).join('  OR  ').replace(/"/
 
 /* Resolve job roles for a domain (from matrix or generic mapping) */
 function rolesForDomain(b, d){
-  const roles = [];
-  // Exact-or-substring match against matrix entries
-  b.matrix.forEach(m=>{
-    const ms = m.spec.toLowerCase(), dn = d.domain.toLowerCase();
-    if(ms.includes(dn.split('/')[0].trim().toLowerCase()) ||
-       dn.includes(m.spec.split('/')[0].trim().toLowerCase()) ||
-       (m.key && dn.includes(m.key.toLowerCase()))){
-      roles.push(m.role);
-    }
-  });
+  const roles = b.matrix.filter(m=>m.spec===d.domain).map(m=>m.role);
   if(!roles.length){
     // Fallback derivation from domain name
-    const base = d.domain.split('/')[0].trim();
+    const base = d.domain;
     roles.push(`${base} Engineer`);
   }
   return [...new Set(roles)];
 }
 
-/* ─── CERT ANIMATION SECTION · ALL DOMAINS WITH PRICES ─── */
+/* ─── TARGET TABLES · campus-wise students, faculty and the L0→L3 plan ─── */
+function tNum(v, cls, group, label){
+  return `<td class="t-num ${cls}${v===0?' zero':''}" data-group="${group}" data-label="${label}">${v}</td>`;
+}
+function tNumCells(s, f){
+  return tNum(s.vza,'vza','Students','VZA') + tNum(s.hyd,'hyd','Students','HYD') + tNum(s.total,'tot','Students','Total')
+       + tNum(f.vza,'vza','Faculty','VZA')  + tNum(f.hyd,'hyd','Faculty','HYD')  + tNum(f.total,'tot','Faculty','Total');
+}
+const T_GROUP_HEAD = `
+  <th colspan="3" class="grp">Target Students</th>
+  <th colspan="3" class="grp">Target Faculty</th>`;
+const T_CAMPUS_HEAD = `<th>VZA</th><th>HYD</th><th>Total</th><th>VZA</th><th>HYD</th><th>Total</th>`;
+
+/* Home page: all programmes × campus */
+function targetsOverviewHTML(){
+  const max = Math.max(...BRANCHES.map(b=>b.students.total));
+  const T = PLAN_TOTALS;
+  return `
+  <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Targets · 2026 – 2030</div>
+      <h2 class="display text-3xl text-ink-900 mt-2">Student and faculty targets by program and campus</h2>
+      <p class="text-sm text-ink-600 mt-1.5">BBA, BCA and B.Com are split VZA 60% / HYD 40%. The other programs run at the VZA campus only. Select a row to open its pathways.</p>
+    </div>
+    <div class="t-legend">
+      <span><i style="background:#1D4ED8"></i> VZA · Vijayawada</span>
+      <span><i style="background:#9F1239"></i> HYD · Hyderabad</span>
+    </div>
+  </div>
+  <div class="tgt-wrap">
+    <div class="tgt-scroll">
+      <table class="tgt tgt-ov">
+        <colgroup><col style="width:5%"><col style="width:30%"><col style="width:8%"><col span="6" style="width:7%"><col style="width:15%"></colgroup>
+        <thead>
+          <tr>
+            <th rowspan="2">S.No</th><th rowspan="2" class="left">Program</th><th rowspan="2">Pathways</th>
+            ${T_GROUP_HEAD}
+            <th rowspan="2">Campus split</th>
+          </tr>
+          <tr>${T_CAMPUS_HEAD}</tr>
+        </thead>
+        <tbody>
+          ${BRANCHES.map((b,i)=>`
+          <tr class="t-link" data-branch="${b.id}" tabindex="0" role="link" aria-label="Open ${b.name}">
+            <td class="t-sno">${i+1}</td>
+            <td class="t-name">
+              <div class="t-prog">
+                <span class="dicon" style="--ac:${b.accent};background:${b.accent}14;border-color:${b.accent}33;color:${b.accent}">${icon(branchIconKey(b.id))}</span>
+                <span class="min-w-0"><span class="block">${b.name}</span><span class="t-sub">${b.short} · <span class="t-only-m">${b.domains.length} pathways · </span>${b.campusNote}</span></span>
+              </div>
+            </td>
+            <td class="t-num t-hide-m">${b.domains.length}</td>
+            ${tNumCells(b.students, b.facultyPlan)}
+            <td class="t-hide-m">
+              <div class="t-bar" title="VZA ${b.students.vza} · HYD ${b.students.hyd} students" style="width:${Math.round(b.students.total/max*100)}%">
+                <span style="flex:${b.students.vza};background:#1D4ED8"></span>${b.students.hyd?`<span style="flex:${b.students.hyd};background:#9F1239"></span>`:''}
+              </div>
+            </td>
+          </tr>`).join('')}
+          <tr class="t-total">
+            <td colspan="2" class="t-total-label">Total · ${BRANCHES.length} programs</td>
+            <td class="t-num t-hide-m">${T.pathways}</td>
+            ${tNumCells({vza:T.sv,hyd:T.sh,total:T.st},{vza:T.fv,hyd:T.fh,total:T.ft})}
+            <td class="t-hide-m t-total-note">${T.pathways} pathways</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>`;
+}
+function renderTargetsOverview(){
+  const el = document.getElementById('targetsOverview'); if(!el) return;
+  el.innerHTML = targetsOverviewHTML();
+  el.querySelectorAll('[data-branch]').forEach(tr=>{
+    const go = ()=> openBranch(tr.dataset.branch, true);
+    tr.addEventListener('click', go);
+    tr.addEventListener('keydown', e=>{ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); go(); } });
+  });
+}
+
+/* Program page: pathways × targets × one certification per level */
 function certAnimSection(b){
   const ac = b.accent;
   const tierColors = [
@@ -1937,7 +2180,7 @@ function certAnimSection(b){
   let totalUsd = 0, totalInr = 0;
   if(!b.policyYears) b.domains.forEach(d=>{
     [d.L0,d.L1,d.L2,d.L3].forEach(c=>{
-      const p = certPrice(c);
+      const p = CERT_PRICES[c];
       if(p){ totalUsd += p.usd||0; totalInr += p.inr||0; }
     });
   });
@@ -1953,7 +2196,7 @@ function certAnimSection(b){
       { k:'L3', cls:'lv3', cert:d.L3, color:'#9F1239' },
     ];
     const totalDomainInr = b.policyYears ? null : levels.reduce((s,l)=>{
-      const p = certPrice(l.cert); return s + (p?.inr || 0);
+      const p = CERT_PRICES[l.cert]; return s + (p?.inr || 0);
     }, 0);
     return `
     <div class="cj-row ${d.priority?'priority':''}" style="animation-delay:${idx*70}ms">
@@ -1961,25 +2204,28 @@ function certAnimSection(b){
         <div class="cj-domain-icon" style="background:${ac}14;border:1px solid ${ac}33;color:${ac}">${icon(ic)}</div>
         <div class="cj-domain-name" title="${d.domain}">${d.domain}</div>
         <div class="cj-domain-stats">
-          <span class="ctc">₹${d.topCTC}L</span>
+          <span class="ctc">${ctcL(d.topCTC)}</span>
           <span>${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
-          <span title="Total path cost, taking the first option at each level">${b.policyYears?'See policy cost list':`~₹${Math.round(totalDomainInr/1000)}K total`}</span>
         </div>
+        <table class="cj-targets" aria-label="Targets for ${d.domain}">
+          <thead><tr><th></th><th>VZA</th><th>HYD</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr><th>Students</th><td class="vza">${d.students.vza}</td><td class="hyd${d.students.hyd?'':' zero'}">${d.students.hyd}</td><td class="tot">${d.students.total}</td></tr>
+            <tr><th>Faculty</th><td class="vza${d.facultyPlan.vza?'':' zero'}">${d.facultyPlan.vza}</td><td class="hyd${d.facultyPlan.hyd?'':' zero'}">${d.facultyPlan.hyd}</td><td class="tot">${d.facultyPlan.total}</td></tr>
+          </tbody>
+        </table>
       </div>
       <div class="cj-flow">
         ${levels.map((lv,i)=>{
           const opts = certOptions(d, lv.k);
           const certName = lv.cert || opts[0] || 'No credential specified in source pathway';
-          const p = b.policyYears ? null : (lv.cert ? certPrice(lv.cert) : null);
-          const inrLabel = b.policyYears ? 'Policy map' : !p ? (/\(.*free.*\)/i.test(certName)?'FREE':'Fee varies') : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
+          const p = b.policyYears ? null : (lv.cert ? CERT_PRICES[lv.cert] : null);
+          const inrLabel = !p ? (/\(.*free.*\)/i.test(certName)?'FREE':'Fee varies') : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
           const isFree = inrLabel==='FREE';
           const optHTML = opts.length
-            ? opts.map(c=> b.policyYears
-                ? `<div class="cj-cert-name" title="${c.replace(/"/g,'&quot;')}">${c}</div>`
-                : `<a href="${certLink(c)}" target="_blank" rel="noopener" class="cj-cert-name" title="Open ${c.replace(/"/g,'&quot;')}">${c}</a>`
-              ).join('<div class="cj-or">or</div>')
+            ? opts.map(c=> `<a href="${certLink(c)}" target="_blank" rel="noopener" class="cj-cert-name" title="Open ${c.replace(/"/g,'&quot;')}">${c}</a>`).join('<div class="cj-or">or</div>')
             : `<div class="cj-cert-name">${certName}</div>`;
-          const certCard = `<div class="cj-card ${lv.cls}" title="${opts.length>1?'Complete either one of these two credentials':''}"><span class="cj-level-badge">${lv.k}${opts.length>1?' · ANY ONE':''}</span>${optHTML}<div class="cj-cert-foot"><span class="cj-cert-price ${isFree?'free':''}" title="${opts.length>1&&!b.policyYears?'Reference fee for the first option':''}">${opts.length>1&&!b.policyYears?'Option 1 · ':''}${inrLabel}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></div>`;
+          const certCard = `<div class="cj-card ${lv.cls}" title="${opts.length>1?'Complete either one of these two credentials':''}"><span class="cj-level-badge">${lv.k}${opts.length>1?' · ANY ONE':''}</span>${optHTML}<div class="cj-cert-foot"${(p||isFree)?'':' hidden'}><span class="cj-cert-price ${isFree?'free':''}" title="${opts.length>1&&!b.policyYears?'Reference fee for the first option':''}">${opts.length>1&&!b.policyYears?'Option 1 · ':''}${inrLabel}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></div>`;
           return `
             ${certCard}
             ${i<3?`<span class="cj-arrow">→</span>`:''}
@@ -1997,7 +2243,7 @@ function certAnimSection(b){
           <div>
             <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Career Pathway Visualizer · All ${b.domains.length} Domains · L0 → L3</div>
               <h3 class="display text-xl text-ink-900 mt-1.5">Credential Journey: Foundations → Specialist</h3>
-            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. Each level offers two equivalent credentials — complete <strong class="text-ink-800">either one</strong>. ${b.policyYears?'Source-listed fees and role salary bands are in each domain detail.':'Reference exam prices are shown in INR / USD.'}</p>
+            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. Where a level lists two credentials, complete <strong class="text-ink-800">either one</strong>. No MOOC courses (NPTEL, SWAYAM, Coursera and similar) are used. Student and faculty targets are shown for each pathway by campus.</p>
           </div>
           <div class="drive-box flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
@@ -2015,27 +2261,15 @@ function certAnimSection(b){
         </div>
 
         <!-- Cost summary -->
-        ${b.policyYears ? `<div class="cj-cost-summary"><div><div class="label">Certification fees</div><div><strong>See policy cost list</strong></div></div><div><div class="label">Salary basis</div><div><strong>Policy estimates · ${b.salarySourceDate}</strong></div></div><div><div class="label">Domains in ${b.short}</div><div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div></div><div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">Costs vary by provider and exam.<br>Review the source-linked detail table.</div></div>` : `<div class="cj-cost-summary">
-          <div>
-            <div class="label">Total path cost · all domains · first option</div>
-            <div><strong>~₹${Math.round(totalInr/1000)}K</strong> · <strong>~$${totalUsd.toLocaleString()}</strong></div>
-          </div>
-          <div>
-            <div class="label">Avg per domain (L0+L1+L2+L3)</div>
-            <div><strong>~₹${avgPerPath}K</strong></div>
-          </div>
-          <div>
-            <div class="label">Domains in ${b.short}</div>
-            <div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div>
-          </div>
-          <div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">
-            Prices are typical exam fees from official vendor websites.<br>
-            Tap any certification name to open the source.
-          </div>
-        </div>`}
+        <div class="cj-cost-summary">
+          <div><div class="label">Target students · ${b.short}</div><div><strong>${b.students.total}</strong> · <span style="color:#1D4ED8;font-weight:700">VZA ${b.students.vza}</span> · <span style="color:#9F1239;font-weight:700">HYD ${b.students.hyd}</span></div></div>
+          <div><div class="label">Target faculty · ${b.short}</div><div><strong>${b.facultyPlan.total}</strong> · <span style="color:#1D4ED8;font-weight:700">VZA ${b.facultyPlan.vza}</span> · <span style="color:#9F1239;font-weight:700">HYD ${b.facultyPlan.hyd}</span></div></div>
+          <div><div class="label">Pathways in ${b.short}</div><div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div></div>
+          <div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">${b.campusNote}.<br>Tap any certification name to open its provider's page.</div>
+        </div>
 
         <!-- CTC Tier summary strip -->
-        <div class="mt-5 pt-4 border-t border-line-100">
+        <div class="mt-5 pt-4 border-t border-line-100"${b.tiers.length?'':' hidden'}>
           <div class="text-[11px] font-semibold text-ink-400 uppercase tracking-wider mb-3">Placement Package Tiers · ${b.short}</div>
           <div class="grid sm:grid-cols-3 gap-3">
             ${b.tiers.map((t,i)=>{
@@ -2137,6 +2371,7 @@ const ICONS = {
 function getIconKey(domainName, branchId){
   const k = domainName.toLowerCase();
   const map = [
+    ['sustainable architecture','green'],['urban planning','gis'],['parametric','design_sim'],['visualization','digital_twin'],
     ['generative ai','genai'],['gen ai','genai'],['llm','genai'],
     ['ai / ml','ai_ml'],['ai/ml','ai_ml'],['machine learning','ai_ml'],
     ['cloud','cloud'],['data engineering','data_eng'],
@@ -2180,6 +2415,7 @@ function getIconKey(domainName, branchId){
   for(const [needle, icon] of map){ if(k.includes(needle)) return icon; }
   return 'fullstack';
 }
+ICONS.br_barch = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg>';
 function branchIconKey(id){ return 'br_'+id; }
 function icon(key){ return ICONS[key] || ICONS.fullstack; }
 
@@ -2241,7 +2477,7 @@ const BRANCHES = [
     accent:'#2563EB',
     cohort:180, faculty:9,
     averageCTC:'5-12', topCTC:18, topCTCLabel:'₹10 - 18 LPA',
-    tagline:'4-year UG · 6 business domains · Google, Meta, HubSpot, CFA, CAPM, SAP HCM certifications · Digital Marketing, Analytics, Finance, PM, HR, Entrepreneurship.',
+    tagline:'4-year UG · 5 career pathways · Meta, Microsoft, CompTIA, Tableau, CFA, PMI and PRINCE2 certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.',
 
     domains:[
       { domain:'Digital Marketing & Social Media', priority:true,
@@ -2389,7 +2625,7 @@ const BRANCHES = [
     accent:'#C8102E',
     cohort:180, faculty:9,
     averageCTC:'5-12', topCTC:18, topCTCLabel:'₹10 - 18 LPA',
-    tagline:'4-year UG · 6 IT domains · AWS, Google, IBM, CompTIA, CEH, Meta certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.',
+    tagline:'4-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and OffSec certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.',
 
     domains:[
       { domain:'Full Stack Web Development', priority:true,
@@ -2533,33 +2769,17 @@ const BRANCHES = [
     accent:'#7C3AED',
     cohort:120, faculty:18,
     averageCTC:'6-10', topCTC:30, topCTCLabel:'₹15 - 30 LPA (5yr) · ₹6 - 10 LPA fresher',
-    tagline:'4-year UG · ACCA (UK) / US CMA tracks · 60 students each · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.',
+    tagline:'4-year UG · ACCA (UK) and US CMA tracks · 60 students each across VZA and HYD · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.',
 
     domains:[
-      { domain:'ACCA Applied Knowledge (Year 1 Foundation)', priority:true,
-        L0:'Diploma in Accounting & Business (Registration)', L1:'Business & Technology (BT/F1)',
-        L2:'Management Accounting (MA/F2)', L3:'Financial Accounting (FA/F3)',
-        topCTC:5, openings:18000,
-        focus:'ACCA Applied Knowledge - 3 papers covering organizational structure, costing, financial statements (B.Com Hons typically gets exemptions for these).',
-        capstone:'Complete ACCA Diploma in Accounting & Business; secure first internship at CA firm or Big 4.',
-        companies:['Deloitte','EY','PwC','KPMG (intern)','BDO','Grant Thornton','Genpact','WNS'],
-        tools:['ACCA CBE platform','Excel','Tally Prime','MyACCA portal','Kaplan study materials'],
-        projects:[
-          { title:'ACCA Diploma in Accounting & Business Completion',
-            brief:'BT + MA + FA papers cleared (or exempted) + EPSM started; first 6-week winter internship.',
-            tools:['ACCA CBE','Excel','Tally'],
-            outcome:'Trainee at Big 4 / CA firm at ₹3-5 LPA.' },
-        ],
-        resources:['bcomPolicy','accaSrc'] },
-
-      { domain:'ACCA Applied Skills (Year 2 Associate)', priority:true,
-        L0:'Corporate & Business Law (LW/F4)', L1:'Performance Management + Taxation (PM, TX)',
-        L2:'Financial Reporting + Audit & Assurance (FR, AA)', L3:'Financial Management (FM/F9)',
-        topCTC:8, openings:25000,
-        focus:'ACCA Applied Skills - 6 papers covering law, performance, tax, IFRS reporting, audit, financial management.',
-        capstone:'Clear all 6 Applied Skills papers + earn ACCA Advanced Diploma; complete summer internship at Big 4.',
-        companies:['Deloitte','EY','PwC','KPMG','HSBC India GCC','Standard Chartered','Barclays','Deutsche Bank GCC','Accenture Finance'],
-        tools:['ACCA CBE','IFRS standards','Power BI','Excel VBA','Audit software','Oracle Finance'],
+      { domain:'ACCA (UK) Track', priority:true,
+        L0:'ACCA Applied Knowledge (BT, MA, FA)', L1:'ACCA Applied Skills (LW, PM, TX, FR, AA, FM)',
+        L2:'ACCA Strategic Professional Essentials (SBL, SBR)', L3:'ACCA Strategic Professional Options (two of AFM, APM, ATX, AAA)',
+        topCTC:14, openings:58000,
+        focus:'The full ACCA qualification across four years — Applied Knowledge (3 papers), Applied Skills (6 papers) and Strategic Professional (2 essentials + 2 options) — covering financial reporting under IFRS, audit, tax, performance and financial management.',
+        capstone:'Clear the Strategic Professional papers, complete the Ethics & Professional Skills Module and a 12-week Big 4 internship to reach ACCA Affiliate status.',
+        companies:['Deloitte','EY','PwC','KPMG','BDO','Grant Thornton','HSBC India GCC','Standard Chartered','Barclays','Goldman Sachs','Morgan Stanley','Amazon Finance','Microsoft Finance'],
+        tools:['ACCA CBE platform','IFRS standards','Excel','Power BI','Tally Prime','Audit software','MyACCA portal'],
         projects:[
           { title:'IFRS Financial Statement Preparation Project',
             brief:'Multi-entity consolidation per IFRS; audit walkthrough + management letter draft.',
@@ -2569,18 +2789,6 @@ const BRANCHES = [
             brief:'Full tax return (income, corporation, VAT) + transfer pricing analysis.',
             tools:['Tax software','Excel'],
             outcome:'Tax Associate at Big 4 / corporate tax team.' },
-        ],
-        resources:['bcomPolicy','accaSrc'] },
-
-      { domain:'ACCA Strategic Professional (Year 3-4 Specialist)', priority:true,
-        L0:'Strategic Business Leader Prep', L1:'Strategic Business Leader (SBL)',
-        L2:'Strategic Business Reporting (SBR)', L3:'Optional Papers (AFM/APM/ATX/AAA)',
-        topCTC:14, openings:15000,
-        focus:'ACCA Strategic Professional - 4 papers (2 essential + 2 optional). Case-based integrated leadership, advanced IFRS, specialization.',
-        capstone:'Clear SBL + SBR + 2 optional papers; complete EPSM; achieve ACCA Affiliate status.',
-        companies:['Deloitte (Senior)','EY (Senior)','PwC (Senior)','KPMG (Senior)','HSBC AVP','Goldman Sachs','Morgan Stanley','Amazon Finance','Microsoft Finance'],
-        tools:['ACCA CBE','Advanced IFRS','Strategic frameworks','Power BI Advanced','Bloomberg'],
-        projects:[
           { title:'12-Week Big 4 Industry Internship (Mandatory)',
             brief:'Full client engagement at Deloitte / EY / PwC / KPMG India.',
             tools:['Big 4 audit tools','Excel','Power BI'],
@@ -2588,76 +2796,34 @@ const BRANCHES = [
         ],
         resources:['bcomPolicy','accaSrc'] },
 
-      { domain:'US CMA Part 1 (FP&A Track)', priority:true,
-        L0:'IMA Student Membership + Entrance', L1:'External Financial Reporting + Cost Management',
-        L2:'Planning, Budgeting & Forecasting', L3:'CMA Part 1 (FP&A) Full Exam Cleared',
-        topCTC:9, openings:12000,
-        focus:'CMA Part 1 - Financial Planning, Performance, and Analytics. FP&A, costing, budgeting, internal controls, technology.',
-        capstone:'Clear CMA Part 1 (FP&A) exam; complete summer internship at GCC FP&A team.',
-        companies:['Amazon Finance','Accenture','Capgemini','Genpact','WNS','Cognizant Finance','Infosys BPM','TCS GCC','Wipro Finance'],
-        tools:['IMA practice bank','Becker','Gleim','Hock','Excel Advanced','Power BI'],
+      { domain:'US CMA Track', priority:true,
+        L0:'Intuit Certified Bookkeeping Professional', L1:'IMA FMAA - Financial & Managerial Accounting Associate',
+        L2:'US CMA Part 1 (FP&A)', L3:'US CMA Part 2 (Strategic Financial Management)',
+        topCTC:14, openings:22000,
+        focus:'Bookkeeping and managerial-accounting foundations, then both parts of the US CMA — financial planning, performance and analytics, followed by strategic financial management, risk, investment decisions and ethics.',
+        capstone:'Clear both CMA parts and complete a 12-week FP&A internship at an MNC or GCC finance team.',
+        companies:['Amazon Finance','Microsoft Finance','Google India Finance','Accenture','Capgemini','Genpact','WNS','Cognizant Finance','Infosys BPM','TCS GCC','Walmart Global Tech','Target GCC'],
+        tools:['IMA practice bank','QuickBooks','Excel Advanced','Power BI','Tableau','Becker','Gleim'],
         projects:[
           { title:'GCC FP&A Summer Internship + CMA Part 1',
             brief:'6-week FP&A internship + Part 1 cleared on first attempt.',
             tools:['IMA materials','Excel','Power BI'],
             outcome:'CMA Part 1 + FP&A intern offer at ₹6-9 LPA.' },
-        ],
-        resources:['bcomPolicy','cmaSrc'] },
-
-      { domain:'US CMA Part 2 (Strategic Finance)', priority:true,
-        L0:'Financial Statement Analysis', L1:'Corporate Finance + Decision Analysis',
-        L2:'Risk Management + Investment Decisions', L3:'CMA Part 2 (Strategic Financial Mgmt) Cleared',
-        topCTC:14, openings:10000,
-        focus:'CMA Part 2 - Strategic Financial Management. FSA, corporate finance, decision analysis, risk, investment, ethics.',
-        capstone:'Both CMA parts cleared; 12-week mandatory industry internship at MNC; track 2-year experience.',
-        companies:['Microsoft Finance','Google India Finance','Apple Finance','Meta Finance','Adobe','Oracle','Walmart Global Tech','Target GCC'],
-        tools:['IMA practice','Bloomberg','Tableau','Python for Finance','Power BI Advanced'],
-        projects:[
           { title:'Strategic Finance Capstone Case + Both Parts Cleared',
             brief:'Full corporate finance case + investment recommendation + 12-week internship.',
             tools:['Excel','Bloomberg','Tableau'],
             outcome:'CMA Certified + FP&A role at ₹9-14 LPA.' },
         ],
         resources:['bcomPolicy','cmaSrc'] },
-
-      { domain:'Excel + Power BI + Tally (Common Foundation)',
-        L0:'MS Office Specialist Excel Expert', L1:'Tally Prime Professional',
-        L2:'Power BI Data Analyst (PL-300)', L3:'Tableau Specialist',
-        topCTC:8, openings:30000,
-        focus:'Excel VBA + Power Query, Tally Prime for Indian taxation, Power BI for finance dashboards, Tableau.',
-        capstone:'Build a full finance dashboard combining Excel data + Power BI visualization + Tally accounting.',
-        companies:['All B.Com programmes','BFSI','Big 4 (intern roles)','MNCs','Consulting Firms'],
-        tools:['Excel VBA','Tally Prime','Power BI','Tableau','Power Query','Macros'],
-        projects:[
-          { title:'Finance Dashboard with Excel + Power BI + Tally',
-            brief:'Multi-source dashboard for management reporting; auto-refresh.',
-            tools:['Excel','Power BI','Tally'],
-            outcome:'Foundation skills for any commerce role.' },
-        ],
-        resources:['bcomPolicy','glassFin'] },
     ],
-
     matrix:[
-      { key:'accaFnd', spec:'ACCA Applied Knowledge (Year 1)', role:'Trainee / Intern at Big 4 / CA Firm', openings:18000, ctc:5,
-        companies:['Deloitte','EY','PwC','KPMG (intern)','BDO','Grant Thornton'],
+      { key:'acca', spec:'ACCA (UK) Track', role:'Audit / Tax / Advisory Associate → Big 4 Senior', openings:58000, ctc:14,
+        companies:['Deloitte','EY','PwC','KPMG','BDO','Grant Thornton','HSBC','Standard Chartered','Barclays','Goldman Sachs','Amazon','Microsoft'],
         sources:['bcomPolicy','accaSrc'] },
-      { key:'accaSkl', spec:'ACCA Applied Skills (Year 2)', role:'Big 4 Associate / GCC Banking', openings:25000, ctc:8,
-        companies:['Deloitte','EY','PwC','KPMG','HSBC','Standard Chartered','Barclays'],
-        sources:['bcomPolicy','accaSrc'] },
-      { key:'accaPro', spec:'ACCA Strategic Professional (Year 3-4)', role:'Big 4 Senior / VP Track', openings:15000, ctc:14,
-        companies:['Deloitte','EY','PwC','KPMG','Goldman Sachs','HSBC','Amazon','Microsoft'],
-        sources:['bcomPolicy','accaSrc'] },
-      { key:'cma1', spec:'US CMA Part 1 (FP&A)', role:'FP&A Analyst / Finance Operations', openings:12000, ctc:9,
-        companies:['Amazon Finance','Accenture','Capgemini','Genpact','WNS','TCS GCC'],
+      { key:'cma', spec:'US CMA Track', role:'FP&A Analyst → FP&A Manager / Senior Analyst', openings:22000, ctc:14,
+        companies:['Amazon Finance','Microsoft','Google','Accenture','Capgemini','Genpact','WNS','TCS GCC','Walmart'],
         sources:['bcomPolicy','cmaSrc'] },
-      { key:'cma2', spec:'US CMA Part 2 (Strategic Finance)', role:'FP&A Manager / Senior Analyst', openings:10000, ctc:14,
-        companies:['Microsoft','Google','Apple','Meta','Adobe','Oracle','Walmart'],
-        sources:['bcomPolicy','cmaSrc'] },
-      { key:'tools', spec:'Excel + Power BI + Tally', role:'Foundation Skill (Common)', openings:30000, ctc:8,
-        companies:['All B.Com Programmes','BFSI','MNCs'],
-        sources:['bcomPolicy','glassFin'] },
     ],
-
     tiers:[
       { tier:'Premium · Big 4 Senior / IB GCC', ctc:'15 - 30',
         roles:['Big 4 Manager','Goldman Sachs / Morgan Stanley VP track','HSBC AVP','Amazon Senior Finance'],
@@ -2677,7 +2843,7 @@ const BRANCHES = [
     accent:'#EC4899',
     cohort:60, faculty:7,
     averageCTC:'5-14', topCTC:22, topCTCLabel:'₹12 - 22 LPA',
-    tagline:'4-year UG · 5 creative domains · Autodesk, Unity, Epic Games, Foundry, Adobe certifications · DNEG, MPC, Ubisoft, Meta, Razorpay placements.',
+    tagline:'4-year UG · 6 creative pathways · Autodesk, Unity, Unreal, Foundry, Adobe, Blackmagic and UXQB certifications · DNEG, MPC, Ubisoft, Meta, Razorpay placements.',
 
     domains:[
       { domain:'3D Animation & Character Art', priority:true,
@@ -2827,8 +2993,8 @@ const BRANCHES = [
     policyYears:[
       {label:'Years 1–2 · Foundation',focus:'Build the combined business and law base.',items:['Constitutional, contract and tort law','Business economics, accounting and management','Legal research, writing and moot court','Company law and ethics introduction']},
       {label:'Year 3 · Core practice',focus:'Move into core legal study and field exposure.',items:['Company, partnership and labour law','Civil procedure and criminal law','IP law and taxation electives','Legal internship with law firms']},
-      {label:'Year 4 · Specialization',focus:'Choose a specialist track and complete core credentials.',items:['CS Foundation / WIPO IP','Cyber law / CIPP privacy','ADR Practitioner certification','GST / corporate compliance','Patent Agent exam preparation']},
-      {label:'Year 5 · Practice readiness',focus:'Apply specialist skills and prepare for career entry.',items:['LegalTech certification','Advanced moot court and client counselling','Corporate law firm internship','Placement preparation and bar readiness']},
+      {label:'Year 4 · Specialization',focus:'Choose a specialist track and complete core credentials.',items:['Specialist-track electives','L2 professional certification in the chosen pathway','Drafting, moot court and client-counselling clinics','Law-firm or in-house internship']},
+      {label:'Year 5 · Practice readiness',focus:'Apply specialist skills and prepare for career entry.',items:['L3 specialist certification in the chosen pathway','Advanced moot court and client counselling','Corporate law firm internship','Placement preparation and bar readiness']},
     ],
   },
   {
@@ -2838,7 +3004,7 @@ const BRANCHES = [
     salarySourceDate:'Certifications Addendum V2 · March 2026', openingsAvailable:false,
     tagline:'Six specialization tracks · industry-recognized credentials across precision agriculture, biotechnology, food quality, agribusiness, GIS and sustainable farming.',
     domains:AGRICULTURE_DOMAINS, matrix:policyMatrix(AGRICULTURE_DOMAINS,'agriAddendum'),
-    policyNote:'Source reconciliation: the addendum summary states 31 credentials, while the six domain tables enumerate 28 named certifications. This map follows the named table entries; verify the remaining three against the policy owner before presenting the inventory as complete.',
+    policyNote:'Source reconciliation: the addendum summary states 31 credentials, while its six domain tables enumerate 28 named certifications. The L0–L3 pathway shown here follows the level-wise pathway plan; fee and salary bands are quoted from the addendum tables where the same credential appears.',
     tiers:[
       {tier:'Premium · Specialist tracks',ctc:'12 - 18',roles:['Commodity / Supply Chain Specialist','Carbon-Market Analyst','Food Scientist','Precision Agri Specialist'],companies:['Cargill','ADM','Olam','Verra ecosystem','IFST-aligned employers','Trimble Agriculture']},
       {tier:'Core · Industry pathways',ctc:'6 - 13',roles:['Agribusiness Manager','QA Analyst','GIS Analyst','Seed Professional'],companies:['ITC Agri','Mahindra Agri','Syngenta','Bayer','Esri India','Nestlé']},
@@ -2853,63 +3019,266 @@ const BRANCHES = [
   },
 ];
 
-/* ALT-CERTS:START */
-/* Second certification option at the same level: a student completes EITHER the listed L0-L3 credential OR this one. */
-const CERT_ALTERNATIVES = {
-  bba: {
-    'Digital Marketing & Social Media': ['Google Ads Search Certification (Skillshop · Free)', 'Meta Social Media Marketing Professional Certificate', 'DMI Certified Digital Marketing Professional (CDMP)', 'Meta Certified Media Buying Professional'],
-    'Business Analytics & Data': ['Microsoft Office Specialist: Excel Associate (MO-210)', 'IBM Data Analyst Professional Certificate', 'Alteryx Designer Core Certification (Free)', 'Tableau Certified Data Analyst'],
-    'Finance & FinTech': ['NSE Academy NCFM Financial Markets: A Beginner\'s Module', 'NISM Series V-A: Mutual Fund Distributors', 'Wall Street Prep Financial & Valuation Modeling', 'FRM Part I (GARP)'],
-    'Project Management & Operations': ['Lean Six Sigma Yellow Belt', 'Google Project Management Professional Certificate', 'Professional Scrum Master I (PSM I)', 'PRINCE2 Practitioner'],
-    'Human Resource Management': ['LinkedIn Learning Human Resources Foundations', 'aPHR - Associate Professional in Human Resources (HRCI)', 'SAP SuccessFactors Employee Central Associate', 'PHR - Professional in Human Resources (HRCI)'],
-    'Entrepreneurship & Strategy': ['Startup India Learning Program (Free)', 'Wharton Entrepreneurship Specialization (Coursera)', 'IIMBx Entrepreneurship MicroMasters (edX)', 'Venture Deals (Kauffman Fellows · Techstars)'],
+/* PATHWAY-PLAN:START */
+/* Level-wise pathway plan 2026–2030 — the single source for pathway names, one certification per
+   level (no MOOC certificates), and campus-wise student / faculty targets.
+   Row: n = pathway, from = earlier domain name whose detail content is reused,
+        s = [VZA, HYD] target students, f = [VZA, HYD] target faculty, c = [L0, L1, L2, L3]. */
+const LEVEL_KEYS = ['L0','L1','L2','L3'];
+const LEVEL_META = [
+  { k:'L0', label:'Foundation',   color:'#1D4ED8', cls:'lv0' },
+  { k:'L1', label:'Associate',    color:'#047857', cls:'lv1' },
+  { k:'L2', label:'Professional', color:'#B45309', cls:'lv2' },
+  { k:'L3', label:'Specialist',   color:'#9F1239', cls:'lv3' },
+];
+const YEARS_4 = ['Year 1','Year 2','Year 3','Year 4'];
+const PLAN_ORDER = ['bba','bca','bcom','bballb','bsc','agri','barch'];
+const PATHWAY_PLAN = {
+  bba:{ campus:'VZA 60% / HYD 40%', years:YEARS_4, rows:[
+    { n:'Digital Marketing', from:'Digital Marketing & Social Media', s:[24,16], f:[1,1],
+      c:['Adobe Certified Professional: Visual Design (Photoshop)','OMCA - Online Marketing Certified Associate','Meta Certified Digital Marketing Associate','Meta Certified Media Buying Professional'] },
+    { n:'Business Analytics & Data', s:[27,18], f:[2,1],
+      c:['Microsoft Office Specialist: Excel Associate (MO-210)','CompTIA Data+ (DA0-002)','Salesforce Tableau Desktop Specialist','Microsoft PL-300 (Power BI Data Analyst)'] },
+    { n:'Finance & FinTech', s:[27,18], f:[2,1],
+      c:["NSE Academy NCFM Financial Markets: A Beginner's Module",'NISM Series V-A: Mutual Fund Distributors','FMVA - Financial Modeling & Valuation Analyst (CFI)','CFA Level I'] },
+    { n:'Project Management & Operations', s:[15,10], f:[1,1],
+      c:['Lean Six Sigma Yellow Belt','PMI CAPM - Certified Associate in Project Management','Professional Scrum Master I (PSM I)','PRINCE2 Practitioner'] },
+    { n:'Entrepreneurship & Strategy', s:[15,10], f:[1,1],
+      c:['Entrepreneurship and Small Business (ESB)','GInI Certified Innovation Associate (CInA)','GInI Certified Innovation Professional (CInP)','CAIA Level I'] },
+  ]},
+  bca:{ campus:'VZA 60% / HYD 40%', years:YEARS_4, rows:[
+    { n:'Full Stack Web Development', s:[27,18], f:[1,1],
+      c:['IT Specialist - HTML and CSS','IT Specialist - JavaScript','Oracle Certified Professional: Java SE 17 Developer','AWS Certified Developer - Associate'] },
+    { n:'Cloud Computing', s:[18,12], f:[1,1],
+      c:['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect - Associate','Google Cloud Associate Cloud Engineer','AWS Certified Solutions Architect - Professional'] },
+    { n:'AI / ML & Data Science', from:'AI/ML & Data Science', s:[18,12], f:[1,1],
+      c:['PCEP - Certified Entry-Level Python Programmer','CompTIA Data+ (DA0-002)','AWS Certified Machine Learning Engineer - Associate','Google Cloud Professional Machine Learning Engineer'] },
+    { n:'Cybersecurity', from:'Cybersecurity & Ethical Hacking', s:[15,10], f:[1,0],
+      c:['IT Specialist - Cybersecurity','CompTIA Security+','EC-Council CEH (Certified Ethical Hacker)','OffSec OSCP'] },
+    { n:'Mobile App Development', s:[15,10], f:[1,0],
+      c:['App Development with Swift Associate','App Development with Swift Certified User','Flutter Certified Application Developer (AFD-200)','GIAC Mobile Device Security Analyst (GMOB)'] },
+    { n:'Database & Backend Engineering', s:[15,10], f:[0,1],
+      c:['IT Specialist - Databases','Oracle Database SQL Certified Associate (1Z0-071)','MongoDB Associate Developer','Google Cloud Professional Cloud Database Engineer'] },
+  ]},
+  bcom:{ campus:'VZA 60% / HYD 40%', years:YEARS_4, rows:[
+    { n:'ACCA (UK) Track', s:[36,24], f:[6,3],
+      c:['ACCA Applied Knowledge (BT, MA, FA)','ACCA Applied Skills (LW, PM, TX, FR, AA, FM)','ACCA Strategic Professional Essentials (SBL, SBR)','ACCA Strategic Professional Options (two of AFM, APM, ATX, AAA)'] },
+    { n:'US CMA Track', s:[36,24], f:[5,4],
+      c:['Intuit Certified Bookkeeping Professional','IMA FMAA - Financial & Managerial Accounting Associate','US CMA Part 1 (FP&A)','US CMA Part 2 (Strategic Financial Management)'] },
+  ]},
+  bballb:{ campus:'VZA campus only', years:['Years 1–2','Year 3','Year 4','Year 5'], rows:[
+    { n:'Corporate & Commercial Law', s:[30,0], f:[2,0],
+      c:['ICSI Certificate Course on Commercial Contract Management','CSEET - Company Secretary Executive Entrance Test (ICSI)','NISM Series III-A: Securities Intermediaries Compliance','Mergers & Acquisitions Certificate (NSE Academy)'] },
+    { n:'Intellectual Property Rights', s:[20,0], f:[1,0],
+      c:['ILI Online Certificate: IPR & IT in the Internet Age','ICSI Certificate Course on IPR','Trade Marks Agent Examination (CGPDTM)','ILI Post Graduate Diploma in IPR Law'] },
+    { n:'Cyber Law & Data Privacy', s:[20,0], f:[1,0],
+      c:['ILI Online Certificate in Cyber Laws','DSCI Certified Privacy Professional (DCPP)','CIPP (IAPP)','PECB ISO/IEC 27701 Lead Implementer'] },
+    { n:'ADR & Arbitration', s:[15,0], f:[1,0],
+      c:['Ciarb Introduction to Alternative Dispute Resolution','40-hour Mediation Training (IIAM)','Ciarb Module 1: International Arbitration','SIMI Accredited Mediator (Level 1)'] },
+    { n:'Taxation & Compliance', s:[20,0], f:[1,0],
+      c:['Tally Prime with GST','ICMAI Certificate Course on GST','ICSI Corporate Compliance Certificate','ADIT - Advanced Diploma in International Taxation (CIOT)'] },
+    { n:'Legal Technology', s:[15,0], f:[1,0],
+      c:['Manupatra / SCC Online Legal Research Certification','IT Specialist - Artificial Intelligence','Relativity Certified Pro (RelativityOne Review)','CEDS - Certified E-Discovery Specialist (ACEDS)'] },
+  ]},
+  bsc:{ campus:'VZA campus only', years:YEARS_4, rows:[
+    { n:'3D Animation & Character Art', s:[15,0], f:[2,0],
+      c:['Unity Certified User: Artist','Autodesk Certified User: Maya','Autodesk Maya Certified Professional','SideFX Houdini Certification'] },
+    { n:'Game Development', s:[15,0], f:[2,0],
+      c:['Unity Certified User: Programmer','Unity Certified Associate: Game Developer','Unity Certified Professional: Programmer','Unreal Engine 5 C++ Developer (Unreal Authorized Training)'] },
+    { n:'VFX & Compositing', s:[10,0], f:[1,0],
+      c:['Blackmagic DaVinci Resolve Certified User','Blackmagic Fusion VFX Certified User','Foundry Nuke Certified','SideFX Houdini Certification'] },
+    { n:'Motion Graphics', s:[8,0], f:[1,0],
+      c:['Adobe Certified Professional: Graphic Design (Illustrator)','Adobe Certified Professional: Motion Graphics (After Effects)','Adobe Certified Professional: Video Design (Premiere Pro + After Effects)','Maxon Cinema 4D Certification'] },
+    { n:'AR/VR Development', s:[7,0], f:[1,0],
+      c:['Unity Certified User: VR Developer','Unity Certified Associate: Programmer','Unity Certified Professional: Programmer','Unreal Engine XR Development (Unreal Authorized Training)'] },
+    { n:'UI/UX Design', s:[5,0], f:[0,0],
+      c:['Adobe Certified Professional: Visual Design (Photoshop)','CPUX-F - Usability and UX Foundation (UXQB)','CPUX-UR - User Requirements Engineering (UXQB)','CPUX-UT - Usability Testing and Evaluation (UXQB)'] },
+  ]},
+  agri:{ campus:'VZA campus only', years:YEARS_4, rows:[
+    { n:'Precision Agriculture & Smart Farming', s:[25,0], f:[2,0],
+      c:['ASCI Kisan Drone Operator (AGR/Q1006)','DGCA Remote Pilot Certificate','Trimble Ag Software Certified Professional','John Deere Precision Ag Specialist'] },
+    { n:'Agricultural Biotechnology', s:[20,0], f:[2,0],
+      c:['ASCI Plant Tissue Culture Technician (AGR/Q8101)','ASCB Certified Plant Cell Biologist','CSP - Certified Seed Professional','ISTA Seed Analyst Certification'] },
+    { n:'Food Science & Quality Assurance', s:[25,0], f:[2,0],
+      c:['FSSAI FoSTaC Basic Food Safety Supervisor','FSSAI Food Safety Supervisor (Advanced)','HACCP Level 3 Certification','SQF Practitioner Certification'] },
+    { n:'Agribusiness & Supply Chain', s:[20,0], f:[2,0],
+      c:['ASCI Agri Service Input Dealer (AGR/Q7804)','MANAGE Certified Agribusiness Manager (CAM)','ASCM CSCP (Supply Chain Professional)','ASCM CLTD (Logistics, Transportation & Distribution)'] },
+    { n:'Soil, Water & GIS Management', s:[15,0], f:[2,0],
+      c:['ASCI Soil & Water Testing Lab Technician (AGR/Q8102)','CCA - Certified Crop Adviser','Esri ArcGIS Desktop Associate','CPSS - Certified Professional Soil Scientist'] },
+    { n:'Organic & Sustainable Farming', s:[15,0], f:[2,0],
+      c:['NCONF Certificate Course on Organic Farming','NPOP Certified Organic Inspector','GLOBALG.A.P. IFA Certified Farm Auditor','USDA NOP Accredited Organic Inspector (IOIA)'] },
+  ]},
+  barch:{ campus:'VZA campus only', years:['Year 1','Year 2','Year 3','Years 4–5'], rows:[
+    { n:'BIM & Digital Architecture', s:[20,0], f:[2,0],
+      c:['Autodesk Certified User: Revit','ArchiCAD BIM Certification','Autodesk Certified Professional: Revit for Architectural Design','BIM Manager Certification (buildingSMART)'] },
+    { n:'Parametric & Computational Design', s:[12,0], f:[1,0],
+      c:['Autodesk Certified User: AutoCAD','Autodesk Certified Professional: AutoCAD','Rhino Training Certificate (McNeel)','Rhino & Grasshopper Certification'] },
+    { n:'Sustainable Architecture & LEED', s:[15,0], f:[1,0],
+      c:['Autodesk Certified User: Revit','LEED Green Associate','IGBC Accredited Professional','LEED AP BD+C'] },
+    { n:'Visualization & VR/AR', s:[12,0], f:[1,0],
+      c:['Autodesk Certified User: 3ds Max','Lumion Certified Professional','V-Ray Certified Professional (Chaos)','Unreal Authorized Training: Architectural Visualization'] },
+    { n:'Urban Planning & Design', s:[12,0], f:[1,0],
+      c:['Autodesk Certified User: AutoCAD','Autodesk Certified Professional: AutoCAD','Esri ArcGIS Pro Foundation','Urban Planning Certification (ITPI / SPA)'] },
+    { n:'Interior Design Technology', s:[9,0], f:[1,0],
+      c:['Autodesk Certified User: 3ds Max','Autodesk Certified Professional: AutoCAD','V-Ray Certified Professional (Chaos)','Autodesk Certified Professional: Revit for Architectural Design'] },
+  ]},
+};
+
+/* Detail content for pathways that are new in the plan. Salary and openings are left null
+   wherever no policy or market source has been supplied — the page shows “—” for those. */
+function planDomain(x){
+  return { priority:!!x.priority, topCTC:x.topCTC??null, openings:null, focus:x.focus, capstone:x.capstone,
+    companies:x.companies, tools:x.tools, role:x.role,
+    projects:[{ title:x.project, brief:x.capstone, tools:x.tools.slice(0,3), outcome:`Portfolio evidence for ${x.role}.` }],
+    resources:x.resources };
+}
+const NEW_DOMAINS = {
+  bsc:{
+    'UI/UX Design': planDomain({ role:'UI/UX Designer / Usability Analyst', resources:['bscPolicy'],
+      focus:'User research, interaction design, usability testing and interface design for games, apps and interactive media.',
+      capstone:'Research, prototype and usability-test the interface of a game or app, documented as a UX case study.',
+      project:'UX case study with tested interactive prototype',
+      companies:['Game studios','Product design teams','UX consultancies','Digital agencies','Media & entertainment firms'],
+      tools:['Adobe Photoshop','Figma','Adobe XD','Usability testing','User research','Wireframing'] }),
   },
-  bca: {
-    'Full Stack Web Development': ['freeCodeCamp Responsive Web Design Certification (Free)', 'IBM Front-End Developer Professional Certificate', 'Java Full Stack Developer (Oracle Java SE 17 OCP + Spring Boot)', 'AWS Certified Developer - Associate'],
-    'Cloud Computing': ['Microsoft Azure Fundamentals (AZ-900)', 'Microsoft Azure Administrator Associate (AZ-104)', 'Google Associate Cloud Engineer', 'Microsoft Azure Solutions Architect Expert (AZ-305)'],
-    'AI/ML & Data Science': ['PCEP - Certified Entry-Level Python Programmer', 'IBM Data Analyst Professional Certificate', 'Google Advanced Data Analytics Certificate', 'Google Cloud Professional Machine Learning Engineer'],
-    'Cybersecurity & Ethical Hacking': ['ISC2 Certified in Cybersecurity (CC)', 'Google Cybersecurity Professional Certificate', 'CompTIA PenTest+', 'Practical Network Penetration Tester (PNPT · TCM Security)'],
-    'Mobile App Development': ['Google Android Basics with Compose (Free)', 'Meta Android Developer Professional Certificate', 'Meta React Native Specialization', 'Meta iOS Developer Professional Certificate'],
-    'Database & Backend Engineering': ['HackerRank SQL (Basic) Skill Certification (Free)', 'Oracle Database SQL Certified Associate (1Z0-071)', 'Microsoft Azure Database Administrator Associate (DP-300)', 'Google Cloud Professional Cloud Database Engineer'],
-  },
-  bcom: {
-    'ACCA Applied Knowledge (Year 1 Foundation)': ['CIMA Certificate in Business Accounting (Registration)', 'CIMA BA1 Fundamentals of Business Economics', 'CIMA BA2 Fundamentals of Management Accounting', 'CIMA BA3 Fundamentals of Financial Accounting'],
-    'ACCA Applied Skills (Year 2 Associate)': ['CIMA BA4 Ethics, Corporate Governance & Business Law', 'CIMA Operational Level (E1 · P1 · F1)', 'ACCA Diploma in IFRS (DipIFR)', 'CIMA Management Level (E2 · P2 · F2)'],
-    'ACCA Strategic Professional (Year 3-4 Specialist)': ['ACCA Ethics & Professional Skills Module (EPSM)', 'CIMA E3 Strategic Management', 'CIMA F3 Financial Strategy', 'CIMA Strategic Case Study (CGMA)'],
-    'US CMA Part 1 (FP&A Track)': ['CFI Accounting Fundamentals (Free)', 'IMA FMAA - Financial & Managerial Accounting Associate', 'CFI FP&A Professional (FPAP)', 'AFP Certified Corporate FP&A Professional (FPAC) Part I'],
-    'US CMA Part 2 (Strategic Finance)': ['CFI Reading Financial Statements (Free)', 'CFI Corporate Finance Fundamentals', 'FRM Part I (GARP)', 'CFA Level I'],
-    'Excel + Power BI + Tally (Common Foundation)': ['Excel Skills for Business Specialization (Macquarie · Coursera)', 'QuickBooks Online ProAdvisor Certification (Free)', 'Google Data Analytics Certificate', 'Qlik Sense Business Analyst Certification'],
-  },
-  bsc: {
-    '3D Animation & Character Art': ['Blender 3D Modelling Essentials (Blender Studio)', 'Autodesk Certified User 3ds Max', 'Autodesk 3ds Max Certified Professional + Substance 3D Painter', 'Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)'],
-    'Game Development': ['Unreal Engine: Your First Game (Epic Developer Community · Free)', 'Epic Games Game Design Professional Certificate', 'Unreal Engine 5 C++ Developer (Unreal Authorized Training)', 'Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)'],
-    'VFX & Compositing': ['Blackmagic DaVinci Resolve Certified User', 'Blackmagic Fusion VFX Certified User', 'Boris FX Mocha Pro + Silhouette Certified Artist', 'Unreal Engine Virtual Production Specialist (Unreal Authorized Training)'],
-    'Motion Graphics': ['Adobe Certified Professional: Animate', 'Blackmagic DaVinci Resolve Certified User (Edit + Fusion)', 'Blender for Motion Design (Blender Studio)', 'School of Motion Advanced Motion Methods'],
-    'AR/VR Development': ['Google AR & VR: Introduction to Augmented Reality and ARCore', 'Meta AR Developer Professional Certificate', 'Extended Reality (XR) Specialization (University of Michigan · Coursera)', 'Unreal Engine XR Development Specialist (Unreal Authorized Training)'],
-  },
-  bballb: {
-    'Corporate & Commercial Law': ['SWAYAM / NPTEL Business & Corporate Law certificate', 'Contract Drafting & Negotiation Certificate (NUJS)', 'NISM Series III-A: Securities Intermediaries Compliance', 'Mergers & Acquisitions Certificate (NSE Academy)'],
-    'Intellectual Property Rights': ['NPTEL IP Rights & Patent Law certificate', 'FICCI IPEC Online Certificate Course on IPR', 'Trade Marks Agent Examination (CGPDTM)', 'WIPO Advanced Course on Patent Drafting / IP Management'],
-    'Cyber Law & Data Privacy': ['SWAYAM Cyber Law certificate', 'DSCI Certified Privacy Professional (DCPP)', 'CIPM · IAPP', 'ISO/IEC 27701 Lead Implementer (PECB)'],
-    'ADR & Arbitration': ['SWAYAM / NPTEL Alternative Dispute Resolution certificate', '40-hour Mediation Training · IIAM', 'CIArb Module 1: Law, Practice & Procedure of International Arbitration', 'SIMI Accredited Mediator (Level 1)'],
-    'Taxation & Compliance': ['Tally Prime with GST certificate', 'Certificate Course on GST · ICMAI', 'Certificate Course on TDS · ICMAI', 'ADIT - Advanced Diploma in International Taxation (CIOT)'],
-    'Legal Technology': ['Manupatra / SCC Online legal research certification', 'Legal Tech & Startups · IE Business School (Coursera)', 'Relativity Certified Pro (RelativityOne Review)', 'CEDS - Certified E-Discovery Specialist (ACEDS)'],
-  },
-  agri: {
-    'Precision Agriculture & Smart Farming': ['SWAYAM / NPTEL Precision Agriculture certificate', 'DJI Enterprise Agriculture Drone Certification', 'CCA Precision Agriculture Specialty (ASA)', 'ASPRS Certified Mapping Scientist - UAS'],
-    'Agricultural Biotechnology': ['SWAYAM / NPTEL Plant Biotechnology certificate', 'ABRCMS Certified Biotechnology Researcher', 'DBT NCS-TCP Tissue Culture Production training certificate', 'Registered Seed Technologist (RST · SCST)'],
-    'Food Science & Quality Assurance': ['FSSAI FoSTaC Basic Food Safety Supervisor', 'ISO 22000:2018 Internal Auditor', 'ISO 22000 Lead Auditor (CQI-IRCA)', 'BRCGS Food Safety / FSSC 22000 Lead Auditor'],
-    'Agribusiness & Supply Chain': ['SWAYAM Agricultural Marketing & Agribusiness certificate', 'NISM Series XVI: Commodity Derivatives', 'CILT International Diploma in Logistics & Transport', 'APICS CLTD - Logistics, Transportation & Distribution'],
-    'Soil, Water & GIS Management': ['IIRS-ISRO Basics of Remote Sensing, GIS & GNSS (Free)', 'Esri ArcGIS Pro Foundation', 'ASPRS Certified Remote Sensing Technologist', 'Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)'],
-    'Organic & Sustainable Farming': ['NCONF Certificate Course on Organic Farming', 'IFOAM Organic Academy - Organic Foundation Course', 'Rainforest Alliance Sustainable Agriculture Standard Auditor', 'ISO 14064 GHG Lead Verifier'],
+  barch:{
+    'BIM & Digital Architecture': planDomain({ priority:true, role:'BIM Modeller / BIM Coordinator', resources:['autodeskCert','buildingSmart'],
+      focus:'Building information modelling for design development, documentation, coordination and openBIM delivery.',
+      capstone:'Deliver a coordinated BIM model with drawing set, clash report and BIM execution plan for a mid-rise building.',
+      project:'Coordinated BIM model and execution plan',
+      companies:['Architecture firms','BIM consultancies','Engineering consultancies','Construction companies','Real-estate developers'],
+      tools:['Autodesk Revit','ArchiCAD','Navisworks','IFC / openBIM','BIM 360 / ACC'] }),
+    'Parametric & Computational Design': planDomain({ role:'Computational Designer / Parametric Modeller', resources:['autodeskCert','rhinoMcNeel'],
+      focus:'Algorithmic and parametric form-finding, façade and structure rationalisation, and digital fabrication workflows.',
+      capstone:'Design and document a parametric façade or pavilion with a fabrication-ready model and script.',
+      project:'Parametric façade system with fabrication drawings',
+      companies:['Design studios','Façade consultancies','Architecture firms','Fabrication labs','Computational design teams'],
+      tools:['AutoCAD','Rhino','Grasshopper','Parametric scripting','Digital fabrication'] }),
+    'Sustainable Architecture & LEED': planDomain({ priority:true, role:'Green Building Consultant / Sustainability Analyst', resources:['usgbc','igbc'],
+      focus:'Green-building rating systems, energy and daylight performance, materials and climate-responsive design.',
+      capstone:'Prepare a LEED / IGBC scorecard and energy-daylight study for a studio project with design recommendations.',
+      project:'Green-building scorecard and performance study',
+      companies:['Green-building consultancies','Architecture firms','Real-estate developers','Sustainability advisory teams','Facility management firms'],
+      tools:['Autodesk Revit','LEED v4 BD+C','IGBC rating systems','Energy modelling','Daylight analysis'] }),
+    'Visualization & VR/AR': planDomain({ role:'Architectural Visualizer / ArchViz Artist', resources:['autodeskCert','chaosVray'],
+      focus:'Photoreal rendering, animated walkthroughs and real-time immersive presentation of architectural projects.',
+      capstone:'Produce a rendered stills set, an animated walkthrough and a real-time VR scene for one building design.',
+      project:'ArchViz portfolio: stills, walkthrough and VR scene',
+      companies:['Visualization studios','Architecture firms','Real-estate developers','Interior design firms','Media & VR studios'],
+      tools:['3ds Max','Lumion','V-Ray','Unreal Engine','Twinmotion'] }),
+    'Urban Planning & Design': planDomain({ role:'Urban Designer / Planning Assistant', resources:['autodeskCert','esriTraining'],
+      focus:'Site analysis, GIS-based mapping, land-use and mobility planning, and urban design proposals.',
+      capstone:'Prepare a GIS-backed neighbourhood plan with land-use, mobility and public-space proposals.',
+      project:'GIS-based neighbourhood plan and urban design proposal',
+      companies:['Urban planning consultancies','Development authorities','Infrastructure consultancies','Architecture firms','Smart-city project teams'],
+      tools:['AutoCAD','ArcGIS Pro','GIS mapping','Site analysis','Urban design'] }),
+    'Interior Design Technology': planDomain({ role:'Interior Designer / Interior Visualizer', resources:['autodeskCert','chaosVray'],
+      focus:'Interior space planning, detailing, material and lighting visualization, and working drawings.',
+      capstone:'Deliver an interior fit-out package with working drawings, BOQ and rendered views.',
+      project:'Interior fit-out package with rendered views',
+      companies:['Interior design firms','Architecture firms','Fit-out contractors','Furniture & retail design teams','Real-estate developers'],
+      tools:['3ds Max','AutoCAD','V-Ray','Revit','Material & lighting design'] }),
   },
 };
-const LEVEL_KEYS = ['L0','L1','L2','L3'];
-BRANCHES.forEach(b=>b.domains.forEach(d=>{
-  const alts = (CERT_ALTERNATIVES[b.id]||{})[d.domain];
-  if(alts) d.alt = Object.fromEntries(LEVEL_KEYS.map((k,i)=>[k, alts[i]]));
-}));
-/* ALT-CERTS:END */
+
+BRANCHES.push({
+  id:'barch', name:'B.Arch (Architecture)', short:'B.Arch', accent:'#0F766E',
+  cohort:80, faculty:7, averageCTC:null, topCTC:null, topCTCLabel:'To be notified',
+  salarySourceDate:'Salary bands not yet published', openingsAvailable:false,
+  tagline:'Five-year architecture programme · six career pathways · Autodesk, LEED, IGBC, buildingSMART, Rhino, V-Ray and Esri certifications across BIM, computational design, sustainability, visualization, urban planning and interiors.',
+  domains:[], matrix:[], tiers:[], policyNote:null,
+  roadmapNote:'Level-wise certification plan for the five-year programme. Salary bands and placement tiers will be added once the B.Arch policy figures are published.',
+  policyYears:[
+    {label:'Year 1 · Foundation',focus:'Build drafting, modelling and design fundamentals.',items:['Architectural drawing and CAD basics','Design studio fundamentals','Choose a career pathway','L0 foundation certification']},
+    {label:'Year 2 · Associate',focus:'Move from tool familiarity to applied studio work.',items:['Pathway software applied to studio projects','Building materials and construction','First portfolio pieces','L1 associate certification']},
+    {label:'Year 3 · Professional',focus:'Reach professional-level proficiency in the chosen pathway.',items:['Advanced studio with pathway tools','Working drawings and detailing','Summer office training','L2 professional certification']},
+    {label:'Years 4–5 · Specialist',focus:'Specialise, complete practical training and the thesis.',items:['Professional practice / internship','Pathway-based thesis project','Portfolio and placement preparation','L3 specialist certification']},
+  ],
+});
+
+/* Policy-book fee / salary-band entries that still correspond to a credential in the plan. */
+const POLICY_FEE_KEEP = /^(Certified Data Privacy Professional \(CIPP\)|Corporate Compliance Certificate|DGCA Remote Pilot|Trimble Ag Software|John Deere Precision|ASCB Certified|CSP Certified Seed|ISTA Seed Analyst|FSSAI Food Safety Supervisor|HACCP Level 3|SQF Practitioner|MANAGE Certified|CSCP Certified|CPSS Certified|CCA Certified|Esri ArcGIS Desktop Associate|NPOP Certified|USDA NOP|GLOBALG\.A\.P\.)/;
+
+/* Either/or alternative at a level — carried over from the earlier pathways, industry or
+   professional-body credentials only (no NPTEL / SWAYAM / Coursera-type courses). null = no alternative. */
+const PLAN_ALTS = {
+  bba:{
+    'Digital Marketing':[null,null,'DMI Certified Digital Marketing Professional (CDMP)',null],
+    'Business Analytics & Data':[null,null,'Alteryx Designer Core Certification','Tableau Certified Data Analyst'],
+    'Finance & FinTech':['Tally ERP Certification','Bloomberg Market Concepts (BMC)','Wall Street Prep Financial & Valuation Modeling','FRM Part I (GARP)'],
+    'Project Management & Operations':[null,null,'Scrum Master Certification (CSM)',null],
+    'Entrepreneurship & Strategy':[null,null,null,'NSE Academy Startup Valuation'],
+  },
+  bca:{
+    'Cloud Computing':['Microsoft Azure Fundamentals (AZ-900)','Microsoft Azure Administrator Associate (AZ-104)',null,'Microsoft Azure Solutions Architect Expert (AZ-305)'],
+    'Cybersecurity':['ISC2 Certified in Cybersecurity (CC)',null,'CompTIA PenTest+','Practical Network Penetration Tester (PNPT · TCM Security)'],
+    'Database & Backend Engineering':[null,null,'Microsoft Azure Database Administrator Associate (DP-300)',null],
+  },
+  bcom:{
+    'ACCA (UK) Track':['CIMA Certificate in Business Accounting','CIMA Operational Level (E1 · P1 · F1)','CIMA Management Level (E2 · P2 · F2)','CIMA Strategic Case Study (CGMA)'],
+    'US CMA Track':['Tally Prime Professional','CFI FP&A Professional (FPAP)','AFP Certified Corporate FP&A Professional (FPAC) Part I','FRM Part I (GARP)'],
+  },
+  bballb:{
+    'Corporate & Commercial Law':[null,'Contract Drafting & Negotiation Certificate (NUJS)',null,null],
+    'Intellectual Property Rights':[null,'FICCI IPEC Online Certificate Course on IPR','Patent Agent Examination','WIPO Advanced Course on Patent Drafting / IP Management'],
+    'Cyber Law & Data Privacy':[null,'Cyber Law Certification · ASCL','CIPM · IAPP',null],
+    'Taxation & Compliance':[null,null,'Certificate Course on TDS · ICMAI',null],
+  },
+  bsc:{
+    '3D Animation & Character Art':[null,'Autodesk Certified User: 3ds Max',null,'Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)'],
+    'Game Development':[null,null,null,'Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)'],
+    'VFX & Compositing':[null,null,null,'Unreal Engine Virtual Production Specialist (Unreal Authorized Training)'],
+    'Motion Graphics':['Adobe Certified Professional: Animate',null,null,null],
+  },
+  agri:{
+    'Precision Agriculture & Smart Farming':[null,'DJI Enterprise Agriculture Drone Certification','CCA Precision Agriculture Specialty (ASA)','ASPRS Certified Mapping Scientist - UAS'],
+    'Agricultural Biotechnology':[null,'ABRCMS Certified Biotechnology Researcher','DBT NCS-TCP Tissue Culture Production training certificate','Registered Seed Technologist (RST · SCST)'],
+    'Food Science & Quality Assurance':[null,'ISO 22000:2018 Internal Auditor','ISO 22000 Lead Auditor (CQI-IRCA)','BRCGS Food Safety / FSSC 22000 Lead Auditor'],
+    'Agribusiness & Supply Chain':[null,'NISM Series XVI: Commodity Derivatives','CILT International Diploma in Logistics & Transport',null],
+    'Soil, Water & GIS Management':[null,'Esri ArcGIS Pro Foundation','ASPRS Certified Remote Sensing Technologist','Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)'],
+    'Organic & Sustainable Farming':[null,null,'Rainforest Alliance Sustainable Agriculture Standard Auditor','ISO 14064 GHG Lead Verifier'],
+  },
+};
+
+/* Apply the plan to every programme. */
+BRANCHES.forEach(b=>{
+  const plan = PATHWAY_PLAN[b.id];
+  const old = b.domains, renamed = {};
+  b.domains = plan.rows.map(r=>{
+    const base = old.find(d=>d.domain===(r.from||r.n)) || (NEW_DOMAINS[b.id]||{})[r.n];
+    if(!base) throw new Error('No detail content for pathway: '+b.id+' / '+r.n);
+    if(r.from) renamed[r.from] = r.n;
+    const d = { ...base, domain:r.n, L0:r.c[0], L1:r.c[1], L2:r.c[2], L3:r.c[3],
+      students:{ vza:r.s[0], hyd:r.s[1], total:r.s[0]+r.s[1] },
+      facultyPlan:{ vza:r.f[0], hyd:r.f[1], total:r.f[0]+r.f[1] } };
+    delete d.alt;
+    const al = (PLAN_ALTS[b.id]||{})[r.n];
+    if(al && al.some(Boolean)) d.alt = Object.fromEntries(LEVEL_KEYS.map((k,i)=>[k, al[i]]).filter(e=>e[1]));
+    d.studentTarget = d.students.total;
+    if(d.certifications) d.certifications = d.certifications.filter(c=>POLICY_FEE_KEEP.test(c));
+    return d;
+  });
+  const names = new Set(b.domains.map(d=>d.domain));
+  b.matrix = b.matrix.map(m=>({ ...m, spec:renamed[m.spec]||m.spec })).filter(m=>names.has(m.spec));
+  b.domains.forEach((d,i)=>{
+    if(!b.matrix.some(m=>m.spec===d.domain))
+      b.matrix.push({ key:'plan'+i, spec:d.domain, role:d.role||d.domain, openings:d.openings??null, ctc:d.topCTC??null, companies:d.companies, sources:d.resources });
+  });
+  b.matrix.sort((x,y)=>[...names].indexOf(x.spec)-[...names].indexOf(y.spec));
+  const sum = (o,k)=>b.domains.reduce((s,d)=>s+d[o][k],0);
+  b.students    = { vza:sum('students','vza'),    hyd:sum('students','hyd'),    total:sum('students','total') };
+  b.facultyPlan = { vza:sum('facultyPlan','vza'), hyd:sum('facultyPlan','hyd'), total:sum('facultyPlan','total') };
+  b.cohort = b.students.total; b.faculty = b.facultyPlan.total;
+  b.levelYears = plan.years; b.campusNote = plan.campus;
+});
+BRANCHES.sort((x,y)=>PLAN_ORDER.indexOf(x.id)-PLAN_ORDER.indexOf(y.id));
+const PLAN_TOTALS = BRANCHES.reduce((t,b)=>({
+  pathways:t.pathways+b.domains.length,
+  sv:t.sv+b.students.vza, sh:t.sh+b.students.hyd, st:t.st+b.students.total,
+  fv:t.fv+b.facultyPlan.vza, fh:t.fh+b.facultyPlan.hyd, ft:t.ft+b.facultyPlan.total,
+}),{pathways:0,sv:0,sh:0,st:0,fv:0,fh:0,ft:0});
+const ctcL = v => v==null ? '—' : `₹${v}L`;
+/* PATHWAY-PLAN:END */
 
 const $ = sel => document.querySelector(sel);
 const fmt = n => (+n).toLocaleString('en-IN');
@@ -2922,7 +3291,7 @@ function policyRoadmapHTML(b){
     <div class="mb-5">
       <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Policy-aligned career roadmap</div>
       <h3 class="display text-2xl text-ink-900 mt-1">${b.short} · Year-by-year certification plan</h3>
-      <p class="text-sm text-ink-600 mt-1">Milestones below follow the supplied ${b.salarySourceDate} policy source; employer and salary ranges are planning estimates, not placement guarantees.</p>
+      <p class="text-sm text-ink-600 mt-1">${b.roadmapNote || `Milestones below follow the supplied ${b.salarySourceDate} policy source; employer and salary ranges are planning estimates, not placement guarantees.`}</p>
     </div>
     ${b.policyNote?`<p class="surface-inset p-3 text-[12px] text-ink-700 mb-4"><strong>Source reconciliation:</strong> ${b.policyNote.replace(/^Source reconciliation:\s*/,'')}</p>`:''}
     <div class="grid gap-3" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
@@ -2934,6 +3303,10 @@ function policyRoadmapHTML(b){
           </div>
           <p class="text-sm font-semibold text-ink-900 mt-3">${year.focus}</p>
           <ul class="mt-3 space-y-2 text-[12px] text-ink-600">${year.items.map(item=>`<li class="flex gap-2"><span style="color:${b.accent}">•</span><span>${item}</span></li>`).join('')}</ul>
+          ${b.policyYears.length===4?`<div class="mt-4 pt-3 border-t border-line-100">
+            <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${LEVEL_META[index].color}">${LEVEL_META[index].k} · ${LEVEL_META[index].label} certifications</div>
+            <ul class="mt-2 space-y-1.5 text-[11.5px] text-ink-700">${b.domains.map(d=>`<li><strong class="text-ink-900">${d.domain}</strong> · ${certPair(d, LEVEL_META[index].k, b)}</li>`).join('')}</ul>
+          </div>`:''}
         </article>`).join('')}
     </div>
   </section>`;
@@ -2952,7 +3325,7 @@ function yearRoadmapHTML(b){
       yr:1, level:'L0', label:'Year 1 — Foundation',
       color:'#1D4ED8', bg:'linear-gradient(135deg,#EFF6FF,#DBEAFE)', border:'#BFDBFE', yac:'rgba(29,78,216,.12)',
       tagline:'Build fundamentals, earn first certifications, explore domains.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L0')})).filter(x=>x.c.length),
+      certs: sd.map(d=>({d:d.domain, c:certOptions(d,'L0')})).filter(x=>x.c.length),
       activities:['Domain orientation seminars','Core tool installation & lab setup','Internal Hackathon (KLEF HackFest)','MERN / domain tech familiarization','Competitive Programming (LeetCode Easy 50)','GitHub student pack activation'],
       internship: null,
       skills:['Programming fundamentals','Git & GitHub','Problem-solving basics','Domain tool exposure','Technical communication'],
@@ -2966,7 +3339,7 @@ function yearRoadmapHTML(b){
       yr:2, level:'L1', label:'Year 2 — Associate + Internship',
       color:'#047857', bg:'linear-gradient(135deg,#ECFDF5,#D1FAE5)', border:'#A7F3D0', yac:'rgba(4,120,87,.12)',
       tagline:'Earn associate certifications, build first portfolio projects, first internship.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L1')})).filter(x=>x.c.length),
+      certs: sd.map(d=>({d:d.domain, c:certOptions(d,'L1')})).filter(x=>x.c.length),
       activities:['Domain capstone project (starter)','Open-source contribution (1 merged PR)','Resume v1.0 + LinkedIn + GitHub portfolio','Technical blog / LinkedIn article writing','External Hackathon participation','Industry guest lecture series'],
       internship:{
         label:'Summer Internship (Mandatory)',
@@ -2986,7 +3359,7 @@ function yearRoadmapHTML(b){
       yr:3, level:'L2', label:'Year 3 — Professional',
       color:'#B45309', bg:'linear-gradient(135deg,#FFFBEB,#FDE68A44)', border:'#FDE68A', yac:'rgba(180,83,9,.1)',
       tagline:'Professional certifications, 6-month internship, core campus drives.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L2')})).filter(x=>x.c.length),
+      certs: sd.map(d=>({d:d.domain, c:certOptions(d,'L2')})).filter(x=>x.c.length),
       activities:['Major industry-grade capstone project','System design study (HLD/LLD)','LeetCode Medium × 150 + Mock Interviews','Resume v2.0 + portfolio site (GitHub Pages)','Core campus drive preparation','Technical article / research paper'],
       internship:{
         label:'6-Month Internship / Co-op (Strongly Recommended)',
@@ -3006,7 +3379,7 @@ function yearRoadmapHTML(b){
       yr:4, level:'L3', label:'Year 4 — Specialist & Placement',
       color:'#9F1239', bg:'linear-gradient(135deg,#FEF2F4,#FCE4E8)', border:'#FECDD3', yac:'rgba(159,18,57,.1)',
       tagline:'Specialist certifications, final year project, premium placement drives.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:certOptions(d,'L3')})).filter(x=>x.c.length),
+      certs: sd.map(d=>({d:d.domain, c:certOptions(d,'L3')})).filter(x=>x.c.length),
       activities:['Final year capstone / thesis (industry partner)','Mock interviews × 20 + HR rounds','Off-campus applications: GCCs, product firms, startups','LeetCode Hard + System Design (Grokking)','Salary negotiation workshop','Alumni mentorship sessions'],
       internship:{
         label:'Pre-Placement Offer (PPO) Conversion',
@@ -3035,10 +3408,10 @@ function yearRoadmapHTML(b){
       <div class="flex gap-2 flex-wrap">
         <span class="pill" style="background:#FEF2F4;color:#9F1239;border-color:#FCE4E8">
           <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          Top ≥ ₹15L: pursue L3 in GenAI / AI-ML / VLSI
+          Top ≥ ₹15L: complete the L3 specialist certification
         </span>
         <span class="pill" style="background:#ECFDF5;color:#047857;border-color:#D1FAE5">
-          ✓ Below ₹15L: core L2 in Full Stack / Cloud / Domain
+          ✓ Below ₹15L: complete the L2 professional certification
         </span>
       </div>
     </div>
@@ -3126,13 +3499,13 @@ function yearRoadmapHTML(b){
           </div>
           <p class="text-sm text-ink-700 leading-relaxed">
             Target <strong>ACCA / CMA / Big 4 / Cybersecurity / VFX / Game Dev</strong> tracks. Complete L3 certifications
-            (ACCA Affiliate / CMA Cleared / OSCP / Unity Expert / Maya Pro) by Year 4.
+            (ACCA Strategic Professional / US CMA Part 2 / OSCP / Unreal Engine 5 / Houdini) by Year 4.
             Pursue <strong>summer internships (Year 2-3)</strong> at Big 4 (Deloitte, EY, PwC, KPMG), DNEG, MPC, Ubisoft.
             Build a <strong>public capstone project</strong> on GitHub with real production metrics.
             Aim for off-campus applications to Big 4, GCC banking (HSBC), top VFX studios (DNEG), AAA game studios.
           </p>
           <div class="mt-3 flex flex-wrap gap-1.5">
-            ${b.domains.filter(d=>d.topCTC>=15).slice(0,4).map(d=>`<span class="chip">${d.domain.split('/')[0].trim()} · ₹${d.topCTC}L</span>`).join('')}
+            ${b.domains.filter(d=>d.topCTC>=15).slice(0,4).map(d=>`<span class="chip">${d.domain} · ${ctcL(d.topCTC)}</span>`).join('')}
           </div>
         </div>
         <!-- Below 50L path -->
@@ -3141,14 +3514,14 @@ function yearRoadmapHTML(b){
             <span style="background:#ECFDF5;color:#047857;font-size:.68rem;font-weight:800;padding:.15rem .45rem;border-radius:5px;border:1px solid #D1FAE5">✓ BELOW ₹15L TRACK</span>
           </div>
           <p class="text-sm text-ink-700 leading-relaxed">
-            Focus on <strong>Digital Marketing / Full Stack / HR / Mobile Dev / Motion Graphics</strong> domains. Complete L2 certifications
-            (Google Marketing / MERN / SAP HCM / Flutter / Cinema 4D) by Year 3.
+            Focus on <strong>Digital Marketing / Full Stack / Mobile Dev / Motion Graphics</strong> domains. Complete L2 certifications
+            (Meta Digital Marketing Associate / Java SE 17 / Flutter / Adobe Video Design) by Year 3.
             Pursue <strong>summer internships (Year 2-3)</strong> at TCS, Infosys, Wipro, Accenture, Cognizant, Razorpay.
             Secure a <strong>strong capstone project + CGPA ≥ 7.5</strong> for core drive eligibility.
             Aim for IT services premium bands (₹6–12L), digital agencies, mid-tier studios and core campus drives.
           </p>
           <div class="mt-3 flex flex-wrap gap-1.5">
-            ${b.domains.filter(d=>d.topCTC<15).slice(0,4).map(d=>`<span class="chip">${d.domain.split('/')[0].trim()} · ₹${d.topCTC}L</span>`).join('')}
+            ${b.domains.filter(d=>d.topCTC<15).slice(0,4).map(d=>`<span class="chip">${d.domain} · ${ctcL(d.topCTC)}</span>`).join('')}
           </div>
         </div>
       </div>
@@ -3180,15 +3553,15 @@ function renderBranchGrid(){
       <div class="grid grid-cols-3 gap-3 mt-4">
         <div>
           <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Top CTC</div>
-          <div class="num font-display text-lg text-ink-900 mt-1">₹${b.topCTC}<span class="text-ink-500 text-sm">L</span></div>
+          <div class="num font-display text-lg text-ink-900 mt-1">${b.topCTC==null?'—':`₹${b.topCTC}<span class="text-ink-500 text-sm">L</span>`}</div>
         </div>
         <div>
-          <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Domains</div>
+          <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Pathways</div>
           <div class="num font-display text-lg text-ink-900 mt-1">${b.domains.length}</div>
         </div>
         <div>
-          <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Cohort</div>
-          <div class="num font-display text-lg text-ink-900 mt-1">${fmt(b.cohort)}<span class="text-ink-500 text-sm">+</span></div>
+          <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Students</div>
+          <div class="num font-display text-lg text-ink-900 mt-1">${fmt(b.cohort)}</div>
         </div>
       </div>
     </button>
@@ -3384,7 +3757,7 @@ function pathStep2HTML(){
           <div class="grid grid-cols-2 gap-2 mt-3 pt-3 border-t border-line-100">
             <div>
               <div class="text-[10.5px] text-ink-500 uppercase tracking-wider font-semibold">Top CTC</div>
-              <div class="num font-display text-lg" style="color:${ac}">₹${maxCTC||b.topCTC}<span class="text-ink-500 text-sm">L</span></div>
+              <div class="num font-display text-lg" style="color:${ac}">${(maxCTC||b.topCTC)?`₹${maxCTC||b.topCTC}<span class="text-ink-500 text-sm">L</span>`:'—'}</div>
             </div>
             <div>
               <div class="text-[10.5px] text-ink-500 uppercase tracking-wider font-semibold">Priority</div>
@@ -3430,7 +3803,7 @@ function pathStep3HTML(){
               <div class="min-w-0 flex-1">
                 <div class="text-[12.5px] font-bold text-ink-900 leading-tight clamp-2">${d.domain}</div>
                 <div class="flex items-center gap-1.5 mt-2">
-                  <span class="ctc-pill" style="font-size:.66rem;padding:.15rem .42rem">₹${d.topCTC}L</span>
+                  <span class="ctc-pill" style="font-size:.66rem;padding:.15rem .42rem">${ctcL(d.topCTC)}</span>
                   <span class="pill pill-info" style="font-size:.62rem;padding:.12rem .38rem">${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
                 </div>
               </div>
@@ -3454,7 +3827,7 @@ function pathStep3HTML(){
               <div class="min-w-0 flex-1">
                 <div class="text-[12.5px] font-bold text-ink-900 leading-tight clamp-2">${d.domain}</div>
                 <div class="flex items-center gap-1.5 mt-2">
-                  <span class="ctc-pill" style="font-size:.66rem;padding:.15rem .42rem">₹${d.topCTC}L</span>
+                  <span class="ctc-pill" style="font-size:.66rem;padding:.15rem .42rem">${ctcL(d.topCTC)}</span>
                   <span class="pill pill-info" style="font-size:.62rem;padding:.12rem .38rem">${d.openings==null?'Volume not reported':`${fmt(d.openings)} open`}</span>
                 </div>
               </div>
@@ -3514,9 +3887,11 @@ function pathStep4HTML(){
           <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Step 4 of 4 · Your Pathway</div>
           <h3 class="display text-2xl text-ink-900 mt-1 leading-tight">${d.domain}</h3>
           <div class="mt-2 flex flex-wrap gap-2">
-            <span class="ctc-pill">₹${d.topCTC}L · top CTC</span>
+            <span class="ctc-pill">${ctcL(d.topCTC)} · top CTC</span>
             <span class="pill pill-info">${d.openings==null?'Opening count not reported':`${fmt(d.openings)} openings / yr`}</span>
-            ${d.priority?`<span class="pill pill-priority">★ Priority Domain</span>`:''}
+            <span class="pill">Target ${d.students.total} students · VZA ${d.students.vza} · HYD ${d.students.hyd}</span>
+        <span class="pill">Faculty ${d.facultyPlan.total} · VZA ${d.facultyPlan.vza} · HYD ${d.facultyPlan.hyd}</span>
+        ${d.priority?`<span class="pill pill-priority">★ Priority Domain</span>`:''}
             <span class="pill" style="background:${pathState.drive==='above50'?'#FEF2F4':'#ECFDF5'};color:${pathState.drive==='above50'?'#9F1239':'#047857'};border:1px solid ${pathState.drive==='above50'?'#FCE4E8':'#D1FAE5'}">${pathState.drive==='above50'?'★ Top ≥ ₹15L':'Below ₹15L'} · ${b.short}</span>
           </div>
           <p class="mt-3 text-sm text-ink-600 leading-relaxed">${d.focus||''}</p>
@@ -3586,10 +3961,10 @@ function pathStep4HTML(){
             <span class="lv-num" style="background:${lv.color}">${lv.k}</span>
             <div>
               <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${lv.color}">${lv.label}</div>
-              <div class="text-[10px] text-ink-500 mt-0.5">${b.policyYears?'Policy-mapped stage':'Year '+(i+1)+' target'}</div>
+              <div class="text-[10px] text-ink-500 mt-0.5">${b.levelYears[i]} target</div>
             </div>
           </div>
-          <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1">${certOptions(d,lv.k).length>1?'Complete either one':'Credential'}</div>
+          <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1">${certOptions(d,lv.k).length>1?'Complete either one':'Certification'}</div>
           <div class="text-[12.5px] font-bold text-ink-900 leading-snug mb-3" title="${certPairTitle(d,lv.k)}">${certPair(d, lv.k, b, lv.color)}</div>
           <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1.5">Companies hiring at this level</div>
           <div class="flex flex-wrap gap-1">
@@ -3763,7 +4138,7 @@ function masterIndexHTML(){
         <div class="min-w-0">
           <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> Master Index · All Departments × All Domains</div>
           <h2 class="display text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">Complete Certification Reference</h2>
-          <p class="mt-2 text-ink-600 max-w-2xl">Every department · every domain · every certification level — with package, job roles, hiring companies and source links. Click any cert name to open the official certification page.</p>
+          <p class="mt-2 text-ink-600 max-w-2xl">Every department · every pathway · every certification level — with student and faculty targets, package, job roles, hiring companies and source links. Click any cert name to open the official certification page.</p>
         </div>
       </div>
       <div class="kpi-row grid grid-cols-2 gap-2">
@@ -3820,10 +4195,10 @@ function masterIndexHTML(){
   <div class="mt-5 surface p-4 text-xs text-ink-600">
     <div class="flex items-center gap-3 flex-wrap">
       <strong class="text-ink-900">Legend:</strong>
-      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#1D4ED8;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L0</span> Foundation · Year 1</span>
-      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#047857;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L1</span> Associate · Year 2</span>
-      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#B45309;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L2</span> Professional · Year 3</span>
-      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#9F1239;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L3</span> Specialist · Year 4</span>
+      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#1D4ED8;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L0</span> Foundation</span>
+      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#047857;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L1</span> Associate</span>
+      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#B45309;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L2</span> Professional</span>
+      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#9F1239;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L3</span> Specialist</span>
       <span class="ml-auto text-[11px] text-ink-500">Click any certification name to open the official certification page in a new tab.</span>
     </div>
   </div>
@@ -3858,7 +4233,7 @@ function miRowsHTML(){
           <div class="dicon" style="--ac:${ac};background:${ac}14;border-color:${ac}33;color:${ac};width:28px;height:28px;border-radius:7px">${icon(branchIconKey(b.id))}</div>
           <div>
             <div style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:${ac};font-weight:800">${b.short}</div>
-            <div style="font-size:.95rem;font-weight:800;color:#0F172A;margin-top:1px">${b.name} · ${domains.length} domain${domains.length>1?'s':''} · Top ${b.topCTCLabel}</div>
+            <div style="font-size:.95rem;font-weight:800;color:#0F172A;margin-top:1px">${b.name} · ${domains.length} pathway${domains.length>1?'s':''} · ${b.students.total} students (VZA ${b.students.vza} · HYD ${b.students.hyd}) · ${b.facultyPlan.total} faculty</div>
           </div>
         </div>
       </td>
@@ -3877,7 +4252,8 @@ function miRowsHTML(){
               <div style="font-weight:700;color:#0F172A;font-size:.78rem;line-height:1.3">${d.domain}</div>
               <div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:3px">
                 ${d.priority?'<span class="pill pill-priority" style="font-size:.6rem;padding:.1rem .42rem">★ Priority</span>':''}
-                <span class="pill" style="font-size:.6rem;padding:.1rem .42rem;background:#F5F6F8;color:#6B7280">${d.tools.length} tools</span>
+                <span class="pill" style="font-size:.6rem;padding:.1rem .42rem;background:#EFF6FF;color:#1D4ED8" title="Target students · VZA ${d.students.vza} · HYD ${d.students.hyd}">${d.students.total} students</span>
+                <span class="pill" style="font-size:.6rem;padding:.1rem .42rem;background:#F5F6F8;color:#6B7280" title="Target faculty · VZA ${d.facultyPlan.vza} · HYD ${d.facultyPlan.hyd}">${d.facultyPlan.total} faculty</span>
               </div>
             </div>
           </div>
@@ -3887,7 +4263,7 @@ function miRowsHTML(){
         <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certPair(d,'L2',b)}</div></td>
         <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certPair(d,'L3',b)}</div></td>
         <td>
-          <div class="ctc-pill" style="font-size:.72rem;padding:.18rem .45rem">₹${d.topCTC}L</div>
+          <div class="ctc-pill" style="font-size:.72rem;padding:.18rem .45rem">${ctcL(d.topCTC)}</div>
           <div style="font-size:.62rem;color:#9CA3AF;margin-top:3px">top CTC</div>
         </td>
         <td>
@@ -3969,10 +4345,10 @@ function chapterHTML(b){
           <div class="label">Top CTC</div><div class="val">${b.topCTCLabel}</div><div class="sub">${b.salarySourceDate||'Policy horizon · 2026–2030'}</div>
         </div>
         <div class="kpi" style="min-width:148px">
-          <div class="label">Avg Placement</div><div class="val">₹${b.averageCTC}<span class="text-ink-500 text-sm"> LPA</span></div><div class="sub">Policy target · ${b.salarySourceDate||'2026–2030'}</div>
+          <div class="label">Avg Placement</div><div class="val">${b.averageCTC==null?'—':`₹${b.averageCTC}<span class="text-ink-500 text-sm"> LPA</span>`}</div><div class="sub">${b.averageCTC==null?'Not yet published':`Policy target · ${b.salarySourceDate||'2026–2030'}`}</div>
         </div>
         <div class="kpi" style="min-width:148px">
-          <div class="label">Cohort · Faculty</div><div class="val">${fmt(b.cohort)}<span class="text-klef-700">+</span></div><div class="sub">${b.faculty}+ faculty</div>
+          <div class="label">Target Students</div><div class="val">${fmt(b.cohort)}</div><div class="sub">VZA ${b.students.vza} · HYD ${b.students.hyd} · ${b.faculty} faculty</div>
         </div>
         <div class="kpi" style="min-width:148px">
           <div class="label">India Openings · 2030</div><div class="val">${total===null?'—':fmt(total)}</div><div class="sub">${total===null?'Not quantified in policy source':'Across this branch'}</div>
@@ -4019,7 +4395,7 @@ function chapterHTML(b){
       <div>
         <div class="eyebrow"><span class="dot"></span> Section 01 · Domain Table</div>
         <h3 class="display text-2xl text-ink-900 mt-1">Domain-wise Certification Path, Companies, Tools & Projects</h3>
-        <p class="text-sm text-ink-600 mt-1">One row per domain — cert path · packages · openings · companies · tools · projects · resources. Click any row to expand.</p>
+        <p class="text-sm text-ink-600 mt-1">One row per pathway — certification path · targets · packages · openings · companies · tools · projects · resources. Click any row to expand.</p>
       </div>
       <div class="flex items-center gap-2 flex-wrap w-full sm:w-auto">
         <div class="relative w-full sm:w-auto">
@@ -4076,7 +4452,7 @@ function chapterHTML(b){
   </section>
 
   <!-- PLACEMENT TIERS -->
-  <section id="sec-pkgs" class="mt-12">
+  <section id="sec-pkgs" class="mt-12"${b.tiers.length?'':' hidden'}>
     <div class="eyebrow"><span class="dot"></span> Section 03</div>
     <h3 class="display text-2xl text-ink-900 mt-1">Placement Packages · Three-Tier Model</h3>
     <p class="text-sm text-ink-600 mt-1">Premium · Core · Volume — calibrated to roles and CTC bands.</p>
@@ -4161,7 +4537,8 @@ function domainRowsHTML(b, state){
               <div class="font-semibold text-ink-900 leading-snug clamp-2">${d.domain}</div>
               <div class="mt-1.5 flex flex-wrap gap-1.5">
                 ${d.priority?`<span class="pill pill-priority">★ Priority</span>`:''}
-                <span class="pill pill-info">${d.projects.length} project${d.projects.length>1?'s':''}</span>
+                <span class="pill pill-info" title="Target students · VZA ${d.students.vza} · HYD ${d.students.hyd}">${d.students.total} students</span>
+                <span class="pill" title="Target faculty · VZA ${d.facultyPlan.vza} · HYD ${d.facultyPlan.hyd}">${d.facultyPlan.total} faculty</span>
               </div>
             </div>
           </div>
@@ -4176,7 +4553,7 @@ function domainRowsHTML(b, state){
         </td>
         <td>
           <div class="cell">
-            <span class="ctc-pill">₹${d.topCTC}L</span>
+            <span class="ctc-pill">${ctcL(d.topCTC)}</span>
             <div class="text-[10.5px] text-ink-500 mt-1">top CTC</div>
           </div>
         </td>
@@ -4234,8 +4611,10 @@ function domainDetailHTML(d, b){
       <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Domain Detail</div>
       <h4 class="display text-2xl text-ink-900 mt-1.5 leading-tight">${d.domain}</h4>
       <div class="mt-2 flex flex-wrap items-center gap-2">
-        <span class="ctc-pill">₹${d.topCTC}L · top CTC</span>
+        <span class="ctc-pill">${ctcL(d.topCTC)} · top CTC</span>
         <span class="pill pill-info">${d.openings==null?'Opening count not reported':`${fmt(d.openings)} openings / yr`}</span>
+        <span class="pill">Target ${d.students.total} students · VZA ${d.students.vza} · HYD ${d.students.hyd}</span>
+        <span class="pill">Faculty ${d.facultyPlan.total} · VZA ${d.facultyPlan.vza} · HYD ${d.facultyPlan.hyd}</span>
         ${d.priority?`<span class="pill pill-priority">★ Priority Domain</span>`:''}
       </div>
     </div>
@@ -4256,7 +4635,7 @@ function domainDetailHTML(d, b){
       </div>
 
       <div>
-        <div class="eyebrow"><span class="dot"></span> Credential sequence · core skills → specialization · either option per level</div>
+        <div class="eyebrow"><span class="dot"></span> Credential sequence · L0 → L3 · where two are listed, complete either one</div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 mt-2">
           ${[
             {k:'L0',label:'Foundation',v:d.L0,cls:'lv0'},
@@ -4267,7 +4646,7 @@ function domainDetailHTML(d, b){
             <div class="lvl-badge ${l.cls} block !p-3" onclick="event.stopPropagation()">
               <div class="flex items-center gap-2">
                 <span class="k">${l.k}</span>
-                <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label}</span>
+                <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label}${b?.levelYears?` · ${b.levelYears[+l.k[1]]}`:''}</span>
               </div>
               <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certPair(d,l.k,b,l.color)}</div>
             </div>
@@ -4275,24 +4654,8 @@ function domainDetailHTML(d, b){
         </div>
       </div>
 
-      ${(()=>{
-        const mapped = TRIMESTER_CREDENTIALS.filter(item => item.matches==='all' || item.matches.some(([branchId,domainText]) => branchId===b.id && d.domain.includes(domainText)));
-        if(!mapped.length) return '';
-        return `<div>
-          <div class="eyebrow"><span class="dot"></span> Trimester add-ons mapped to ${d.domain}</div>
-          <ul class="mt-2 divide-y divide-line-100">${mapped.map(item=>`<li class="py-2.5">
-            <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-              <span class="text-[12.5px] font-semibold text-ink-900"><span class="text-klef-700">${item.term}</span> · ${item.name}</span>
-              <span class="pill pill-info">${item.level}</span>
-            </div>
-            <div class="mt-1 text-[11px] text-ink-600">Course: ${item.course} · Difficulty: ${item.difficulty}</div>
-          </li>`).join('')}</ul>
-          <p class="text-[10.5px] text-ink-500 mt-1">Stackable suggestions from the Y26 MBA sequence; choose the relevant option for this domain. Difficulty is indicative, and does not replace the program policy pathway. <a href="https://y26mba.klef.in/" target="_blank" rel="noopener" class="underline underline-offset-2">MBA source ↗</a></p>
-        </div>`;
-      })()}
-
       ${d.certifications?.length?`<div>
-        <div class="eyebrow"><span class="dot"></span> Certification options · cost · policy salary band</div>
+        <div class="eyebrow"><span class="dot"></span> Policy-book fee and salary band · pathway credentials listed in the source</div>
         <ul class="mt-2 space-y-2">${d.certifications.map(cert=>`<li class="surface-inset p-3 text-[12px] text-ink-700">${cert}</li>`).join('')}</ul>
         <p class="text-[10.5px] text-ink-500 mt-2">Salary ranges are policy-source role bands, not an uplift guaranteed by earning the credential.</p>
       </div>`:''}
@@ -4371,7 +4734,7 @@ function matrixRolesHTML(b){
               <div class="text-sm text-ink-500 mt-0.5">${m.role}</div>
             </div>
             <div class="text-right shrink-0">
-              <div class="ctc font-display text-2xl">₹${m.ctc}L</div>
+              <div class="ctc font-display text-2xl">${ctcL(m.ctc)}</div>
               <div class="text-[11px] text-ink-500 mt-0.5">top CTC</div>
             </div>
           </div>
@@ -4417,7 +4780,7 @@ function matrixGridHTML(b){
             <div class="matrix-cell head">
               <div>
                 <div class="font-semibold text-ink-800 text-[11px] leading-tight">${r.spec.split('/')[0].trim()}</div>
-                <div class="ctc text-xs mt-1">₹${r.ctc}L</div>
+                <div class="ctc text-xs mt-1">${ctcL(r.ctc)}</div>
                 <div class="text-[10px] text-ink-500">${r.openings==null?'Volume not stated':`${(r.openings/1000).toFixed(0)}K open`}</div>
               </div>
             </div>
@@ -4592,6 +4955,7 @@ function runCounters(){
 /* boot */
 document.getElementById('live-market-date').textContent = livePageDate();
 renderBranchGrid();
+renderTargetsOverview();
 const hash = location.hash;
 if(hash === '#certpath'){
   openCertPathPicker(false);

@@ -5,25 +5,19 @@
     "short": "BBA",
     "accent": "#2563EB",
     "cohort": 180,
-    "faculty": 9,
+    "faculty": 12,
     "averageCTC": "5-12",
     "topCTC": 18,
-    "topCTCLabel": "â‚¹10 - 18 LPA",
-    "tagline": "4-year UG Â· 6 business domains Â· Google, Meta, HubSpot, CFA, CAPM, SAP HCM certifications Â· Digital Marketing, Analytics, Finance, PM, HR, Entrepreneurship.",
+    "topCTCLabel": "₹10 - 18 LPA",
+    "tagline": "4-year UG · 5 career pathways · Meta, Microsoft, CompTIA, Tableau, CFA, PMI and PRINCE2 certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.",
     "domains": [
       {
-        "domain": "Digital Marketing & Social Media",
+        "domain": "Digital Marketing",
         "priority": true,
-        "L0": "HubSpot Inbound Marketing (Free)",
-        "L1": "Google Digital Marketing & E-commerce",
+        "L0": "Adobe Certified Professional: Visual Design (Photoshop)",
+        "L1": "OMCA - Online Marketing Certified Associate",
         "L2": "Meta Certified Digital Marketing Associate",
-        "L3": "SEMrush SEO Toolkit Certification",
-        "alt": {
-          "L0": "Google Ads Search Certification (Skillshop · Free)",
-          "L1": "Meta Social Media Marketing Professional Certificate",
-          "L2": "DMI Certified Digital Marketing Professional (CDMP)",
-          "L3": "Meta Certified Media Buying Professional"
-        },
+        "L3": "Meta Certified Media Buying Professional",
         "topCTC": 12,
         "openings": 60000,
         "focus": "Performance marketing, social media, SEO, MarTech, content strategy, AI-personalization for digital growth.",
@@ -75,21 +69,29 @@
           "bbaPolicy",
           "wef",
           "glassMkt"
-        ]
+        ],
+        "students": {
+          "vza": 24,
+          "hyd": 16,
+          "total": 40
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "alt": {
+          "L2": "DMI Certified Digital Marketing Professional (CDMP)"
+        },
+        "studentTarget": 40
       },
       {
         "domain": "Business Analytics & Data",
         "priority": true,
-        "L0": "Excel + SQL Foundations",
-        "L1": "Google Data Analytics Certificate",
-        "L2": "Tableau Desktop Certified Specialist",
-        "L3": "Power BI Data Analyst Associate (PL-300)",
-        "alt": {
-          "L0": "Microsoft Office Specialist: Excel Associate (MO-210)",
-          "L1": "IBM Data Analyst Professional Certificate",
-          "L2": "Alteryx Designer Core Certification (Free)",
-          "L3": "Tableau Certified Data Analyst"
-        },
+        "L0": "Microsoft Office Specialist: Excel Associate (MO-210)",
+        "L1": "CompTIA Data+ (DA0-002)",
+        "L2": "Salesforce Tableau Desktop Specialist",
+        "L3": "Microsoft PL-300 (Power BI Data Analyst)",
         "topCTC": 14,
         "openings": 55000,
         "focus": "Excel, SQL, Tableau, Power BI for data-driven decision making and business intelligence.",
@@ -140,21 +142,30 @@
           "bbaPolicy",
           "wef",
           "glassData"
-        ]
+        ],
+        "students": {
+          "vza": 27,
+          "hyd": 18,
+          "total": 45
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 1,
+          "total": 3
+        },
+        "alt": {
+          "L2": "Alteryx Designer Core Certification",
+          "L3": "Tableau Certified Data Analyst"
+        },
+        "studentTarget": 45
       },
       {
         "domain": "Finance & FinTech",
         "priority": true,
-        "L0": "Tally ERP Certification",
-        "L1": "Bloomberg Market Concepts (BMC)",
-        "L2": "Financial Modeling (FMVA) by CFI",
-        "L3": "CFA Level I Foundation",
-        "alt": {
-          "L0": "NSE Academy NCFM Financial Markets: A Beginner's Module",
-          "L1": "NISM Series V-A: Mutual Fund Distributors",
-          "L2": "Wall Street Prep Financial & Valuation Modeling",
-          "L3": "FRM Part I (GARP)"
-        },
+        "L0": "NSE Academy NCFM Financial Markets: A Beginner's Module",
+        "L1": "NISM Series V-A: Mutual Fund Distributors",
+        "L2": "FMVA - Financial Modeling & Valuation Analyst (CFI)",
+        "L3": "CFA Level I",
         "topCTC": 18,
         "openings": 35000,
         "focus": "Financial modeling, valuation, FinTech platforms, banking, equity research, Tally + SAP for finance roles.",
@@ -193,20 +204,31 @@
           "bbaPolicy",
           "wef",
           "glassFin"
-        ]
+        ],
+        "students": {
+          "vza": 27,
+          "hyd": 18,
+          "total": 45
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 1,
+          "total": 3
+        },
+        "alt": {
+          "L0": "Tally ERP Certification",
+          "L1": "Bloomberg Market Concepts (BMC)",
+          "L2": "Wall Street Prep Financial & Valuation Modeling",
+          "L3": "FRM Part I (GARP)"
+        },
+        "studentTarget": 45
       },
       {
         "domain": "Project Management & Operations",
-        "L0": "Scrum Fundamentals",
-        "L1": "CAPM (Certified Associate Project Manager)",
-        "L2": "Scrum Master Certification (CSM)",
-        "L3": "PMP Preparation",
-        "alt": {
-          "L0": "Lean Six Sigma Yellow Belt",
-          "L1": "Google Project Management Professional Certificate",
-          "L2": "Professional Scrum Master I (PSM I)",
-          "L3": "PRINCE2 Practitioner"
-        },
+        "L0": "Lean Six Sigma Yellow Belt",
+        "L1": "PMI CAPM - Certified Associate in Project Management",
+        "L2": "Professional Scrum Master I (PSM I)",
+        "L3": "PRINCE2 Practitioner",
         "topCTC": 14,
         "openings": 40000,
         "focus": "Agile, Scrum, project planning, operations excellence, Lean Six Sigma basics for business operations.",
@@ -246,70 +268,28 @@
           "bbaPolicy",
           "wef",
           "glassPM"
-        ]
-      },
-      {
-        "domain": "Human Resource Management",
-        "L0": "HR Foundations",
-        "L1": "LinkedIn Talent Solutions Certified",
-        "L2": "SAP HCM Certification",
-        "L3": "SHRM-CP / HR Analytics Pro",
-        "alt": {
-          "L0": "LinkedIn Learning Human Resources Foundations",
-          "L1": "aPHR - Associate Professional in Human Resources (HRCI)",
-          "L2": "SAP SuccessFactors Employee Central Associate",
-          "L3": "PHR - Professional in Human Resources (HRCI)"
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 10,
+          "total": 25
         },
-        "topCTC": 12,
-        "openings": 30000,
-        "focus": "Talent acquisition, performance management, SAP HCM, HR analytics, compensation & benefits.",
-        "capstone": "Design and pilot an end-to-end recruitment + onboarding process for a real organization.",
-        "companies": [
-          "MNCs",
-          "IT Companies",
-          "SAP Partners",
-          "Startups",
-          "Talent Consulting",
-          "Big 4 HR Advisory"
-        ],
-        "tools": [
-          "SAP HCM",
-          "LinkedIn Recruiter",
-          "Workday",
-          "Excel",
-          "Power BI",
-          "HR Analytics"
-        ],
-        "projects": [
-          {
-            "title": "End-to-End Talent Acquisition Process Design",
-            "brief": "Sourcing strategy + ATS workflow + onboarding plan + KPIs.",
-            "tools": [
-              "LinkedIn Recruiter",
-              "SAP HCM",
-              "Excel"
-            ],
-            "outcome": "HR Manager / Talent Specialist."
-          }
-        ],
-        "resources": [
-          "bbaPolicy",
-          "wef",
-          "glassHR"
-        ]
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "alt": {
+          "L2": "Scrum Master Certification (CSM)"
+        },
+        "studentTarget": 25
       },
       {
         "domain": "Entrepreneurship & Strategy",
-        "L0": "Startup Fundamentals",
-        "L1": "Wadhwani Foundation Entrepreneur",
-        "L2": "Y Combinator Startup School",
-        "L3": "NSE Academy Startup Valuation",
-        "alt": {
-          "L0": "Startup India Learning Program (Free)",
-          "L1": "Wharton Entrepreneurship Specialization (Coursera)",
-          "L2": "IIMBx Entrepreneurship MicroMasters (edX)",
-          "L3": "Venture Deals (Kauffman Fellows · Techstars)"
-        },
+        "L0": "Entrepreneurship and Small Business (ESB)",
+        "L1": "GInI Certified Innovation Associate (CInA)",
+        "L2": "GInI Certified Innovation Professional (CInP)",
+        "L3": "CAIA Level I",
         "topCTC": 15,
         "openings": 15000,
         "focus": "Business model design, lean startup, MVP, fundraising, pitch decks, founder mindset.",
@@ -347,13 +327,27 @@
           "bbaPolicy",
           "wef",
           "glassVC"
-        ]
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 10,
+          "total": 25
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "alt": {
+          "L3": "NSE Academy Startup Valuation"
+        },
+        "studentTarget": 25
       }
     ],
     "matrix": [
       {
         "key": "mkt",
-        "spec": "Digital Marketing & Social Media",
+        "spec": "Digital Marketing",
         "role": "Digital Marketing Manager / SEO Specialist",
         "openings": 60000,
         "ctc": 12,
@@ -429,24 +423,6 @@
         ]
       },
       {
-        "key": "hr",
-        "spec": "Human Resource Management",
-        "role": "HR Manager / Talent Acquisition",
-        "openings": 30000,
-        "ctc": 12,
-        "companies": [
-          "MNCs",
-          "IT Companies",
-          "SAP Partners",
-          "Talent Consulting",
-          "Big 4 HR"
-        ],
-        "sources": [
-          "bbaPolicy",
-          "glassHR"
-        ]
-      },
-      {
         "key": "entr",
         "spec": "Entrepreneurship & Strategy",
         "role": "Founder / Business Development Manager",
@@ -467,7 +443,7 @@
     ],
     "tiers": [
       {
-        "tier": "Premium Â· Banking & Consulting",
+        "tier": "Premium · Banking & Consulting",
         "ctc": "10 - 18",
         "roles": [
           "Financial Analyst",
@@ -485,7 +461,7 @@
         ]
       },
       {
-        "tier": "Core Â· MNCs & Digital",
+        "tier": "Core · MNCs & Digital",
         "ctc": "5 - 10",
         "roles": [
           "Digital Marketing Manager",
@@ -503,7 +479,7 @@
         ]
       },
       {
-        "tier": "Volume Â· Startups & SMEs",
+        "tier": "Volume · Startups & SMEs",
         "ctc": "3 - 5",
         "roles": [
           "Marketing Executive",
@@ -517,7 +493,24 @@
           "Family Businesses"
         ]
       }
-    ]
+    ],
+    "students": {
+      "vza": 108,
+      "hyd": 72,
+      "total": 180
+    },
+    "facultyPlan": {
+      "vza": 7,
+      "hyd": 5,
+      "total": 12
+    },
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4"
+    ],
+    "campusNote": "VZA 60% / HYD 40%"
   },
   {
     "id": "bca",
@@ -528,22 +521,16 @@
     "faculty": 9,
     "averageCTC": "5-12",
     "topCTC": 18,
-    "topCTCLabel": "â‚¹10 - 18 LPA",
-    "tagline": "4-year UG Â· 6 IT domains Â· AWS, Google, IBM, CompTIA, CEH, Meta certifications Â· Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
+    "topCTCLabel": "₹10 - 18 LPA",
+    "tagline": "4-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and OffSec certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
     "domains": [
       {
         "domain": "Full Stack Web Development",
         "priority": true,
-        "L0": "HTML/CSS/JS Foundations",
-        "L1": "Meta Front-End Developer Certificate",
-        "L2": "MERN Stack Developer (MongoDB, Express, React, Node.js)",
-        "L3": "Full Stack Architect (Advanced)",
-        "alt": {
-          "L0": "freeCodeCamp Responsive Web Design Certification (Free)",
-          "L1": "IBM Front-End Developer Professional Certificate",
-          "L2": "Java Full Stack Developer (Oracle Java SE 17 OCP + Spring Boot)",
-          "L3": "AWS Certified Developer - Associate"
-        },
+        "L0": "IT Specialist - HTML and CSS",
+        "L1": "IT Specialist - JavaScript",
+        "L2": "Oracle Certified Professional: Java SE 17 Developer",
+        "L3": "AWS Certified Developer - Associate",
         "topCTC": 14,
         "openings": 80000,
         "focus": "React, Node.js, MongoDB, Express, REST APIs, modern web frameworks for software industry hiring.",
@@ -596,21 +583,26 @@
           "bcaPolicy",
           "wef",
           "glassSE"
-        ]
+        ],
+        "students": {
+          "vza": 27,
+          "hyd": 18,
+          "total": 45
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "studentTarget": 45
       },
       {
         "domain": "Cloud Computing",
         "priority": true,
-        "L0": "AWS Cloud Practitioner",
-        "L1": "AWS Solutions Architect Associate",
-        "L2": "Google Cloud Digital Leader",
-        "L3": "AWS Solutions Architect Professional",
-        "alt": {
-          "L0": "Microsoft Azure Fundamentals (AZ-900)",
-          "L1": "Microsoft Azure Administrator Associate (AZ-104)",
-          "L2": "Google Associate Cloud Engineer",
-          "L3": "Microsoft Azure Solutions Architect Expert (AZ-305)"
-        },
+        "L0": "AWS Certified Cloud Practitioner",
+        "L1": "AWS Certified Solutions Architect - Associate",
+        "L2": "Google Cloud Associate Cloud Engineer",
+        "L3": "AWS Certified Solutions Architect - Professional",
         "topCTC": 15,
         "openings": 50000,
         "focus": "AWS, Azure, GCP architecture, infrastructure as code, deployment, cloud security basics.",
@@ -651,20 +643,30 @@
           "bcaPolicy",
           "wef",
           "glassCloud"
-        ]
+        ],
+        "students": {
+          "vza": 18,
+          "hyd": 12,
+          "total": 30
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "alt": {
+          "L0": "Microsoft Azure Fundamentals (AZ-900)",
+          "L1": "Microsoft Azure Administrator Associate (AZ-104)",
+          "L3": "Microsoft Azure Solutions Architect Expert (AZ-305)"
+        },
+        "studentTarget": 30
       },
       {
-        "domain": "AI/ML & Data Science",
+        "domain": "AI / ML & Data Science",
         "priority": true,
-        "L0": "Python for Data Science",
-        "L1": "Google Data Analytics Certificate",
-        "L2": "IBM Data Science Professional",
-        "alt": {
-          "L0": "PCEP - Certified Entry-Level Python Programmer",
-          "L1": "IBM Data Analyst Professional Certificate",
-          "L2": "Google Advanced Data Analytics Certificate",
-          "L3": "Google Cloud Professional Machine Learning Engineer"
-        },
+        "L0": "PCEP - Certified Entry-Level Python Programmer",
+        "L1": "CompTIA Data+ (DA0-002)",
+        "L2": "AWS Certified Machine Learning Engineer - Associate",
         "topCTC": 14,
         "openings": 60000,
         "focus": "Python, TensorFlow, Pandas, ML algorithms, data visualization, basic deep learning.",
@@ -703,21 +705,27 @@
           "bcaPolicy",
           "wef",
           "glassML"
-        ]
+        ],
+        "L3": "Google Cloud Professional Machine Learning Engineer",
+        "students": {
+          "vza": 18,
+          "hyd": 12,
+          "total": 30
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "studentTarget": 30
       },
       {
-        "domain": "Cybersecurity & Ethical Hacking",
+        "domain": "Cybersecurity",
         "priority": true,
-        "L0": "Networking Foundations + Linux",
+        "L0": "IT Specialist - Cybersecurity",
         "L1": "CompTIA Security+",
         "L2": "EC-Council CEH (Certified Ethical Hacker)",
-        "L3": "Offensive Security OSCP",
-        "alt": {
-          "L0": "ISC2 Certified in Cybersecurity (CC)",
-          "L1": "Google Cybersecurity Professional Certificate",
-          "L2": "CompTIA PenTest+",
-          "L3": "Practical Network Penetration Tester (PNPT · TCM Security)"
-        },
+        "L3": "OffSec OSCP",
         "topCTC": 18,
         "openings": 35000,
         "focus": "Penetration testing, ethical hacking, network security, vulnerability assessment, SOC operations.",
@@ -755,20 +763,30 @@
           "bcaPolicy",
           "wef",
           "glassCyber"
-        ]
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 10,
+          "total": 25
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "alt": {
+          "L0": "ISC2 Certified in Cybersecurity (CC)",
+          "L2": "CompTIA PenTest+",
+          "L3": "Practical Network Penetration Tester (PNPT · TCM Security)"
+        },
+        "studentTarget": 25
       },
       {
         "domain": "Mobile App Development",
-        "L0": "Mobile App Foundations",
-        "L1": "Google Associate Android Developer",
-        "L2": "Flutter Development Certification",
-        "L3": "iOS / Cross-Platform Architect",
-        "alt": {
-          "L0": "Google Android Basics with Compose (Free)",
-          "L1": "Meta Android Developer Professional Certificate",
-          "L2": "Meta React Native Specialization",
-          "L3": "Meta iOS Developer Professional Certificate"
-        },
+        "L0": "App Development with Swift Associate",
+        "L1": "App Development with Swift Certified User",
+        "L2": "Flutter Certified Application Developer (AFD-200)",
+        "L3": "GIAC Mobile Device Security Analyst (GMOB)",
         "topCTC": 12,
         "openings": 40000,
         "focus": "Flutter, React Native, native Android/iOS development for mobile-first applications.",
@@ -805,20 +823,25 @@
           "bcaPolicy",
           "wef",
           "glassMobile"
-        ]
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 10,
+          "total": 25
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 25
       },
       {
         "domain": "Database & Backend Engineering",
-        "L0": "SQL Fundamentals",
-        "L1": "MySQL / PostgreSQL Developer",
+        "L0": "IT Specialist - Databases",
+        "L1": "Oracle Database SQL Certified Associate (1Z0-071)",
         "L2": "MongoDB Associate Developer",
-        "L3": "Database Architect (Oracle / SQL Server)",
-        "alt": {
-          "L0": "HackerRank SQL (Basic) Skill Certification (Free)",
-          "L1": "Oracle Database SQL Certified Associate (1Z0-071)",
-          "L2": "Microsoft Azure Database Administrator Associate (DP-300)",
-          "L3": "Google Cloud Professional Cloud Database Engineer"
-        },
+        "L3": "Google Cloud Professional Cloud Database Engineer",
         "topCTC": 12,
         "openings": 45000,
         "focus": "SQL, MongoDB, PostgreSQL, Firebase, REST APIs, microservices, database design.",
@@ -857,7 +880,21 @@
           "bcaPolicy",
           "wef",
           "glassSE"
-        ]
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 10,
+          "total": 25
+        },
+        "facultyPlan": {
+          "vza": 0,
+          "hyd": 1,
+          "total": 1
+        },
+        "alt": {
+          "L2": "Microsoft Azure Database Administrator Associate (DP-300)"
+        },
+        "studentTarget": 25
       }
     ],
     "matrix": [
@@ -901,7 +938,7 @@
       },
       {
         "key": "aiml",
-        "spec": "AI/ML & Data Science",
+        "spec": "AI / ML & Data Science",
         "role": "AI Engineer / Data Scientist",
         "openings": 60000,
         "ctc": 14,
@@ -919,7 +956,7 @@
       },
       {
         "key": "cyber",
-        "spec": "Cybersecurity & Ethical Hacking",
+        "spec": "Cybersecurity",
         "role": "Security Analyst / Cyber Specialist",
         "openings": 35000,
         "ctc": 18,
@@ -972,7 +1009,7 @@
     ],
     "tiers": [
       {
-        "tier": "Premium Â· Product & Cloud",
+        "tier": "Premium · Product & Cloud",
         "ctc": "10 - 18",
         "roles": [
           "AWS Solutions Architect",
@@ -990,7 +1027,7 @@
         ]
       },
       {
-        "tier": "Core Â· IT Services",
+        "tier": "Core · IT Services",
         "ctc": "5 - 10",
         "roles": [
           "Full Stack Developer",
@@ -1008,7 +1045,7 @@
         ]
       },
       {
-        "tier": "Volume Â· Junior Roles",
+        "tier": "Volume · Junior Roles",
         "ctc": "3 - 5",
         "roles": [
           "Software Trainee",
@@ -1021,7 +1058,24 @@
           "Local Software Houses"
         ]
       }
-    ]
+    ],
+    "students": {
+      "vza": 108,
+      "hyd": 72,
+      "total": 180
+    },
+    "facultyPlan": {
+      "vza": 5,
+      "hyd": 4,
+      "total": 9
+    },
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4"
+    ],
+    "campusNote": "VZA 60% / HYD 40%"
   },
   {
     "id": "bcom",
@@ -1032,95 +1086,43 @@
     "faculty": 18,
     "averageCTC": "6-10",
     "topCTC": 30,
-    "topCTCLabel": "â‚¹15 - 30 LPA (5yr) Â· â‚¹6 - 10 LPA fresher",
-    "tagline": "4-year UG Â· ACCA (UK) / US CMA tracks Â· 60 students each Â· Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting â‚¹6-10 LPA.",
+    "topCTCLabel": "₹15 - 30 LPA (5yr) · ₹6 - 10 LPA fresher",
+    "tagline": "4-year UG · ACCA (UK) and US CMA tracks · 60 students each across VZA and HYD · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.",
     "domains": [
       {
-        "domain": "ACCA Applied Knowledge (Year 1 Foundation)",
+        "domain": "ACCA (UK) Track",
         "priority": true,
-        "L0": "Diploma in Accounting & Business (Registration)",
-        "L1": "Business & Technology (BT/F1)",
-        "L2": "Management Accounting (MA/F2)",
-        "L3": "Financial Accounting (FA/F3)",
-        "alt": {
-          "L0": "CIMA Certificate in Business Accounting (Registration)",
-          "L1": "CIMA BA1 Fundamentals of Business Economics",
-          "L2": "CIMA BA2 Fundamentals of Management Accounting",
-          "L3": "CIMA BA3 Fundamentals of Financial Accounting"
-        },
-        "topCTC": 5,
-        "openings": 18000,
-        "focus": "ACCA Applied Knowledge - 3 papers covering organizational structure, costing, financial statements (B.Com Hons typically gets exemptions for these).",
-        "capstone": "Complete ACCA Diploma in Accounting & Business; secure first internship at CA firm or Big 4.",
-        "companies": [
-          "Deloitte",
-          "EY",
-          "PwC",
-          "KPMG (intern)",
-          "BDO",
-          "Grant Thornton",
-          "Genpact",
-          "WNS"
-        ],
-        "tools": [
-          "ACCA CBE platform",
-          "Excel",
-          "Tally Prime",
-          "MyACCA portal",
-          "Kaplan study materials"
-        ],
-        "projects": [
-          {
-            "title": "ACCA Diploma in Accounting & Business Completion",
-            "brief": "BT + MA + FA papers cleared (or exempted) + EPSM started; first 6-week winter internship.",
-            "tools": [
-              "ACCA CBE",
-              "Excel",
-              "Tally"
-            ],
-            "outcome": "Trainee at Big 4 / CA firm at â‚¹3-5 LPA."
-          }
-        ],
-        "resources": [
-          "bcomPolicy",
-          "accaSrc"
-        ]
-      },
-      {
-        "domain": "ACCA Applied Skills (Year 2 Associate)",
-        "priority": true,
-        "L0": "Corporate & Business Law (LW/F4)",
-        "L1": "Performance Management + Taxation (PM, TX)",
-        "L2": "Financial Reporting + Audit & Assurance (FR, AA)",
-        "L3": "Financial Management (FM/F9)",
-        "alt": {
-          "L0": "CIMA BA4 Ethics, Corporate Governance & Business Law",
-          "L1": "CIMA Operational Level (E1 · P1 · F1)",
-          "L2": "ACCA Diploma in IFRS (DipIFR)",
-          "L3": "CIMA Management Level (E2 · P2 · F2)"
-        },
-        "topCTC": 8,
-        "openings": 25000,
-        "focus": "ACCA Applied Skills - 6 papers covering law, performance, tax, IFRS reporting, audit, financial management.",
-        "capstone": "Clear all 6 Applied Skills papers + earn ACCA Advanced Diploma; complete summer internship at Big 4.",
+        "L0": "ACCA Applied Knowledge (BT, MA, FA)",
+        "L1": "ACCA Applied Skills (LW, PM, TX, FR, AA, FM)",
+        "L2": "ACCA Strategic Professional Essentials (SBL, SBR)",
+        "L3": "ACCA Strategic Professional Options (two of AFM, APM, ATX, AAA)",
+        "topCTC": 14,
+        "openings": 58000,
+        "focus": "The full ACCA qualification across four years — Applied Knowledge (3 papers), Applied Skills (6 papers) and Strategic Professional (2 essentials + 2 options) — covering financial reporting under IFRS, audit, tax, performance and financial management.",
+        "capstone": "Clear the Strategic Professional papers, complete the Ethics & Professional Skills Module and a 12-week Big 4 internship to reach ACCA Affiliate status.",
         "companies": [
           "Deloitte",
           "EY",
           "PwC",
           "KPMG",
+          "BDO",
+          "Grant Thornton",
           "HSBC India GCC",
           "Standard Chartered",
           "Barclays",
-          "Deutsche Bank GCC",
-          "Accenture Finance"
+          "Goldman Sachs",
+          "Morgan Stanley",
+          "Amazon Finance",
+          "Microsoft Finance"
         ],
         "tools": [
-          "ACCA CBE",
+          "ACCA CBE platform",
           "IFRS standards",
+          "Excel",
           "Power BI",
-          "Excel VBA",
+          "Tally Prime",
           "Audit software",
-          "Oracle Finance"
+          "MyACCA portal"
         ],
         "projects": [
           {
@@ -1131,7 +1133,7 @@
               "IFRS",
               "Audit tools"
             ],
-            "outcome": "Big 4 Associate at â‚¹5-8 LPA."
+            "outcome": "Big 4 Associate at ₹5-8 LPA."
           },
           {
             "title": "Tax Computation Capstone (UK + Indian)",
@@ -1141,49 +1143,7 @@
               "Excel"
             ],
             "outcome": "Tax Associate at Big 4 / corporate tax team."
-          }
-        ],
-        "resources": [
-          "bcomPolicy",
-          "accaSrc"
-        ]
-      },
-      {
-        "domain": "ACCA Strategic Professional (Year 3-4 Specialist)",
-        "priority": true,
-        "L0": "Strategic Business Leader Prep",
-        "L1": "Strategic Business Leader (SBL)",
-        "L2": "Strategic Business Reporting (SBR)",
-        "L3": "Optional Papers (AFM/APM/ATX/AAA)",
-        "alt": {
-          "L0": "ACCA Ethics & Professional Skills Module (EPSM)",
-          "L1": "CIMA E3 Strategic Management",
-          "L2": "CIMA F3 Financial Strategy",
-          "L3": "CIMA Strategic Case Study (CGMA)"
-        },
-        "topCTC": 14,
-        "openings": 15000,
-        "focus": "ACCA Strategic Professional - 4 papers (2 essential + 2 optional). Case-based integrated leadership, advanced IFRS, specialization.",
-        "capstone": "Clear SBL + SBR + 2 optional papers; complete EPSM; achieve ACCA Affiliate status.",
-        "companies": [
-          "Deloitte (Senior)",
-          "EY (Senior)",
-          "PwC (Senior)",
-          "KPMG (Senior)",
-          "HSBC AVP",
-          "Goldman Sachs",
-          "Morgan Stanley",
-          "Amazon Finance",
-          "Microsoft Finance"
-        ],
-        "tools": [
-          "ACCA CBE",
-          "Advanced IFRS",
-          "Strategic frameworks",
-          "Power BI Advanced",
-          "Bloomberg"
-        ],
-        "projects": [
+          },
           {
             "title": "12-Week Big 4 Industry Internship (Mandatory)",
             "brief": "Full client engagement at Deloitte / EY / PwC / KPMG India.",
@@ -1192,33 +1152,46 @@
               "Excel",
               "Power BI"
             ],
-            "outcome": "PPO at Big 4 with â‚¹8-14 LPA offer."
+            "outcome": "PPO at Big 4 with ₹8-14 LPA offer."
           }
         ],
         "resources": [
           "bcomPolicy",
           "accaSrc"
-        ]
+        ],
+        "students": {
+          "vza": 36,
+          "hyd": 24,
+          "total": 60
+        },
+        "facultyPlan": {
+          "vza": 6,
+          "hyd": 3,
+          "total": 9
+        },
+        "alt": {
+          "L0": "CIMA Certificate in Business Accounting",
+          "L1": "CIMA Operational Level (E1 · P1 · F1)",
+          "L2": "CIMA Management Level (E2 · P2 · F2)",
+          "L3": "CIMA Strategic Case Study (CGMA)"
+        },
+        "studentTarget": 60
       },
       {
-        "domain": "US CMA Part 1 (FP&A Track)",
+        "domain": "US CMA Track",
         "priority": true,
-        "L0": "IMA Student Membership + Entrance",
-        "L1": "External Financial Reporting + Cost Management",
-        "L2": "Planning, Budgeting & Forecasting",
-        "L3": "CMA Part 1 (FP&A) Full Exam Cleared",
-        "alt": {
-          "L0": "CFI Accounting Fundamentals (Free)",
-          "L1": "IMA FMAA - Financial & Managerial Accounting Associate",
-          "L2": "CFI FP&A Professional (FPAP)",
-          "L3": "AFP Certified Corporate FP&A Professional (FPAC) Part I"
-        },
-        "topCTC": 9,
-        "openings": 12000,
-        "focus": "CMA Part 1 - Financial Planning, Performance, and Analytics. FP&A, costing, budgeting, internal controls, technology.",
-        "capstone": "Clear CMA Part 1 (FP&A) exam; complete summer internship at GCC FP&A team.",
+        "L0": "Intuit Certified Bookkeeping Professional",
+        "L1": "IMA FMAA - Financial & Managerial Accounting Associate",
+        "L2": "US CMA Part 1 (FP&A)",
+        "L3": "US CMA Part 2 (Strategic Financial Management)",
+        "topCTC": 14,
+        "openings": 22000,
+        "focus": "Bookkeeping and managerial-accounting foundations, then both parts of the US CMA — financial planning, performance and analytics, followed by strategic financial management, risk, investment decisions and ethics.",
+        "capstone": "Clear both CMA parts and complete a 12-week FP&A internship at an MNC or GCC finance team.",
         "companies": [
           "Amazon Finance",
+          "Microsoft Finance",
+          "Google India Finance",
           "Accenture",
           "Capgemini",
           "Genpact",
@@ -1226,15 +1199,17 @@
           "Cognizant Finance",
           "Infosys BPM",
           "TCS GCC",
-          "Wipro Finance"
+          "Walmart Global Tech",
+          "Target GCC"
         ],
         "tools": [
           "IMA practice bank",
-          "Becker",
-          "Gleim",
-          "Hock",
+          "QuickBooks",
           "Excel Advanced",
-          "Power BI"
+          "Power BI",
+          "Tableau",
+          "Becker",
+          "Gleim"
         ],
         "projects": [
           {
@@ -1245,49 +1220,8 @@
               "Excel",
               "Power BI"
             ],
-            "outcome": "CMA Part 1 + FP&A intern offer at â‚¹6-9 LPA."
-          }
-        ],
-        "resources": [
-          "bcomPolicy",
-          "cmaSrc"
-        ]
-      },
-      {
-        "domain": "US CMA Part 2 (Strategic Finance)",
-        "priority": true,
-        "L0": "Financial Statement Analysis",
-        "L1": "Corporate Finance + Decision Analysis",
-        "L2": "Risk Management + Investment Decisions",
-        "L3": "CMA Part 2 (Strategic Financial Mgmt) Cleared",
-        "alt": {
-          "L0": "CFI Reading Financial Statements (Free)",
-          "L1": "CFI Corporate Finance Fundamentals",
-          "L2": "FRM Part I (GARP)",
-          "L3": "CFA Level I"
-        },
-        "topCTC": 14,
-        "openings": 10000,
-        "focus": "CMA Part 2 - Strategic Financial Management. FSA, corporate finance, decision analysis, risk, investment, ethics.",
-        "capstone": "Both CMA parts cleared; 12-week mandatory industry internship at MNC; track 2-year experience.",
-        "companies": [
-          "Microsoft Finance",
-          "Google India Finance",
-          "Apple Finance",
-          "Meta Finance",
-          "Adobe",
-          "Oracle",
-          "Walmart Global Tech",
-          "Target GCC"
-        ],
-        "tools": [
-          "IMA practice",
-          "Bloomberg",
-          "Tableau",
-          "Python for Finance",
-          "Power BI Advanced"
-        ],
-        "projects": [
+            "outcome": "CMA Part 1 + FP&A intern offer at ₹6-9 LPA."
+          },
           {
             "title": "Strategic Finance Capstone Case + Both Parts Cleared",
             "brief": "Full corporate finance case + investment recommendation + 12-week internship.",
@@ -1296,116 +1230,50 @@
               "Bloomberg",
               "Tableau"
             ],
-            "outcome": "CMA Certified + FP&A role at â‚¹9-14 LPA."
+            "outcome": "CMA Certified + FP&A role at ₹9-14 LPA."
           }
         ],
         "resources": [
           "bcomPolicy",
           "cmaSrc"
-        ]
-      },
-      {
-        "domain": "Excel + Power BI + Tally (Common Foundation)",
-        "L0": "MS Office Specialist Excel Expert",
-        "L1": "Tally Prime Professional",
-        "L2": "Power BI Data Analyst (PL-300)",
-        "L3": "Tableau Specialist",
-        "alt": {
-          "L0": "Excel Skills for Business Specialization (Macquarie · Coursera)",
-          "L1": "QuickBooks Online ProAdvisor Certification (Free)",
-          "L2": "Google Data Analytics Certificate",
-          "L3": "Qlik Sense Business Analyst Certification"
+        ],
+        "students": {
+          "vza": 36,
+          "hyd": 24,
+          "total": 60
         },
-        "topCTC": 8,
-        "openings": 30000,
-        "focus": "Excel VBA + Power Query, Tally Prime for Indian taxation, Power BI for finance dashboards, Tableau.",
-        "capstone": "Build a full finance dashboard combining Excel data + Power BI visualization + Tally accounting.",
-        "companies": [
-          "All B.Com programmes",
-          "BFSI",
-          "Big 4 (intern roles)",
-          "MNCs",
-          "Consulting Firms"
-        ],
-        "tools": [
-          "Excel VBA",
-          "Tally Prime",
-          "Power BI",
-          "Tableau",
-          "Power Query",
-          "Macros"
-        ],
-        "projects": [
-          {
-            "title": "Finance Dashboard with Excel + Power BI + Tally",
-            "brief": "Multi-source dashboard for management reporting; auto-refresh.",
-            "tools": [
-              "Excel",
-              "Power BI",
-              "Tally"
-            ],
-            "outcome": "Foundation skills for any commerce role."
-          }
-        ],
-        "resources": [
-          "bcomPolicy",
-          "glassFin"
-        ]
+        "facultyPlan": {
+          "vza": 5,
+          "hyd": 4,
+          "total": 9
+        },
+        "alt": {
+          "L0": "Tally Prime Professional",
+          "L1": "CFI FP&A Professional (FPAP)",
+          "L2": "AFP Certified Corporate FP&A Professional (FPAC) Part I",
+          "L3": "FRM Part I (GARP)"
+        },
+        "studentTarget": 60
       }
     ],
     "matrix": [
       {
-        "key": "accaFnd",
-        "spec": "ACCA Applied Knowledge (Year 1)",
-        "role": "Trainee / Intern at Big 4 / CA Firm",
-        "openings": 18000,
-        "ctc": 5,
-        "companies": [
-          "Deloitte",
-          "EY",
-          "PwC",
-          "KPMG (intern)",
-          "BDO",
-          "Grant Thornton"
-        ],
-        "sources": [
-          "bcomPolicy",
-          "accaSrc"
-        ]
-      },
-      {
-        "key": "accaSkl",
-        "spec": "ACCA Applied Skills (Year 2)",
-        "role": "Big 4 Associate / GCC Banking",
-        "openings": 25000,
-        "ctc": 8,
-        "companies": [
-          "Deloitte",
-          "EY",
-          "PwC",
-          "KPMG",
-          "HSBC",
-          "Standard Chartered",
-          "Barclays"
-        ],
-        "sources": [
-          "bcomPolicy",
-          "accaSrc"
-        ]
-      },
-      {
-        "key": "accaPro",
-        "spec": "ACCA Strategic Professional (Year 3-4)",
-        "role": "Big 4 Senior / VP Track",
-        "openings": 15000,
+        "key": "acca",
+        "spec": "ACCA (UK) Track",
+        "role": "Audit / Tax / Advisory Associate → Big 4 Senior",
+        "openings": 58000,
         "ctc": 14,
         "companies": [
           "Deloitte",
           "EY",
           "PwC",
           "KPMG",
-          "Goldman Sachs",
+          "BDO",
+          "Grant Thornton",
           "HSBC",
+          "Standard Chartered",
+          "Barclays",
+          "Goldman Sachs",
           "Amazon",
           "Microsoft"
         ],
@@ -1415,64 +1283,31 @@
         ]
       },
       {
-        "key": "cma1",
-        "spec": "US CMA Part 1 (FP&A)",
-        "role": "FP&A Analyst / Finance Operations",
-        "openings": 12000,
-        "ctc": 9,
+        "key": "cma",
+        "spec": "US CMA Track",
+        "role": "FP&A Analyst → FP&A Manager / Senior Analyst",
+        "openings": 22000,
+        "ctc": 14,
         "companies": [
           "Amazon Finance",
+          "Microsoft",
+          "Google",
           "Accenture",
           "Capgemini",
           "Genpact",
           "WNS",
-          "TCS GCC"
-        ],
-        "sources": [
-          "bcomPolicy",
-          "cmaSrc"
-        ]
-      },
-      {
-        "key": "cma2",
-        "spec": "US CMA Part 2 (Strategic Finance)",
-        "role": "FP&A Manager / Senior Analyst",
-        "openings": 10000,
-        "ctc": 14,
-        "companies": [
-          "Microsoft",
-          "Google",
-          "Apple",
-          "Meta",
-          "Adobe",
-          "Oracle",
+          "TCS GCC",
           "Walmart"
         ],
         "sources": [
           "bcomPolicy",
           "cmaSrc"
         ]
-      },
-      {
-        "key": "tools",
-        "spec": "Excel + Power BI + Tally",
-        "role": "Foundation Skill (Common)",
-        "openings": 30000,
-        "ctc": 8,
-        "companies": [
-          "All B.Com Programmes",
-          "BFSI",
-          "MNCs"
-        ],
-        "sources": [
-          "bcomPolicy",
-          "glassFin"
-        ]
       }
     ],
     "tiers": [
       {
-        "tier": "Premium Â· Big 4 Senior / IB GCC",
+        "tier": "Premium · Big 4 Senior / IB GCC",
         "ctc": "15 - 30",
         "roles": [
           "Big 4 Manager",
@@ -1494,7 +1329,7 @@
         ]
       },
       {
-        "tier": "Core Â· Big 4 Associate / GCC",
+        "tier": "Core · Big 4 Associate / GCC",
         "ctc": "6 - 10",
         "roles": [
           "Big 4 Associate (Audit/Tax/Advisory)",
@@ -1514,7 +1349,7 @@
         ]
       },
       {
-        "tier": "Volume Â· F&A Outsourcing",
+        "tier": "Volume · F&A Outsourcing",
         "ctc": "4 - 6",
         "roles": [
           "F&A Associate",
@@ -1530,504 +1365,24 @@
           "Mid-tier CA Firms"
         ]
       }
-    ]
-  },
-  {
-    "id": "bsc",
-    "name": "B.Sc Animation & Gaming",
-    "short": "B.Sc Anim",
-    "accent": "#EC4899",
-    "cohort": 60,
-    "faculty": 7,
-    "averageCTC": "5-14",
-    "topCTC": 22,
-    "topCTCLabel": "â‚¹12 - 22 LPA",
-    "tagline": "4-year UG Â· 5 creative domains Â· Autodesk, Unity, Epic Games, Foundry, Adobe certifications Â· DNEG, MPC, Ubisoft, Meta, Razorpay placements.",
-    "domains": [
-      {
-        "domain": "3D Animation & Character Art",
-        "priority": true,
-        "L0": "Adobe Certified Photoshop + ZBrush User",
-        "L1": "Autodesk Certified User Maya",
-        "L2": "Autodesk Maya Certified Professional + ZBrush Pro",
-        "L3": "SideFX Houdini Certified Artist (Character FX)",
-        "alt": {
-          "L0": "Blender 3D Modelling Essentials (Blender Studio)",
-          "L1": "Autodesk Certified User 3ds Max",
-          "L2": "Autodesk 3ds Max Certified Professional + Substance 3D Painter",
-          "L3": "Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)"
-        },
-        "topCTC": 18,
-        "openings": 8000,
-        "focus": "Character modeling, rigging, animation pipelines using Maya, ZBrush, Substance Painter, Houdini for AAA studios.",
-        "capstone": "90-second hero character demo reel with full pipeline (model + rig + animate + groom + render).",
-        "companies": [
-          "DNEG (Mumbai/Chennai)",
-          "MPC Bangalore",
-          "Prime Focus",
-          "Technicolor India",
-          "Framestore",
-          "Sony Pictures Imageworks India",
-          "Pixar",
-          "Disney",
-          "Green Gold",
-          "Toonz Media"
-        ],
-        "tools": [
-          "Autodesk Maya",
-          "ZBrush",
-          "Substance Painter",
-          "Arnold",
-          "Mari",
-          "Xgen",
-          "Houdini",
-          "Photoshop"
-        ],
-        "projects": [
-          {
-            "title": "Hero Character 90-sec Demo Reel",
-            "brief": "Full pipeline character: model + UV + texture + rig + animate; ArtStation portfolio.",
-            "tools": [
-              "Maya",
-              "ZBrush",
-              "Substance Painter",
-              "Arnold"
-            ],
-            "outcome": "3D Animator / Character Artist at DNEG / MPC at â‚¹8-14 LPA."
-          },
-          {
-            "title": "Character FX Reel (Cloth + Hair + Muscle)",
-            "brief": "Houdini character FX with cloth simulation + groom + muscle dynamics.",
-            "tools": [
-              "Houdini",
-              "Maya"
-            ],
-            "outcome": "Senior CFX role at DNEG / Pixar at â‚¹14-22 LPA."
-          }
-        ],
-        "resources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "domain": "Game Development",
-        "priority": true,
-        "L0": "Unity Certified User: Programmer",
-        "L1": "Unity Certified Associate: Game Developer",
-        "L2": "Unity Certified Professional: Programmer",
-        "L3": "Unity Certified Expert + Unreal Advanced Developer",
-        "alt": {
-          "L0": "Unreal Engine: Your First Game (Epic Developer Community · Free)",
-          "L1": "Epic Games Game Design Professional Certificate",
-          "L2": "Unreal Engine 5 C++ Developer (Unreal Authorized Training)",
-          "L3": "Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)"
-        },
-        "topCTC": 22,
-        "openings": 12000,
-        "focus": "Unity, Unreal Engine, C#, C++, Blueprints, multiplayer, mobile, console, PC game development.",
-        "capstone": "Ship a polished playable game on Steam / Play Store / itch.io with 3+ minutes gameplay + trailer.",
-        "companies": [
-          "Ubisoft India",
-          "EA Hyderabad",
-          "Rockstar India",
-          "Zynga",
-          "Gameloft",
-          "Dream11",
-          "MPL",
-          "Nazara",
-          "JetSynthesys",
-          "Niantic",
-          "Epic Games (remote)",
-          "King",
-          "Microsoft Game Studios"
-        ],
-        "tools": [
-          "Unity",
-          "Unreal Engine",
-          "C#",
-          "C++",
-          "Visual Studio",
-          "Git",
-          "Perforce",
-          "Blender"
-        ],
-        "projects": [
-          {
-            "title": "Polished Playable Game Shipped on Steam / Play Store",
-            "brief": "Complete game with AI, save system, UI, audio, VFX; published with trailer.",
-            "tools": [
-              "Unity",
-              "C#",
-              "Blender"
-            ],
-            "outcome": "Game Developer / Designer at Ubisoft / Dream11 at â‚¹10-16 LPA."
-          },
-          {
-            "title": "Multiplayer Title with Netcode",
-            "brief": "Polished multiplayer game with netcode; portfolio of 3+ titles.",
-            "tools": [
-              "Unity DOTS",
-              "Unreal C++"
-            ],
-            "outcome": "Senior Game Programmer at Rockstar / Niantic at â‚¹14-22 LPA."
-          }
-        ],
-        "resources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "domain": "VFX & Compositing",
-        "L0": "Adobe Certified After Effects + Premiere",
-        "L1": "Foundry Nuke Certified User",
-        "L2": "Foundry Nuke Compositor + SideFX Houdini Artist FX",
-        "L3": "Foundry Nuke Master + Houdini Effects TD",
-        "alt": {
-          "L0": "Blackmagic DaVinci Resolve Certified User",
-          "L1": "Blackmagic Fusion VFX Certified User",
-          "L2": "Boris FX Mocha Pro + Silhouette Certified Artist",
-          "L3": "Unreal Engine Virtual Production Specialist (Unreal Authorized Training)"
-        },
-        "topCTC": 22,
-        "openings": 7000,
-        "focus": "Nuke, Houdini, After Effects for film, TV, OTT VFX. Compositing, FX, lighting, color grading.",
-        "capstone": "90-second VFX breakdown reel with hero shot CG integration + particles + color grade.",
-        "companies": [
-          "DNEG India",
-          "MPC Bangalore",
-          "Prime Focus",
-          "Technicolor",
-          "Framestore Mumbai",
-          "Weta FX India",
-          "Red Chillies",
-          "Makuta VFX",
-          "Rising Sun Pictures",
-          "ILM partners"
-        ],
-        "tools": [
-          "Foundry Nuke",
-          "SideFX Houdini",
-          "After Effects",
-          "DaVinci Resolve",
-          "Mari",
-          "Mocha"
-        ],
-        "projects": [
-          {
-            "title": "90-Sec VFX Breakdown Reel with Hero Shot",
-            "brief": "CG integration + rotoscoping + particle FX + color grade; breakdown PDF.",
-            "tools": [
-              "Nuke",
-              "Houdini",
-              "AE"
-            ],
-            "outcome": "VFX Artist / Compositor at DNEG / MPC at â‚¹6-14 LPA."
-          },
-          {
-            "title": "Deep-Pass Hero Composite + Houdini FX TD",
-            "brief": "Studio-grade hero shot with deep compositing + advanced FX simulation.",
-            "tools": [
-              "Nuke Deep",
-              "Houdini VEX"
-            ],
-            "outcome": "Senior FX TD at DNEG / Weta at â‚¹14-22 LPA."
-          }
-        ],
-        "resources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "domain": "Motion Graphics",
-        "L0": "Adobe Certified Illustrator + Photoshop",
-        "L1": "Adobe Certified After Effects + Premiere",
-        "L2": "Maxon Cinema 4D Certified User",
-        "L3": "Adobe Certified Expert AE + C4D Professional",
-        "alt": {
-          "L0": "Adobe Certified Professional: Animate",
-          "L1": "Blackmagic DaVinci Resolve Certified User (Edit + Fusion)",
-          "L2": "Blender for Motion Design (Blender Studio)",
-          "L3": "School of Motion Advanced Motion Methods"
-        },
-        "topCTC": 14,
-        "openings": 15000,
-        "focus": "After Effects, Cinema 4D, kinetic typography, broadcast graphics for product / agency / OTT.",
-        "capstone": "60-second motion reel with logo animation + kinetic typography + 3D motion + broadcast package.",
-        "companies": [
-          "Dentsu",
-          "Ogilvy",
-          "Leo Burnett",
-          "Hotstar",
-          "Netflix India",
-          "Amazon Prime",
-          "Disney+ Hotstar",
-          "Razorpay",
-          "Swiggy",
-          "Google India creative"
-        ],
-        "tools": [
-          "After Effects",
-          "Cinema 4D",
-          "Illustrator",
-          "Premiere",
-          "Lottie",
-          "Redshift",
-          "Notch"
-        ],
-        "projects": [
-          {
-            "title": "60-Sec Motion Graphics Reel",
-            "brief": "Logo + kinetic typography + 3D motion + broadcast graphics; Vimeo portfolio.",
-            "tools": [
-              "AE",
-              "C4D",
-              "Illustrator"
-            ],
-            "outcome": "Motion Graphics Designer at Dentsu / Hotstar at â‚¹5-10 LPA."
-          },
-          {
-            "title": "Broadcast TV Package + 3D Pipeline",
-            "brief": "Complete broadcast package with C4D + AE + procedural Houdini elements.",
-            "tools": [
-              "C4D",
-              "AE",
-              "Houdini"
-            ],
-            "outcome": "Senior Motion Designer at Netflix / Amazon at â‚¹10-16 LPA."
-          }
-        ],
-        "resources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "domain": "AR/VR Development",
-        "L0": "Unity Certified User: VR Developer + Meta Spark Creator",
-        "L1": "Unity Certified Associate (VR) + Meta Spark Developer",
-        "L2": "Unity Certified Professional VR + Google ARCore Pro",
-        "L3": "Unity Expert XR + Meta Quest Advanced Developer",
-        "alt": {
-          "L0": "Google AR & VR: Introduction to Augmented Reality and ARCore",
-          "L1": "Meta AR Developer Professional Certificate",
-          "L2": "Extended Reality (XR) Specialization (University of Michigan · Coursera)",
-          "L3": "Unreal Engine XR Development Specialist (Unreal Authorized Training)"
-        },
-        "topCTC": 20,
-        "openings": 6000,
-        "focus": "Unity XR, Unreal VR, ARKit, ARCore, Meta Spark, Vision Pro for immersive gaming, enterprise XR, education.",
-        "capstone": "Ship a published immersive XR experience on Meta Quest Store / App Store with hand tracking + spatial UI.",
-        "companies": [
-          "Meta Reality Labs India",
-          "Google AR India",
-          "Apple Vision Pro partners",
-          "Niantic India",
-          "NVIDIA Omniverse",
-          "Microsoft HoloLens India",
-          "Samsung Research",
-          "Qualcomm XR"
-        ],
-        "tools": [
-          "Unity XR",
-          "Unreal VR",
-          "ARKit",
-          "ARCore",
-          "Meta Spark",
-          "OpenXR",
-          "Lens Studio"
-        ],
-        "projects": [
-          {
-            "title": "Published XR App on Meta Quest / App Store",
-            "brief": "Full interaction loop + spatial UI + store listing + user testing report.",
-            "tools": [
-              "Unity XR",
-              "OpenXR",
-              "Quest 3"
-            ],
-            "outcome": "AR/VR Developer at Tata Elxsi / HCL XR at â‚¹5-9 LPA."
-          },
-          {
-            "title": "Hand-Tracking VR Experience for Enterprise",
-            "brief": "Multi-platform AR + hand tracking + spatial computing demo.",
-            "tools": [
-              "Unity Pro",
-              "Lens Studio",
-              "HoloLens"
-            ],
-            "outcome": "Senior XR Developer at Meta / NVIDIA at â‚¹14-22 LPA."
-          }
-        ],
-        "resources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      }
     ],
-    "matrix": [
-      {
-        "key": "anim3d",
-        "spec": "3D Animation & Character Art",
-        "role": "3D Animator / Character Artist / Rigger",
-        "openings": 8000,
-        "ctc": 18,
-        "companies": [
-          "DNEG",
-          "MPC",
-          "Prime Focus",
-          "Framestore",
-          "Sony Pictures Imageworks",
-          "Pixar",
-          "Disney"
-        ],
-        "sources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "key": "gamedev",
-        "spec": "Game Development",
-        "role": "Game Developer / Game Designer / Gameplay Programmer",
-        "openings": 12000,
-        "ctc": 22,
-        "companies": [
-          "Ubisoft",
-          "EA",
-          "Rockstar",
-          "Zynga",
-          "Dream11",
-          "Nazara",
-          "Niantic",
-          "Epic Games"
-        ],
-        "sources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "key": "vfx",
-        "spec": "VFX & Compositing",
-        "role": "VFX Artist / Compositor / FX Artist",
-        "openings": 7000,
-        "ctc": 22,
-        "companies": [
-          "DNEG",
-          "MPC",
-          "Prime Focus",
-          "Framestore",
-          "Weta FX",
-          "Red Chillies"
-        ],
-        "sources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "key": "motion",
-        "spec": "Motion Graphics",
-        "role": "Motion Graphics Designer / Broadcast Designer",
-        "openings": 15000,
-        "ctc": 14,
-        "companies": [
-          "Dentsu",
-          "Ogilvy",
-          "Hotstar",
-          "Netflix",
-          "Amazon Prime",
-          "Razorpay"
-        ],
-        "sources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      },
-      {
-        "key": "arvr",
-        "spec": "AR/VR Development",
-        "role": "AR/VR Developer / XR Engineer",
-        "openings": 6000,
-        "ctc": 20,
-        "companies": [
-          "Meta Reality Labs",
-          "Google AR",
-          "Apple Vision Pro",
-          "Niantic",
-          "NVIDIA",
-          "Microsoft HoloLens"
-        ],
-        "sources": [
-          "bscPolicy",
-          "bscMagazine"
-        ]
-      }
+    "students": {
+      "vza": 72,
+      "hyd": 48,
+      "total": 120
+    },
+    "facultyPlan": {
+      "vza": 11,
+      "hyd": 7,
+      "total": 18
+    },
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4"
     ],
-    "tiers": [
-      {
-        "tier": "Premium Â· Top Studios & Tech",
-        "ctc": "14 - 22",
-        "roles": [
-          "Senior CFX TD",
-          "Game Programmer (AAA)",
-          "VFX Lead",
-          "XR Senior Developer"
-        ],
-        "companies": [
-          "DNEG",
-          "MPC",
-          "Pixar",
-          "Disney",
-          "Rockstar",
-          "Niantic",
-          "Meta Reality Labs",
-          "NVIDIA",
-          "Apple Vision Pro"
-        ]
-      },
-      {
-        "tier": "Core Â· Domestic Studios & Agencies",
-        "ctc": "6 - 14",
-        "roles": [
-          "3D Animator",
-          "Game Developer",
-          "VFX Artist",
-          "Motion Designer"
-        ],
-        "companies": [
-          "Prime Focus",
-          "Ubisoft India",
-          "Hotstar",
-          "Razorpay",
-          "Dentsu",
-          "Tata Elxsi",
-          "Dream11",
-          "Netflix India"
-        ]
-      },
-      {
-        "tier": "Volume Â· Junior Studio & Freelance",
-        "ctc": "3 - 5",
-        "roles": [
-          "Junior 3D Artist",
-          "QA Tester",
-          "Junior Motion Designer",
-          "Animation Trainee"
-        ],
-        "companies": [
-          "Green Gold",
-          "Toonz Media",
-          "DQ Entertainment",
-          "Reliance Animation",
-          "Local Studios",
-          "Freelance"
-        ]
-      }
-    ]
+    "campusNote": "VZA 60% / HYD 40%"
   },
   {
     "id": "bballb",
@@ -2038,24 +1393,18 @@
     "faculty": 7,
     "averageCTC": "6-15",
     "topCTC": 25,
-    "topCTCLabel": "â‚¹12â€“25 LPA Â· top performer policy range",
-    "salarySourceDate": "Policy book Â· March 2026",
+    "topCTCLabel": "₹12–25 LPA · top performer policy range",
+    "salarySourceDate": "Policy book · March 2026",
     "openingsAvailable": false,
-    "tagline": "Five-year integrated law pathway Â· six skill clusters Â· corporate law, IPR, cyber privacy, ADR, tax compliance and LegalTech, with salary bands and hiring sectors from the supplied policy book.",
+    "tagline": "Five-year integrated law pathway · six skill clusters · corporate law, IPR, cyber privacy, ADR, tax compliance and LegalTech, with salary bands and hiring sectors from the supplied policy book.",
     "domains": [
       {
         "domain": "Corporate & Commercial Law",
         "priority": true,
-        "L0": "Legal and business foundations",
-        "L1": "Company Secretary (CS) Foundation",
-        "L2": "CS / corporate law specialisation",
-        "L3": "Corporate law practice readiness",
-        "alt": {
-          "L0": "SWAYAM / NPTEL Business & Corporate Law certificate",
-          "L1": "Contract Drafting & Negotiation Certificate (NUJS)",
-          "L2": "NISM Series III-A: Securities Intermediaries Compliance",
-          "L3": "Mergers & Acquisitions Certificate (NSE Academy)"
-        },
+        "L0": "ICSI Certificate Course on Commercial Contract Management",
+        "L1": "CSEET - Company Secretary Executive Entrance Test (ICSI)",
+        "L2": "NISM Series III-A: Securities Intermediaries Compliance",
+        "L3": "Mergers & Acquisitions Certificate (NSE Academy)",
         "topCTC": 18,
         "openings": null,
         "focus": "Company law, corporate governance, mergers and acquisitions, SEBI compliance and commercial contracts.",
@@ -2089,28 +1438,31 @@
         "resources": [
           "bbaLlbPolicy"
         ],
-        "certifications": [
-          "Company Secretary (CS) Foundation Â· ICSI Â· â‚¹15,000 Â· â‚¹6â€“15 LPA",
-          "Patent Agent Examination Â· Indian Patent Office Â· â‚¹10,000 Â· â‚¹6â€“18 LPA",
-          "WIPO IP Certification Â· WIPO Â· free Â· â‚¹6â€“16 LPA"
-        ],
+        "certifications": [],
         "role": "Corporate Lawyer / Legal Counsel",
         "startLPA": 6,
-        "studentTarget": 30
+        "studentTarget": 30,
+        "students": {
+          "vza": 30,
+          "hyd": 0,
+          "total": 30
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "Contract Drafting & Negotiation Certificate (NUJS)"
+        }
       },
       {
         "domain": "Intellectual Property Rights",
         "priority": false,
-        "L0": "IP law foundations",
-        "L1": "WIPO IP Certification",
-        "L2": "Patent Agent Examination",
-        "L3": "IP portfolio practice",
-        "alt": {
-          "L0": "NPTEL IP Rights & Patent Law certificate",
-          "L1": "FICCI IPEC Online Certificate Course on IPR",
-          "L2": "Trade Marks Agent Examination (CGPDTM)",
-          "L3": "WIPO Advanced Course on Patent Drafting / IP Management"
-        },
+        "L0": "ILI Online Certificate: IPR & IT in the Internet Age",
+        "L1": "ICSI Certificate Course on IPR",
+        "L2": "Trade Marks Agent Examination (CGPDTM)",
+        "L3": "ILI Post Graduate Diploma in IPR Law",
         "topCTC": 18,
         "openings": null,
         "focus": "Patent, trademark and copyright practice aligned to innovation, technology transfer and IP portfolio work.",
@@ -2143,30 +1495,36 @@
         "resources": [
           "bbaLlbPolicy"
         ],
-        "certifications": [
-          "Patent Agent Examination Â· Indian Patent Office Â· â‚¹10,000 Â· â‚¹6â€“18 LPA",
-          "WIPO IP Certification Â· WIPO Â· free Â· â‚¹6â€“16 LPA"
-        ],
+        "certifications": [],
         "role": "IPR Lawyer / Patent Attorney",
         "startLPA": 6,
-        "studentTarget": 20
+        "studentTarget": 20,
+        "students": {
+          "vza": 20,
+          "hyd": 0,
+          "total": 20
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "alt": {
+          "L1": "FICCI IPEC Online Certificate Course on IPR",
+          "L2": "Patent Agent Examination",
+          "L3": "WIPO Advanced Course on Patent Drafting / IP Management"
+        }
       },
       {
         "domain": "Cyber Law & Data Privacy",
         "priority": true,
-        "L0": "Cyber law foundations",
-        "L1": "Cyber Law Certification Â· ASCL",
-        "L2": "CIPP Â· IAPP",
-        "L3": "Privacy counsel practice",
-        "alt": {
-          "L0": "SWAYAM Cyber Law certificate",
-          "L1": "DSCI Certified Privacy Professional (DCPP)",
-          "L2": "CIPM · IAPP",
-          "L3": "ISO/IEC 27701 Lead Implementer (PECB)"
-        },
+        "L0": "ILI Online Certificate in Cyber Laws",
+        "L1": "DSCI Certified Privacy Professional (DCPP)",
+        "L2": "CIPP (IAPP)",
+        "L3": "PECB ISO/IEC 27701 Lead Implementer",
         "topCTC": 20,
         "openings": null,
-        "focus": "IT Act, Indiaâ€™s DPDP framework, GDPR concepts, incident response, privacy governance and cybercrime matters.",
+        "focus": "IT Act, India’s DPDP framework, GDPR concepts, incident response, privacy governance and cybercrime matters.",
         "capstone": "Create a data-protection impact assessment and incident-response legal playbook for a sample service.",
         "companies": [
           "IT Companies",
@@ -2197,26 +1555,33 @@
           "bbaLlbPolicy"
         ],
         "certifications": [
-          "Certified Data Privacy Professional (CIPP) Â· IAPP Â· â‚¹40,000 Â· â‚¹8â€“20 LPA",
-          "Cyber Law Certification Â· Asian School of Cyber Laws Â· â‚¹20,000 Â· â‚¹6â€“14 LPA"
+          "Certified Data Privacy Professional (CIPP) · IAPP · ₹40,000 · ₹8–20 LPA"
         ],
         "role": "Cyber Lawyer / Privacy Counsel",
         "startLPA": 8,
-        "studentTarget": 20
+        "studentTarget": 20,
+        "students": {
+          "vza": 20,
+          "hyd": 0,
+          "total": 20
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "alt": {
+          "L1": "Cyber Law Certification · ASCL",
+          "L2": "CIPM · IAPP"
+        }
       },
       {
         "domain": "ADR & Arbitration",
         "priority": false,
-        "L0": "ADR and mediation foundations",
-        "L1": "ADR Practitioner Â· ICADR / CIArb",
-        "L2": "Arbitration procedure",
-        "L3": "Dispute-resolution practice",
-        "alt": {
-          "L0": "SWAYAM / NPTEL Alternative Dispute Resolution certificate",
-          "L1": "40-hour Mediation Training · IIAM",
-          "L2": "CIArb Module 1: Law, Practice & Procedure of International Arbitration",
-          "L3": "SIMI Accredited Mediator (Level 1)"
-        },
+        "L0": "Ciarb Introduction to Alternative Dispute Resolution",
+        "L1": "40-hour Mediation Training (IIAM)",
+        "L2": "Ciarb Module 1: International Arbitration",
+        "L3": "SIMI Accredited Mediator (Level 1)",
         "topCTC": 16,
         "openings": null,
         "focus": "Arbitration, mediation, negotiation, dispute resolution procedure and client representation.",
@@ -2248,26 +1613,28 @@
         "resources": [
           "bbaLlbPolicy"
         ],
-        "certifications": [
-          "ADR Practitioner Certification Â· ICADR / CIArb Â· â‚¹25,000 Â· â‚¹6â€“16 LPA"
-        ],
+        "certifications": [],
         "role": "Arbitration Lawyer / Mediator",
         "startLPA": 6,
-        "studentTarget": 15
+        "studentTarget": 15,
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        }
       },
       {
         "domain": "Taxation & Compliance",
         "priority": false,
-        "L0": "Tax and compliance foundations",
-        "L1": "GST Practitioner Certificate",
-        "L2": "Corporate Compliance Certificate",
-        "L3": "Tax practice and filing readiness",
-        "alt": {
-          "L0": "Tally Prime with GST certificate",
-          "L1": "Certificate Course on GST · ICMAI",
-          "L2": "Certificate Course on TDS · ICMAI",
-          "L3": "ADIT - Advanced Diploma in International Taxation (CIOT)"
-        },
+        "L0": "Tally Prime with GST",
+        "L1": "ICMAI Certificate Course on GST",
+        "L2": "ICSI Corporate Compliance Certificate",
+        "L3": "ADIT - Advanced Diploma in International Taxation (CIOT)",
         "topCTC": 14,
         "openings": null,
         "focus": "GST, income tax, corporate tax, filings, company-secretarial compliance and regulatory workflows.",
@@ -2301,26 +1668,32 @@
           "bbaLlbPolicy"
         ],
         "certifications": [
-          "GST Practitioner Certificate Â· GSTN / ICAI Â· â‚¹10,000 Â· â‚¹5â€“12 LPA",
-          "Corporate Compliance Certificate Â· ICSI Â· â‚¹15,000 Â· â‚¹6â€“14 LPA"
+          "Corporate Compliance Certificate · ICSI · ₹15,000 · ₹6–14 LPA"
         ],
         "role": "Tax Consultant / Compliance Officer",
         "startLPA": 5,
-        "studentTarget": 20
+        "studentTarget": 20,
+        "students": {
+          "vza": 20,
+          "hyd": 0,
+          "total": 20
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "alt": {
+          "L2": "Certificate Course on TDS · ICMAI"
+        }
       },
       {
         "domain": "Legal Technology",
         "priority": true,
-        "L0": "Legal research and technology foundations",
-        "L1": "LegalTech Certification",
-        "L2": "AI contract review and e-discovery",
-        "L3": "Legal operations analytics",
-        "alt": {
-          "L0": "Manupatra / SCC Online legal research certification",
-          "L1": "Legal Tech & Startups · IE Business School (Coursera)",
-          "L2": "Relativity Certified Pro (RelativityOne Review)",
-          "L3": "CEDS - Certified E-Discovery Specialist (ACEDS)"
-        },
+        "L0": "Manupatra / SCC Online Legal Research Certification",
+        "L1": "IT Specialist - Artificial Intelligence",
+        "L2": "Relativity Certified Pro (RelativityOne Review)",
+        "L3": "CEDS - Certified E-Discovery Specialist (ACEDS)",
         "topCTC": 18,
         "openings": null,
         "focus": "AI-assisted contract review, e-discovery, legal analytics, document automation and responsible legal operations.",
@@ -2354,13 +1727,20 @@
         "resources": [
           "bbaLlbPolicy"
         ],
-        "certifications": [
-          "LegalTech Certification Â· Various / Stanford Â· â‚¹20,000 Â· â‚¹6â€“16 LPA",
-          "Legal Analyst (AI) career band Â· â‚¹8â€“18 LPA Â· policy role estimate"
-        ],
+        "certifications": [],
         "role": "LegalTech Specialist / Legal Analyst (AI)",
         "startLPA": 6,
-        "studentTarget": 15
+        "studentTarget": 15,
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        }
       }
     ],
     "matrix": [
@@ -2465,7 +1845,7 @@
     "policyNote": null,
     "tiers": [
       {
-        "tier": "Premium Â· Top performers",
+        "tier": "Premium · Top performers",
         "ctc": "12 - 25",
         "roles": [
           "Cyber Lawyer / Privacy Counsel",
@@ -2484,7 +1864,7 @@
         ]
       },
       {
-        "tier": "Core Â· Certified pathways",
+        "tier": "Core · Certified pathways",
         "ctc": "6 - 15",
         "roles": [
           "Corporate Legal Counsel",
@@ -2500,7 +1880,7 @@
         ]
       },
       {
-        "tier": "Entry Â· Early career range",
+        "tier": "Entry · Early career range",
         "ctc": "3 - 6",
         "roles": [
           "Legal Associate",
@@ -2517,7 +1897,7 @@
     ],
     "policyYears": [
       {
-        "label": "Years 1â€“2 Â· Foundation",
+        "label": "Years 1–2 · Foundation",
         "focus": "Build the combined business and law base.",
         "items": [
           "Constitutional, contract and tort law",
@@ -2527,7 +1907,7 @@
         ]
       },
       {
-        "label": "Year 3 Â· Core practice",
+        "label": "Year 3 · Core practice",
         "focus": "Move into core legal study and field exposure.",
         "items": [
           "Company, partnership and labour law",
@@ -2537,27 +1917,666 @@
         ]
       },
       {
-        "label": "Year 4 Â· Specialization",
+        "label": "Year 4 · Specialization",
         "focus": "Choose a specialist track and complete core credentials.",
         "items": [
-          "CS Foundation / WIPO IP",
-          "Cyber law / CIPP privacy",
-          "ADR Practitioner certification",
-          "GST / corporate compliance",
-          "Patent Agent exam preparation"
+          "Specialist-track electives",
+          "L2 professional certification in the chosen pathway",
+          "Drafting, moot court and client-counselling clinics",
+          "Law-firm or in-house internship"
         ]
       },
       {
-        "label": "Year 5 Â· Practice readiness",
+        "label": "Year 5 · Practice readiness",
         "focus": "Apply specialist skills and prepare for career entry.",
         "items": [
-          "LegalTech certification",
+          "L3 specialist certification in the chosen pathway",
           "Advanced moot court and client counselling",
           "Corporate law firm internship",
           "Placement preparation and bar readiness"
         ]
       }
-    ]
+    ],
+    "students": {
+      "vza": 120,
+      "hyd": 0,
+      "total": 120
+    },
+    "facultyPlan": {
+      "vza": 7,
+      "hyd": 0,
+      "total": 7
+    },
+    "levelYears": [
+      "Years 1–2",
+      "Year 3",
+      "Year 4",
+      "Year 5"
+    ],
+    "campusNote": "VZA campus only"
+  },
+  {
+    "id": "bsc",
+    "name": "B.Sc Animation & Gaming",
+    "short": "B.Sc Anim",
+    "accent": "#EC4899",
+    "cohort": 60,
+    "faculty": 7,
+    "averageCTC": "5-14",
+    "topCTC": 22,
+    "topCTCLabel": "₹12 - 22 LPA",
+    "tagline": "4-year UG · 6 creative pathways · Autodesk, Unity, Unreal, Foundry, Adobe, Blackmagic and UXQB certifications · DNEG, MPC, Ubisoft, Meta, Razorpay placements.",
+    "domains": [
+      {
+        "domain": "3D Animation & Character Art",
+        "priority": true,
+        "L0": "Unity Certified User: Artist",
+        "L1": "Autodesk Certified User: Maya",
+        "L2": "Autodesk Maya Certified Professional",
+        "L3": "SideFX Houdini Certification",
+        "topCTC": 18,
+        "openings": 8000,
+        "focus": "Character modeling, rigging, animation pipelines using Maya, ZBrush, Substance Painter, Houdini for AAA studios.",
+        "capstone": "90-second hero character demo reel with full pipeline (model + rig + animate + groom + render).",
+        "companies": [
+          "DNEG (Mumbai/Chennai)",
+          "MPC Bangalore",
+          "Prime Focus",
+          "Technicolor India",
+          "Framestore",
+          "Sony Pictures Imageworks India",
+          "Pixar",
+          "Disney",
+          "Green Gold",
+          "Toonz Media"
+        ],
+        "tools": [
+          "Autodesk Maya",
+          "ZBrush",
+          "Substance Painter",
+          "Arnold",
+          "Mari",
+          "Xgen",
+          "Houdini",
+          "Photoshop"
+        ],
+        "projects": [
+          {
+            "title": "Hero Character 90-sec Demo Reel",
+            "brief": "Full pipeline character: model + UV + texture + rig + animate; ArtStation portfolio.",
+            "tools": [
+              "Maya",
+              "ZBrush",
+              "Substance Painter",
+              "Arnold"
+            ],
+            "outcome": "3D Animator / Character Artist at DNEG / MPC at ₹8-14 LPA."
+          },
+          {
+            "title": "Character FX Reel (Cloth + Hair + Muscle)",
+            "brief": "Houdini character FX with cloth simulation + groom + muscle dynamics.",
+            "tools": [
+              "Houdini",
+              "Maya"
+            ],
+            "outcome": "Senior CFX role at DNEG / Pixar at ₹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "Autodesk Certified User: 3ds Max",
+          "L3": "Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)"
+        },
+        "studentTarget": 15
+      },
+      {
+        "domain": "Game Development",
+        "priority": true,
+        "L0": "Unity Certified User: Programmer",
+        "L1": "Unity Certified Associate: Game Developer",
+        "L2": "Unity Certified Professional: Programmer",
+        "L3": "Unreal Engine 5 C++ Developer (Unreal Authorized Training)",
+        "topCTC": 22,
+        "openings": 12000,
+        "focus": "Unity, Unreal Engine, C#, C++, Blueprints, multiplayer, mobile, console, PC game development.",
+        "capstone": "Ship a polished playable game on Steam / Play Store / itch.io with 3+ minutes gameplay + trailer.",
+        "companies": [
+          "Ubisoft India",
+          "EA Hyderabad",
+          "Rockstar India",
+          "Zynga",
+          "Gameloft",
+          "Dream11",
+          "MPL",
+          "Nazara",
+          "JetSynthesys",
+          "Niantic",
+          "Epic Games (remote)",
+          "King",
+          "Microsoft Game Studios"
+        ],
+        "tools": [
+          "Unity",
+          "Unreal Engine",
+          "C#",
+          "C++",
+          "Visual Studio",
+          "Git",
+          "Perforce",
+          "Blender"
+        ],
+        "projects": [
+          {
+            "title": "Polished Playable Game Shipped on Steam / Play Store",
+            "brief": "Complete game with AI, save system, UI, audio, VFX; published with trailer.",
+            "tools": [
+              "Unity",
+              "C#",
+              "Blender"
+            ],
+            "outcome": "Game Developer / Designer at Ubisoft / Dream11 at ₹10-16 LPA."
+          },
+          {
+            "title": "Multiplayer Title with Netcode",
+            "brief": "Polished multiplayer game with netcode; portfolio of 3+ titles.",
+            "tools": [
+              "Unity DOTS",
+              "Unreal C++"
+            ],
+            "outcome": "Senior Game Programmer at Rockstar / Niantic at ₹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ],
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L3": "Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)"
+        },
+        "studentTarget": 15
+      },
+      {
+        "domain": "VFX & Compositing",
+        "L0": "Blackmagic DaVinci Resolve Certified User",
+        "L1": "Blackmagic Fusion VFX Certified User",
+        "L2": "Foundry Nuke Certified",
+        "L3": "SideFX Houdini Certification",
+        "topCTC": 22,
+        "openings": 7000,
+        "focus": "Nuke, Houdini, After Effects for film, TV, OTT VFX. Compositing, FX, lighting, color grading.",
+        "capstone": "90-second VFX breakdown reel with hero shot CG integration + particles + color grade.",
+        "companies": [
+          "DNEG India",
+          "MPC Bangalore",
+          "Prime Focus",
+          "Technicolor",
+          "Framestore Mumbai",
+          "Weta FX India",
+          "Red Chillies",
+          "Makuta VFX",
+          "Rising Sun Pictures",
+          "ILM partners"
+        ],
+        "tools": [
+          "Foundry Nuke",
+          "SideFX Houdini",
+          "After Effects",
+          "DaVinci Resolve",
+          "Mari",
+          "Mocha"
+        ],
+        "projects": [
+          {
+            "title": "90-Sec VFX Breakdown Reel with Hero Shot",
+            "brief": "CG integration + rotoscoping + particle FX + color grade; breakdown PDF.",
+            "tools": [
+              "Nuke",
+              "Houdini",
+              "AE"
+            ],
+            "outcome": "VFX Artist / Compositor at DNEG / MPC at ₹6-14 LPA."
+          },
+          {
+            "title": "Deep-Pass Hero Composite + Houdini FX TD",
+            "brief": "Studio-grade hero shot with deep compositing + advanced FX simulation.",
+            "tools": [
+              "Nuke Deep",
+              "Houdini VEX"
+            ],
+            "outcome": "Senior FX TD at DNEG / Weta at ₹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ],
+        "students": {
+          "vza": 10,
+          "hyd": 0,
+          "total": 10
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "alt": {
+          "L3": "Unreal Engine Virtual Production Specialist (Unreal Authorized Training)"
+        },
+        "studentTarget": 10
+      },
+      {
+        "domain": "Motion Graphics",
+        "L0": "Adobe Certified Professional: Graphic Design (Illustrator)",
+        "L1": "Adobe Certified Professional: Motion Graphics (After Effects)",
+        "L2": "Adobe Certified Professional: Video Design (Premiere Pro + After Effects)",
+        "L3": "Maxon Cinema 4D Certification",
+        "topCTC": 14,
+        "openings": 15000,
+        "focus": "After Effects, Cinema 4D, kinetic typography, broadcast graphics for product / agency / OTT.",
+        "capstone": "60-second motion reel with logo animation + kinetic typography + 3D motion + broadcast package.",
+        "companies": [
+          "Dentsu",
+          "Ogilvy",
+          "Leo Burnett",
+          "Hotstar",
+          "Netflix India",
+          "Amazon Prime",
+          "Disney+ Hotstar",
+          "Razorpay",
+          "Swiggy",
+          "Google India creative"
+        ],
+        "tools": [
+          "After Effects",
+          "Cinema 4D",
+          "Illustrator",
+          "Premiere",
+          "Lottie",
+          "Redshift",
+          "Notch"
+        ],
+        "projects": [
+          {
+            "title": "60-Sec Motion Graphics Reel",
+            "brief": "Logo + kinetic typography + 3D motion + broadcast graphics; Vimeo portfolio.",
+            "tools": [
+              "AE",
+              "C4D",
+              "Illustrator"
+            ],
+            "outcome": "Motion Graphics Designer at Dentsu / Hotstar at ₹5-10 LPA."
+          },
+          {
+            "title": "Broadcast TV Package + 3D Pipeline",
+            "brief": "Complete broadcast package with C4D + AE + procedural Houdini elements.",
+            "tools": [
+              "C4D",
+              "AE",
+              "Houdini"
+            ],
+            "outcome": "Senior Motion Designer at Netflix / Amazon at ₹10-16 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ],
+        "students": {
+          "vza": 8,
+          "hyd": 0,
+          "total": 8
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "alt": {
+          "L0": "Adobe Certified Professional: Animate"
+        },
+        "studentTarget": 8
+      },
+      {
+        "domain": "AR/VR Development",
+        "L0": "Unity Certified User: VR Developer",
+        "L1": "Unity Certified Associate: Programmer",
+        "L2": "Unity Certified Professional: Programmer",
+        "L3": "Unreal Engine XR Development (Unreal Authorized Training)",
+        "topCTC": 20,
+        "openings": 6000,
+        "focus": "Unity XR, Unreal VR, ARKit, ARCore, Meta Spark, Vision Pro for immersive gaming, enterprise XR, education.",
+        "capstone": "Ship a published immersive XR experience on Meta Quest Store / App Store with hand tracking + spatial UI.",
+        "companies": [
+          "Meta Reality Labs India",
+          "Google AR India",
+          "Apple Vision Pro partners",
+          "Niantic India",
+          "NVIDIA Omniverse",
+          "Microsoft HoloLens India",
+          "Samsung Research",
+          "Qualcomm XR"
+        ],
+        "tools": [
+          "Unity XR",
+          "Unreal VR",
+          "ARKit",
+          "ARCore",
+          "Meta Spark",
+          "OpenXR",
+          "Lens Studio"
+        ],
+        "projects": [
+          {
+            "title": "Published XR App on Meta Quest / App Store",
+            "brief": "Full interaction loop + spatial UI + store listing + user testing report.",
+            "tools": [
+              "Unity XR",
+              "OpenXR",
+              "Quest 3"
+            ],
+            "outcome": "AR/VR Developer at Tata Elxsi / HCL XR at ₹5-9 LPA."
+          },
+          {
+            "title": "Hand-Tracking VR Experience for Enterprise",
+            "brief": "Multi-platform AR + hand tracking + spatial computing demo.",
+            "tools": [
+              "Unity Pro",
+              "Lens Studio",
+              "HoloLens"
+            ],
+            "outcome": "Senior XR Developer at Meta / NVIDIA at ₹14-22 LPA."
+          }
+        ],
+        "resources": [
+          "bscPolicy",
+          "bscMagazine"
+        ],
+        "students": {
+          "vza": 7,
+          "hyd": 0,
+          "total": 7
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 7
+      },
+      {
+        "priority": false,
+        "topCTC": null,
+        "openings": null,
+        "focus": "User research, interaction design, usability testing and interface design for games, apps and interactive media.",
+        "capstone": "Research, prototype and usability-test the interface of a game or app, documented as a UX case study.",
+        "companies": [
+          "Game studios",
+          "Product design teams",
+          "UX consultancies",
+          "Digital agencies",
+          "Media & entertainment firms"
+        ],
+        "tools": [
+          "Adobe Photoshop",
+          "Figma",
+          "Adobe XD",
+          "Usability testing",
+          "User research",
+          "Wireframing"
+        ],
+        "role": "UI/UX Designer / Usability Analyst",
+        "projects": [
+          {
+            "title": "UX case study with tested interactive prototype",
+            "brief": "Research, prototype and usability-test the interface of a game or app, documented as a UX case study.",
+            "tools": [
+              "Adobe Photoshop",
+              "Figma",
+              "Adobe XD"
+            ],
+            "outcome": "Portfolio evidence for UI/UX Designer / Usability Analyst."
+          }
+        ],
+        "resources": [
+          "bscPolicy"
+        ],
+        "domain": "UI/UX Design",
+        "L0": "Adobe Certified Professional: Visual Design (Photoshop)",
+        "L1": "CPUX-F - Usability and UX Foundation (UXQB)",
+        "L2": "CPUX-UR - User Requirements Engineering (UXQB)",
+        "L3": "CPUX-UT - Usability Testing and Evaluation (UXQB)",
+        "students": {
+          "vza": 5,
+          "hyd": 0,
+          "total": 5
+        },
+        "facultyPlan": {
+          "vza": 0,
+          "hyd": 0,
+          "total": 0
+        },
+        "studentTarget": 5
+      }
+    ],
+    "matrix": [
+      {
+        "key": "anim3d",
+        "spec": "3D Animation & Character Art",
+        "role": "3D Animator / Character Artist / Rigger",
+        "openings": 8000,
+        "ctc": 18,
+        "companies": [
+          "DNEG",
+          "MPC",
+          "Prime Focus",
+          "Framestore",
+          "Sony Pictures Imageworks",
+          "Pixar",
+          "Disney"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "gamedev",
+        "spec": "Game Development",
+        "role": "Game Developer / Game Designer / Gameplay Programmer",
+        "openings": 12000,
+        "ctc": 22,
+        "companies": [
+          "Ubisoft",
+          "EA",
+          "Rockstar",
+          "Zynga",
+          "Dream11",
+          "Nazara",
+          "Niantic",
+          "Epic Games"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "vfx",
+        "spec": "VFX & Compositing",
+        "role": "VFX Artist / Compositor / FX Artist",
+        "openings": 7000,
+        "ctc": 22,
+        "companies": [
+          "DNEG",
+          "MPC",
+          "Prime Focus",
+          "Framestore",
+          "Weta FX",
+          "Red Chillies"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "motion",
+        "spec": "Motion Graphics",
+        "role": "Motion Graphics Designer / Broadcast Designer",
+        "openings": 15000,
+        "ctc": 14,
+        "companies": [
+          "Dentsu",
+          "Ogilvy",
+          "Hotstar",
+          "Netflix",
+          "Amazon Prime",
+          "Razorpay"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "arvr",
+        "spec": "AR/VR Development",
+        "role": "AR/VR Developer / XR Engineer",
+        "openings": 6000,
+        "ctc": 20,
+        "companies": [
+          "Meta Reality Labs",
+          "Google AR",
+          "Apple Vision Pro",
+          "Niantic",
+          "NVIDIA",
+          "Microsoft HoloLens"
+        ],
+        "sources": [
+          "bscPolicy",
+          "bscMagazine"
+        ]
+      },
+      {
+        "key": "plan5",
+        "spec": "UI/UX Design",
+        "role": "UI/UX Designer / Usability Analyst",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Game studios",
+          "Product design teams",
+          "UX consultancies",
+          "Digital agencies",
+          "Media & entertainment firms"
+        ],
+        "sources": [
+          "bscPolicy"
+        ]
+      }
+    ],
+    "tiers": [
+      {
+        "tier": "Premium · Top Studios & Tech",
+        "ctc": "14 - 22",
+        "roles": [
+          "Senior CFX TD",
+          "Game Programmer (AAA)",
+          "VFX Lead",
+          "XR Senior Developer"
+        ],
+        "companies": [
+          "DNEG",
+          "MPC",
+          "Pixar",
+          "Disney",
+          "Rockstar",
+          "Niantic",
+          "Meta Reality Labs",
+          "NVIDIA",
+          "Apple Vision Pro"
+        ]
+      },
+      {
+        "tier": "Core · Domestic Studios & Agencies",
+        "ctc": "6 - 14",
+        "roles": [
+          "3D Animator",
+          "Game Developer",
+          "VFX Artist",
+          "Motion Designer"
+        ],
+        "companies": [
+          "Prime Focus",
+          "Ubisoft India",
+          "Hotstar",
+          "Razorpay",
+          "Dentsu",
+          "Tata Elxsi",
+          "Dream11",
+          "Netflix India"
+        ]
+      },
+      {
+        "tier": "Volume · Junior Studio & Freelance",
+        "ctc": "3 - 5",
+        "roles": [
+          "Junior 3D Artist",
+          "QA Tester",
+          "Junior Motion Designer",
+          "Animation Trainee"
+        ],
+        "companies": [
+          "Green Gold",
+          "Toonz Media",
+          "DQ Entertainment",
+          "Reliance Animation",
+          "Local Studios",
+          "Freelance"
+        ]
+      }
+    ],
+    "students": {
+      "vza": 60,
+      "hyd": 0,
+      "total": 60
+    },
+    "facultyPlan": {
+      "vza": 7,
+      "hyd": 0,
+      "total": 7
+    },
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4"
+    ],
+    "campusNote": "VZA campus only"
   },
   {
     "id": "agri",
@@ -2568,24 +2587,18 @@
     "faculty": 12,
     "averageCTC": "6-13",
     "topCTC": 18,
-    "topCTCLabel": "â‚¹14â€“18 LPA Â· highest mapped certification band",
-    "salarySourceDate": "Certifications Addendum V2 Â· March 2026",
+    "topCTCLabel": "₹14–18 LPA · highest mapped certification band",
+    "salarySourceDate": "Certifications Addendum V2 · March 2026",
     "openingsAvailable": false,
-    "tagline": "Six specialization tracks Â· industry-recognized credentials across precision agriculture, biotechnology, food quality, agribusiness, GIS and sustainable farming.",
+    "tagline": "Six specialization tracks · industry-recognized credentials across precision agriculture, biotechnology, food quality, agribusiness, GIS and sustainable farming.",
     "domains": [
       {
         "domain": "Precision Agriculture & Smart Farming",
         "priority": true,
-        "L0": "Agriculture technology foundations",
+        "L0": "ASCI Kisan Drone Operator (AGR/Q1006)",
         "L1": "DGCA Remote Pilot Certificate",
         "L2": "Trimble Ag Software Certified Professional",
-        "L3": "John Deere Precision Ag Specialist / Climate FieldView Advisor",
-        "alt": {
-          "L0": "SWAYAM / NPTEL Precision Agriculture certificate",
-          "L1": "DJI Enterprise Agriculture Drone Certification",
-          "L2": "CCA Precision Agriculture Specialty (ASA)",
-          "L3": "ASPRS Certified Mapping Scientist - UAS"
-        },
+        "L3": "John Deere Precision Ag Specialist",
         "topCTC": 14,
         "openings": null,
         "focus": "Remote sensing, agricultural drones, precision field operations and farm-management software.",
@@ -2624,29 +2637,36 @@
           "agriAddendum"
         ],
         "certifications": [
-          "DGCA Remote Pilot Certificate Â· DGCA Â· â‚¹65,000 Â· â‚¹5â€“12 LPA",
-          "DJI Enterprise Agriculture Drone Certification Â· DJI Â· â‚¹45,000 Â· â‚¹5â€“11 LPA",
-          "Trimble Ag Software Certified Professional Â· Trimble Â· â‚¹55,000 Â· â‚¹6â€“13 LPA",
-          "John Deere Precision Ag Specialist Â· John Deere University Â· â‚¹70,000 Â· â‚¹7â€“14 LPA",
-          "Climate FieldView Certified Advisor Â· Bayer Â· â‚¹40,000 Â· â‚¹6â€“12 LPA"
+          "DGCA Remote Pilot Certificate · DGCA · ₹65,000 · ₹5–12 LPA",
+          "Trimble Ag Software Certified Professional · Trimble · ₹55,000 · ₹6–13 LPA",
+          "John Deere Precision Ag Specialist · John Deere University · ₹70,000 · ₹7–14 LPA"
         ],
         "role": "Precision Agri Engineer / Farm Tech Specialist / Agri-Drone Pilot",
         "startLPA": 5,
-        "studentTarget": 25
+        "studentTarget": 25,
+        "students": {
+          "vza": 25,
+          "hyd": 0,
+          "total": 25
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "DJI Enterprise Agriculture Drone Certification",
+          "L2": "CCA Precision Agriculture Specialty (ASA)",
+          "L3": "ASPRS Certified Mapping Scientist - UAS"
+        }
       },
       {
         "domain": "Agricultural Biotechnology",
         "priority": false,
-        "L0": "Plant science foundations",
+        "L0": "ASCI Plant Tissue Culture Technician (AGR/Q8101)",
         "L1": "ASCB Certified Plant Cell Biologist",
-        "L2": "CSP Certified Seed Professional",
-        "L3": "ISTA Seed Analyst / OECD Seed Scheme",
-        "alt": {
-          "L0": "SWAYAM / NPTEL Plant Biotechnology certificate",
-          "L1": "ABRCMS Certified Biotechnology Researcher",
-          "L2": "DBT NCS-TCP Tissue Culture Production training certificate",
-          "L3": "Registered Seed Technologist (RST · SCST)"
-        },
+        "L2": "CSP - Certified Seed Professional",
+        "L3": "ISTA Seed Analyst Certification",
         "topCTC": 13,
         "openings": null,
         "focus": "Plant cell biology, seed quality, plant breeding, tissue culture and biotechnology research pathways.",
@@ -2684,29 +2704,36 @@
           "agriAddendum"
         ],
         "certifications": [
-          "ASCB Certified Plant Cell Biologist Â· ASCB Â· â‚¹55,000 Â· â‚¹5â€“11 LPA",
-          "CSP Certified Seed Professional Â· SCST Â· â‚¹60,000 Â· â‚¹6â€“12 LPA",
-          "ISTA Seed Analyst Certification Â· ISTA Â· â‚¹75,000 Â· â‚¹6â€“13 LPA",
-          "OECD Seed Scheme Certified Technologist Â· OECD Â· â‚¹50,000 Â· â‚¹5â€“12 LPA",
-          "ABRCMS Certified Biotechnology Researcher Â· ASM Â· â‚¹45,000 Â· â‚¹5â€“12 LPA"
+          "ASCB Certified Plant Cell Biologist · ASCB · ₹55,000 · ₹5–11 LPA",
+          "CSP Certified Seed Professional · SCST · ₹60,000 · ₹6–12 LPA",
+          "ISTA Seed Analyst Certification · ISTA · ₹75,000 · ₹6–13 LPA"
         ],
         "role": "Agri Biotech Scientist / Plant Breeder / Tissue Culture Specialist",
         "startLPA": 5,
-        "studentTarget": 20
+        "studentTarget": 20,
+        "students": {
+          "vza": 20,
+          "hyd": 0,
+          "total": 20
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "ABRCMS Certified Biotechnology Researcher",
+          "L2": "DBT NCS-TCP Tissue Culture Production training certificate",
+          "L3": "Registered Seed Technologist (RST · SCST)"
+        }
       },
       {
         "domain": "Food Science & Quality Assurance",
         "priority": true,
-        "L0": "Food safety foundations",
+        "L0": "FSSAI FoSTaC Basic Food Safety Supervisor",
         "L1": "FSSAI Food Safety Supervisor (Advanced)",
-        "L2": "HACCP Level 3",
-        "L3": "SQF Practitioner / IFST Certified Food Scientist",
-        "alt": {
-          "L0": "FSSAI FoSTaC Basic Food Safety Supervisor",
-          "L1": "ISO 22000:2018 Internal Auditor",
-          "L2": "ISO 22000 Lead Auditor (CQI-IRCA)",
-          "L3": "BRCGS Food Safety / FSSC 22000 Lead Auditor"
-        },
+        "L2": "HACCP Level 3 Certification",
+        "L3": "SQF Practitioner Certification",
         "topCTC": 15,
         "openings": null,
         "focus": "Food safety systems, quality assurance, HACCP, GFSI-aligned standards and export-oriented food operations.",
@@ -2717,7 +2744,7 @@
           "Parle",
           "Amul",
           "Mother Dairy",
-          "NestlÃ©",
+          "Nestlé",
           "Unilever",
           "PepsiCo",
           "Coca-Cola"
@@ -2745,28 +2772,36 @@
           "agriAddendum"
         ],
         "certifications": [
-          "FSSAI Food Safety Supervisor (Advanced) Â· FSSAI Â· â‚¹12,000 Â· â‚¹4â€“8 LPA",
-          "HACCP Level 3 Â· SGS / Bureau Veritas / TÃœV SÃœD Â· â‚¹28,000 Â· â‚¹5â€“12 LPA",
-          "SQF Practitioner Â· Safe Quality Food Institute Â· â‚¹50,000 Â· â‚¹6â€“13 LPA",
-          "IFST Certified Food Scientist Â· IFST Â· â‚¹60,000 Â· â‚¹7â€“15 LPA"
+          "FSSAI Food Safety Supervisor (Advanced) · FSSAI · ₹12,000 · ₹4–8 LPA",
+          "HACCP Level 3 · SGS / Bureau Veritas / TÜV SÜD · ₹28,000 · ₹5–12 LPA",
+          "SQF Practitioner · Safe Quality Food Institute · ₹50,000 · ₹6–13 LPA"
         ],
         "role": "Food Technologist / QA Analyst / Food Safety Auditor",
         "startLPA": 4,
-        "studentTarget": 25
+        "studentTarget": 25,
+        "students": {
+          "vza": 25,
+          "hyd": 0,
+          "total": 25
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "ISO 22000:2018 Internal Auditor",
+          "L2": "ISO 22000 Lead Auditor (CQI-IRCA)",
+          "L3": "BRCGS Food Safety / FSSC 22000 Lead Auditor"
+        }
       },
       {
         "domain": "Agribusiness & Supply Chain",
         "priority": true,
-        "L0": "Agribusiness foundations",
-        "L1": "MANAGE Certified Agribusiness Manager",
-        "L2": "APICS CSCP / CPIM",
-        "L3": "CAIA Commodities Track (optional)",
-        "alt": {
-          "L0": "SWAYAM Agricultural Marketing & Agribusiness certificate",
-          "L1": "NISM Series XVI: Commodity Derivatives",
-          "L2": "CILT International Diploma in Logistics & Transport",
-          "L3": "APICS CLTD - Logistics, Transportation & Distribution"
-        },
+        "L0": "ASCI Agri Service Input Dealer (AGR/Q7804)",
+        "L1": "MANAGE Certified Agribusiness Manager (CAM)",
+        "L2": "ASCM CSCP (Supply Chain Professional)",
+        "L3": "ASCM CLTD (Logistics, Transportation & Distribution)",
         "topCTC": 18,
         "openings": null,
         "focus": "Agribusiness operations, commodity markets, procurement, planning, inventory and agricultural supply chains.",
@@ -2780,7 +2815,7 @@
           "Olam",
           "Bunge",
           "Louis Dreyfus",
-          "NestlÃ© Supply Chain"
+          "Nestlé Supply Chain"
         ],
         "tools": [
           "MANAGE CAM",
@@ -2805,28 +2840,34 @@
           "agriAddendum"
         ],
         "certifications": [
-          "MANAGE Certified Agribusiness Manager (CAM) Â· MANAGE Â· â‚¹45,000 Â· â‚¹6â€“13 LPA",
-          "CSCP Certified Supply Chain Professional Â· APICS / ASCM Â· â‚¹95,000 Â· â‚¹7â€“15 LPA",
-          "CPIM Â· APICS / ASCM Â· â‚¹85,000 Â· â‚¹6â€“14 LPA",
-          "CAIA Commodities Track Â· CAIA Association Â· â‚¹1,80,000 Â· â‚¹9â€“18 LPA"
+          "MANAGE Certified Agribusiness Manager (CAM) · MANAGE · ₹45,000 · ₹6–13 LPA",
+          "CSCP Certified Supply Chain Professional · APICS / ASCM · ₹95,000 · ₹7–15 LPA"
         ],
         "role": "Agribusiness Manager / Agri Consultant / Supply Chain Manager",
         "startLPA": 6,
-        "studentTarget": 20
+        "studentTarget": 20,
+        "students": {
+          "vza": 20,
+          "hyd": 0,
+          "total": 20
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "NISM Series XVI: Commodity Derivatives",
+          "L2": "CILT International Diploma in Logistics & Transport"
+        }
       },
       {
         "domain": "Soil, Water & GIS Management",
         "priority": false,
-        "L0": "Soil and spatial science foundations",
-        "L1": "CCA Certified Crop Adviser / Esri ArcGIS",
-        "L2": "CPSS / Esri Professional Associate",
-        "L3": "Trimble Agricultural Surveyor (optional)",
-        "alt": {
-          "L0": "IIRS-ISRO Basics of Remote Sensing, GIS & GNSS (Free)",
-          "L1": "Esri ArcGIS Pro Foundation",
-          "L2": "ASPRS Certified Remote Sensing Technologist",
-          "L3": "Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)"
-        },
+        "L0": "ASCI Soil & Water Testing Lab Technician (AGR/Q8102)",
+        "L1": "CCA - Certified Crop Adviser",
+        "L2": "Esri ArcGIS Desktop Associate",
+        "L3": "CPSS - Certified Professional Soil Scientist",
         "topCTC": 14,
         "openings": null,
         "focus": "Soil science, crop advisory, water resource management, GIS and precision irrigation.",
@@ -2865,29 +2906,36 @@
           "agriAddendum"
         ],
         "certifications": [
-          "CPSS Certified Professional Soil Scientist Â· SSSA Â· â‚¹65,000 Â· â‚¹6â€“13 LPA",
-          "CCA Certified Crop Adviser Â· ASA Â· â‚¹55,000 Â· â‚¹5â€“12 LPA",
-          "Esri ArcGIS Desktop Associate Â· Esri Â· â‚¹42,000 Â· â‚¹6â€“13 LPA",
-          "Esri ArcGIS Professional Associate / Spatial Analyst Â· Esri Â· â‚¹48,000 Â· â‚¹7â€“14 LPA",
-          "Trimble Certified Surveyor (Agricultural Applications) Â· Trimble Â· â‚¹60,000 Â· â‚¹6â€“13 LPA"
+          "CPSS Certified Professional Soil Scientist · SSSA · ₹65,000 · ₹6–13 LPA",
+          "CCA Certified Crop Adviser · ASA · ₹55,000 · ₹5–12 LPA",
+          "Esri ArcGIS Desktop Associate · Esri · ₹42,000 · ₹6–13 LPA"
         ],
         "role": "Soil Scientist / GIS Analyst / Water Resource Engineer (Agriculture)",
         "startLPA": 5,
-        "studentTarget": 15
+        "studentTarget": 15,
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L1": "Esri ArcGIS Pro Foundation",
+          "L2": "ASPRS Certified Remote Sensing Technologist",
+          "L3": "Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)"
+        }
       },
       {
         "domain": "Organic & Sustainable Farming",
         "priority": true,
-        "L0": "Sustainable agriculture foundations",
+        "L0": "NCONF Certificate Course on Organic Farming",
         "L1": "NPOP Certified Organic Inspector",
-        "L2": "GLOBALG.A.P. IFA Farm Auditor",
-        "L3": "USDA NOP / ECOCERT Lead Auditor / Verra VCS",
-        "alt": {
-          "L0": "NCONF Certificate Course on Organic Farming",
-          "L1": "IFOAM Organic Academy - Organic Foundation Course",
-          "L2": "Rainforest Alliance Sustainable Agriculture Standard Auditor",
-          "L3": "ISO 14064 GHG Lead Verifier"
-        },
+        "L2": "GLOBALG.A.P. IFA Certified Farm Auditor",
+        "L3": "USDA NOP Accredited Organic Inspector (IOIA)",
         "topCTC": 16,
         "openings": null,
         "focus": "Organic standards, farm audits, export compliance, sustainability assurance and emerging agricultural carbon markets.",
@@ -2926,15 +2974,27 @@
           "agriAddendum"
         ],
         "certifications": [
-          "NPOP Certified Organic Inspector Â· APEDA Â· â‚¹25,000 Â· â‚¹5â€“11 LPA",
-          "USDA NOP Accredited Organic Inspector Â· IOIA Â· â‚¹90,000 Â· â‚¹7â€“14 LPA",
-          "ECOCERT / Control Union Lead Auditor Â· â‚¹80,000 Â· â‚¹7â€“14 LPA",
-          "GLOBALG.A.P. IFA Certified Farm Auditor Â· â‚¹70,000 Â· â‚¹6â€“13 LPA",
-          "Verra VCS Agricultural Land Management Â· Verra Â· â‚¹1,10,000 Â· â‚¹8â€“16 LPA"
+          "NPOP Certified Organic Inspector · APEDA · ₹25,000 · ₹5–11 LPA",
+          "USDA NOP Accredited Organic Inspector · IOIA · ₹90,000 · ₹7–14 LPA",
+          "GLOBALG.A.P. IFA Certified Farm Auditor · ₹70,000 · ₹6–13 LPA"
         ],
         "role": "Organic Farm Consultant / Sustainability Auditor / Carbon-Market Analyst",
         "startLPA": 5,
-        "studentTarget": 15
+        "studentTarget": 15,
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "alt": {
+          "L2": "Rainforest Alliance Sustainable Agriculture Standard Auditor",
+          "L3": "ISO 14064 GHG Lead Verifier"
+        }
       }
     ],
     "matrix": [
@@ -2991,7 +3051,7 @@
           "Parle",
           "Amul",
           "Mother Dairy",
-          "NestlÃ©",
+          "Nestlé",
           "Unilever",
           "PepsiCo",
           "Coca-Cola"
@@ -3015,7 +3075,7 @@
           "Olam",
           "Bunge",
           "Louis Dreyfus",
-          "NestlÃ© Supply Chain"
+          "Nestlé Supply Chain"
         ],
         "sources": [
           "agriAddendum"
@@ -3064,10 +3124,10 @@
         ]
       }
     ],
-    "policyNote": "Source reconciliation: the addendum summary states 31 credentials, while the six domain tables enumerate 28 named certifications. This map follows the named table entries; verify the remaining three against the policy owner before presenting the inventory as complete.",
+    "policyNote": "Source reconciliation: the addendum summary states 31 credentials, while its six domain tables enumerate 28 named certifications. The L0–L3 pathway shown here follows the level-wise pathway plan; fee and salary bands are quoted from the addendum tables where the same credential appears.",
     "tiers": [
       {
-        "tier": "Premium Â· Specialist tracks",
+        "tier": "Premium · Specialist tracks",
         "ctc": "12 - 18",
         "roles": [
           "Commodity / Supply Chain Specialist",
@@ -3085,7 +3145,7 @@
         ]
       },
       {
-        "tier": "Core Â· Industry pathways",
+        "tier": "Core · Industry pathways",
         "ctc": "6 - 13",
         "roles": [
           "Agribusiness Manager",
@@ -3099,11 +3159,11 @@
           "Syngenta",
           "Bayer",
           "Esri India",
-          "NestlÃ©"
+          "Nestlé"
         ]
       },
       {
-        "tier": "Entry Â· Early career range",
+        "tier": "Entry · Early career range",
         "ctc": "4 - 6",
         "roles": [
           "Food Safety Supervisor",
@@ -3120,7 +3180,7 @@
     ],
     "policyYears": [
       {
-        "label": "Year 1 Â· Foundations",
+        "label": "Year 1 · Foundations",
         "focus": "Build shared science and agriculture fundamentals.",
         "items": [
           "Agronomy, biology and soil basics",
@@ -3130,7 +3190,7 @@
         ]
       },
       {
-        "label": "Year 2 Â· Track selection",
+        "label": "Year 2 · Track selection",
         "focus": "Select a domain and begin practical field or laboratory work.",
         "items": [
           "Choose one of six domains",
@@ -3140,7 +3200,7 @@
         ]
       },
       {
-        "label": "Year 3 Â· Core credentials",
+        "label": "Year 3 · Core credentials",
         "focus": "Start the recommended certification pair for the selected domain.",
         "items": [
           "Complete first core industry credential",
@@ -3150,15 +3210,544 @@
         ]
       },
       {
-        "label": "Year 4 Â· Advanced credentials",
+        "label": "Year 4 · Advanced credentials",
         "focus": "Complete advanced certification and placement preparation.",
         "items": [
           "Complete advanced credential(s)",
-          "Target minimum two credentials across Years 3â€“4",
+          "Target minimum two credentials across Years 3–4",
           "Industry capstone and employer engagement",
           "Prepare for mapped roles and interviews"
         ]
       }
-    ]
+    ],
+    "students": {
+      "vza": 120,
+      "hyd": 0,
+      "total": 120
+    },
+    "facultyPlan": {
+      "vza": 12,
+      "hyd": 0,
+      "total": 12
+    },
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4"
+    ],
+    "campusNote": "VZA campus only"
+  },
+  {
+    "id": "barch",
+    "name": "B.Arch (Architecture)",
+    "short": "B.Arch",
+    "accent": "#0F766E",
+    "cohort": 80,
+    "faculty": 7,
+    "averageCTC": null,
+    "topCTC": null,
+    "topCTCLabel": "To be notified",
+    "salarySourceDate": "Salary bands not yet published",
+    "openingsAvailable": false,
+    "tagline": "Five-year architecture programme · six career pathways · Autodesk, LEED, IGBC, buildingSMART, Rhino, V-Ray and Esri certifications across BIM, computational design, sustainability, visualization, urban planning and interiors.",
+    "domains": [
+      {
+        "priority": true,
+        "topCTC": null,
+        "openings": null,
+        "focus": "Building information modelling for design development, documentation, coordination and openBIM delivery.",
+        "capstone": "Deliver a coordinated BIM model with drawing set, clash report and BIM execution plan for a mid-rise building.",
+        "companies": [
+          "Architecture firms",
+          "BIM consultancies",
+          "Engineering consultancies",
+          "Construction companies",
+          "Real-estate developers"
+        ],
+        "tools": [
+          "Autodesk Revit",
+          "ArchiCAD",
+          "Navisworks",
+          "IFC / openBIM",
+          "BIM 360 / ACC"
+        ],
+        "role": "BIM Modeller / BIM Coordinator",
+        "projects": [
+          {
+            "title": "Coordinated BIM model and execution plan",
+            "brief": "Deliver a coordinated BIM model with drawing set, clash report and BIM execution plan for a mid-rise building.",
+            "tools": [
+              "Autodesk Revit",
+              "ArchiCAD",
+              "Navisworks"
+            ],
+            "outcome": "Portfolio evidence for BIM Modeller / BIM Coordinator."
+          }
+        ],
+        "resources": [
+          "autodeskCert",
+          "buildingSmart"
+        ],
+        "domain": "BIM & Digital Architecture",
+        "L0": "Autodesk Certified User: Revit",
+        "L1": "ArchiCAD BIM Certification",
+        "L2": "Autodesk Certified Professional: Revit for Architectural Design",
+        "L3": "BIM Manager Certification (buildingSMART)",
+        "students": {
+          "vza": 20,
+          "hyd": 0,
+          "total": 20
+        },
+        "facultyPlan": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "studentTarget": 20
+      },
+      {
+        "priority": false,
+        "topCTC": null,
+        "openings": null,
+        "focus": "Algorithmic and parametric form-finding, façade and structure rationalisation, and digital fabrication workflows.",
+        "capstone": "Design and document a parametric façade or pavilion with a fabrication-ready model and script.",
+        "companies": [
+          "Design studios",
+          "Façade consultancies",
+          "Architecture firms",
+          "Fabrication labs",
+          "Computational design teams"
+        ],
+        "tools": [
+          "AutoCAD",
+          "Rhino",
+          "Grasshopper",
+          "Parametric scripting",
+          "Digital fabrication"
+        ],
+        "role": "Computational Designer / Parametric Modeller",
+        "projects": [
+          {
+            "title": "Parametric façade system with fabrication drawings",
+            "brief": "Design and document a parametric façade or pavilion with a fabrication-ready model and script.",
+            "tools": [
+              "AutoCAD",
+              "Rhino",
+              "Grasshopper"
+            ],
+            "outcome": "Portfolio evidence for Computational Designer / Parametric Modeller."
+          }
+        ],
+        "resources": [
+          "autodeskCert",
+          "rhinoMcNeel"
+        ],
+        "domain": "Parametric & Computational Design",
+        "L0": "Autodesk Certified User: AutoCAD",
+        "L1": "Autodesk Certified Professional: AutoCAD",
+        "L2": "Rhino Training Certificate (McNeel)",
+        "L3": "Rhino & Grasshopper Certification",
+        "students": {
+          "vza": 12,
+          "hyd": 0,
+          "total": 12
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 12
+      },
+      {
+        "priority": true,
+        "topCTC": null,
+        "openings": null,
+        "focus": "Green-building rating systems, energy and daylight performance, materials and climate-responsive design.",
+        "capstone": "Prepare a LEED / IGBC scorecard and energy-daylight study for a studio project with design recommendations.",
+        "companies": [
+          "Green-building consultancies",
+          "Architecture firms",
+          "Real-estate developers",
+          "Sustainability advisory teams",
+          "Facility management firms"
+        ],
+        "tools": [
+          "Autodesk Revit",
+          "LEED v4 BD+C",
+          "IGBC rating systems",
+          "Energy modelling",
+          "Daylight analysis"
+        ],
+        "role": "Green Building Consultant / Sustainability Analyst",
+        "projects": [
+          {
+            "title": "Green-building scorecard and performance study",
+            "brief": "Prepare a LEED / IGBC scorecard and energy-daylight study for a studio project with design recommendations.",
+            "tools": [
+              "Autodesk Revit",
+              "LEED v4 BD+C",
+              "IGBC rating systems"
+            ],
+            "outcome": "Portfolio evidence for Green Building Consultant / Sustainability Analyst."
+          }
+        ],
+        "resources": [
+          "usgbc",
+          "igbc"
+        ],
+        "domain": "Sustainable Architecture & LEED",
+        "L0": "Autodesk Certified User: Revit",
+        "L1": "LEED Green Associate",
+        "L2": "IGBC Accredited Professional",
+        "L3": "LEED AP BD+C",
+        "students": {
+          "vza": 15,
+          "hyd": 0,
+          "total": 15
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 15
+      },
+      {
+        "priority": false,
+        "topCTC": null,
+        "openings": null,
+        "focus": "Photoreal rendering, animated walkthroughs and real-time immersive presentation of architectural projects.",
+        "capstone": "Produce a rendered stills set, an animated walkthrough and a real-time VR scene for one building design.",
+        "companies": [
+          "Visualization studios",
+          "Architecture firms",
+          "Real-estate developers",
+          "Interior design firms",
+          "Media & VR studios"
+        ],
+        "tools": [
+          "3ds Max",
+          "Lumion",
+          "V-Ray",
+          "Unreal Engine",
+          "Twinmotion"
+        ],
+        "role": "Architectural Visualizer / ArchViz Artist",
+        "projects": [
+          {
+            "title": "ArchViz portfolio: stills, walkthrough and VR scene",
+            "brief": "Produce a rendered stills set, an animated walkthrough and a real-time VR scene for one building design.",
+            "tools": [
+              "3ds Max",
+              "Lumion",
+              "V-Ray"
+            ],
+            "outcome": "Portfolio evidence for Architectural Visualizer / ArchViz Artist."
+          }
+        ],
+        "resources": [
+          "autodeskCert",
+          "chaosVray"
+        ],
+        "domain": "Visualization & VR/AR",
+        "L0": "Autodesk Certified User: 3ds Max",
+        "L1": "Lumion Certified Professional",
+        "L2": "V-Ray Certified Professional (Chaos)",
+        "L3": "Unreal Authorized Training: Architectural Visualization",
+        "students": {
+          "vza": 12,
+          "hyd": 0,
+          "total": 12
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 12
+      },
+      {
+        "priority": false,
+        "topCTC": null,
+        "openings": null,
+        "focus": "Site analysis, GIS-based mapping, land-use and mobility planning, and urban design proposals.",
+        "capstone": "Prepare a GIS-backed neighbourhood plan with land-use, mobility and public-space proposals.",
+        "companies": [
+          "Urban planning consultancies",
+          "Development authorities",
+          "Infrastructure consultancies",
+          "Architecture firms",
+          "Smart-city project teams"
+        ],
+        "tools": [
+          "AutoCAD",
+          "ArcGIS Pro",
+          "GIS mapping",
+          "Site analysis",
+          "Urban design"
+        ],
+        "role": "Urban Designer / Planning Assistant",
+        "projects": [
+          {
+            "title": "GIS-based neighbourhood plan and urban design proposal",
+            "brief": "Prepare a GIS-backed neighbourhood plan with land-use, mobility and public-space proposals.",
+            "tools": [
+              "AutoCAD",
+              "ArcGIS Pro",
+              "GIS mapping"
+            ],
+            "outcome": "Portfolio evidence for Urban Designer / Planning Assistant."
+          }
+        ],
+        "resources": [
+          "autodeskCert",
+          "esriTraining"
+        ],
+        "domain": "Urban Planning & Design",
+        "L0": "Autodesk Certified User: AutoCAD",
+        "L1": "Autodesk Certified Professional: AutoCAD",
+        "L2": "Esri ArcGIS Pro Foundation",
+        "L3": "Urban Planning Certification (ITPI / SPA)",
+        "students": {
+          "vza": 12,
+          "hyd": 0,
+          "total": 12
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 12
+      },
+      {
+        "priority": false,
+        "topCTC": null,
+        "openings": null,
+        "focus": "Interior space planning, detailing, material and lighting visualization, and working drawings.",
+        "capstone": "Deliver an interior fit-out package with working drawings, BOQ and rendered views.",
+        "companies": [
+          "Interior design firms",
+          "Architecture firms",
+          "Fit-out contractors",
+          "Furniture & retail design teams",
+          "Real-estate developers"
+        ],
+        "tools": [
+          "3ds Max",
+          "AutoCAD",
+          "V-Ray",
+          "Revit",
+          "Material & lighting design"
+        ],
+        "role": "Interior Designer / Interior Visualizer",
+        "projects": [
+          {
+            "title": "Interior fit-out package with rendered views",
+            "brief": "Deliver an interior fit-out package with working drawings, BOQ and rendered views.",
+            "tools": [
+              "3ds Max",
+              "AutoCAD",
+              "V-Ray"
+            ],
+            "outcome": "Portfolio evidence for Interior Designer / Interior Visualizer."
+          }
+        ],
+        "resources": [
+          "autodeskCert",
+          "chaosVray"
+        ],
+        "domain": "Interior Design Technology",
+        "L0": "Autodesk Certified User: 3ds Max",
+        "L1": "Autodesk Certified Professional: AutoCAD",
+        "L2": "V-Ray Certified Professional (Chaos)",
+        "L3": "Autodesk Certified Professional: Revit for Architectural Design",
+        "students": {
+          "vza": 9,
+          "hyd": 0,
+          "total": 9
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "studentTarget": 9
+      }
+    ],
+    "matrix": [
+      {
+        "key": "plan0",
+        "spec": "BIM & Digital Architecture",
+        "role": "BIM Modeller / BIM Coordinator",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Architecture firms",
+          "BIM consultancies",
+          "Engineering consultancies",
+          "Construction companies",
+          "Real-estate developers"
+        ],
+        "sources": [
+          "autodeskCert",
+          "buildingSmart"
+        ]
+      },
+      {
+        "key": "plan1",
+        "spec": "Parametric & Computational Design",
+        "role": "Computational Designer / Parametric Modeller",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Design studios",
+          "Façade consultancies",
+          "Architecture firms",
+          "Fabrication labs",
+          "Computational design teams"
+        ],
+        "sources": [
+          "autodeskCert",
+          "rhinoMcNeel"
+        ]
+      },
+      {
+        "key": "plan2",
+        "spec": "Sustainable Architecture & LEED",
+        "role": "Green Building Consultant / Sustainability Analyst",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Green-building consultancies",
+          "Architecture firms",
+          "Real-estate developers",
+          "Sustainability advisory teams",
+          "Facility management firms"
+        ],
+        "sources": [
+          "usgbc",
+          "igbc"
+        ]
+      },
+      {
+        "key": "plan3",
+        "spec": "Visualization & VR/AR",
+        "role": "Architectural Visualizer / ArchViz Artist",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Visualization studios",
+          "Architecture firms",
+          "Real-estate developers",
+          "Interior design firms",
+          "Media & VR studios"
+        ],
+        "sources": [
+          "autodeskCert",
+          "chaosVray"
+        ]
+      },
+      {
+        "key": "plan4",
+        "spec": "Urban Planning & Design",
+        "role": "Urban Designer / Planning Assistant",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Urban planning consultancies",
+          "Development authorities",
+          "Infrastructure consultancies",
+          "Architecture firms",
+          "Smart-city project teams"
+        ],
+        "sources": [
+          "autodeskCert",
+          "esriTraining"
+        ]
+      },
+      {
+        "key": "plan5",
+        "spec": "Interior Design Technology",
+        "role": "Interior Designer / Interior Visualizer",
+        "openings": null,
+        "ctc": null,
+        "companies": [
+          "Interior design firms",
+          "Architecture firms",
+          "Fit-out contractors",
+          "Furniture & retail design teams",
+          "Real-estate developers"
+        ],
+        "sources": [
+          "autodeskCert",
+          "chaosVray"
+        ]
+      }
+    ],
+    "tiers": [],
+    "policyNote": null,
+    "roadmapNote": "Level-wise certification plan for the five-year programme. Salary bands and placement tiers will be added once the B.Arch policy figures are published.",
+    "policyYears": [
+      {
+        "label": "Year 1 · Foundation",
+        "focus": "Build drafting, modelling and design fundamentals.",
+        "items": [
+          "Architectural drawing and CAD basics",
+          "Design studio fundamentals",
+          "Choose a career pathway",
+          "L0 foundation certification"
+        ]
+      },
+      {
+        "label": "Year 2 · Associate",
+        "focus": "Move from tool familiarity to applied studio work.",
+        "items": [
+          "Pathway software applied to studio projects",
+          "Building materials and construction",
+          "First portfolio pieces",
+          "L1 associate certification"
+        ]
+      },
+      {
+        "label": "Year 3 · Professional",
+        "focus": "Reach professional-level proficiency in the chosen pathway.",
+        "items": [
+          "Advanced studio with pathway tools",
+          "Working drawings and detailing",
+          "Summer office training",
+          "L2 professional certification"
+        ]
+      },
+      {
+        "label": "Years 4–5 · Specialist",
+        "focus": "Specialise, complete practical training and the thesis.",
+        "items": [
+          "Professional practice / internship",
+          "Pathway-based thesis project",
+          "Portfolio and placement preparation",
+          "L3 specialist certification"
+        ]
+      }
+    ],
+    "students": {
+      "vza": 80,
+      "hyd": 0,
+      "total": 80
+    },
+    "facultyPlan": {
+      "vza": 7,
+      "hyd": 0,
+      "total": 7
+    },
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Years 4–5"
+    ],
+    "campusNote": "VZA campus only"
   }
 ]
