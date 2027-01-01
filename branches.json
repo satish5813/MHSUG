@@ -5,11 +5,11 @@
     "short": "BBA",
     "accent": "#2563EB",
     "cohort": 180,
-    "faculty": 12,
+    "faculty": 10,
     "averageCTC": "5-12",
     "topCTC": 18,
     "topCTCLabel": "₹10 - 18 LPA",
-    "tagline": "4-year UG · 5 career pathways · Meta, Microsoft, CompTIA, Tableau, CFA, PMI and PRINCE2 certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.",
+    "tagline": "3-year UG · 5 career pathways · Adobe, Meta, Microsoft, CompTIA, Tableau, CISI, PMI and Scrum.org certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.",
     "domains": [
       {
         "domain": "Digital Marketing",
@@ -17,7 +17,6 @@
         "L0": "Adobe Certified Professional: Visual Design (Photoshop)",
         "L1": "OMCA - Online Marketing Certified Associate",
         "L2": "Meta Certified Digital Marketing Associate",
-        "L3": "Meta Certified Media Buying Professional",
         "topCTC": 12,
         "openings": 60000,
         "focus": "Performance marketing, social media, SEO, MarTech, content strategy, AI-personalization for digital growth.",
@@ -75,13 +74,20 @@
           "hyd": 16,
           "total": 40
         },
+        "honors": {
+          "vza": 5,
+          "hyd": 3,
+          "total": 8
+        },
+        "certsPlanned": {
+          "vza": 53,
+          "hyd": 35,
+          "total": 88
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 1,
           "total": 2
-        },
-        "alt": {
-          "L2": "DMI Certified Digital Marketing Professional (CDMP)"
         },
         "studentTarget": 40
       },
@@ -89,9 +95,8 @@
         "domain": "Business Analytics & Data",
         "priority": true,
         "L0": "Microsoft Office Specialist: Excel Associate (MO-210)",
-        "L1": "CompTIA Data+ (DA0-002)",
-        "L2": "Salesforce Tableau Desktop Specialist",
-        "L3": "Microsoft PL-300 (Power BI Data Analyst)",
+        "L1": "CompTIA Data+",
+        "L2": "Salesforce Certified Tableau Desktop Foundations",
         "topCTC": 14,
         "openings": 55000,
         "focus": "Excel, SQL, Tableau, Power BI for data-driven decision making and business intelligence.",
@@ -148,24 +153,29 @@
           "hyd": 18,
           "total": 45
         },
-        "facultyPlan": {
-          "vza": 2,
-          "hyd": 1,
-          "total": 3
+        "honors": {
+          "vza": 5,
+          "hyd": 4,
+          "total": 9
         },
-        "alt": {
-          "L2": "Alteryx Designer Core Certification",
-          "L3": "Tableau Certified Data Analyst"
+        "certsPlanned": {
+          "vza": 59,
+          "hyd": 40,
+          "total": 99
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 45
       },
       {
         "domain": "Finance & FinTech",
         "priority": true,
-        "L0": "NSE Academy NCFM Financial Markets: A Beginner's Module",
-        "L1": "NISM Series V-A: Mutual Fund Distributors",
-        "L2": "FMVA - Financial Modeling & Valuation Analyst (CFI)",
-        "L3": "CFA Level I",
+        "L0": "CISI Fundamentals of Financial Services",
+        "L1": "CISI International Introduction to Investment",
+        "L2": "Advanced Financial Modeler - AFM (FMI Level 1)",
         "topCTC": 18,
         "openings": 35000,
         "focus": "Financial modeling, valuation, FinTech platforms, banking, equity research, Tally + SAP for finance roles.",
@@ -210,25 +220,28 @@
           "hyd": 18,
           "total": 45
         },
-        "facultyPlan": {
-          "vza": 2,
-          "hyd": 1,
-          "total": 3
+        "honors": {
+          "vza": 5,
+          "hyd": 4,
+          "total": 9
         },
-        "alt": {
-          "L0": "Tally ERP Certification",
-          "L1": "Bloomberg Market Concepts (BMC)",
-          "L2": "Wall Street Prep Financial & Valuation Modeling",
-          "L3": "FRM Part I (GARP)"
+        "certsPlanned": {
+          "vza": 59,
+          "hyd": 40,
+          "total": 99
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 45
       },
       {
         "domain": "Project Management & Operations",
-        "L0": "Lean Six Sigma Yellow Belt",
+        "L0": "IASSC Lean Six Sigma Yellow Belt",
         "L1": "PMI CAPM - Certified Associate in Project Management",
         "L2": "Professional Scrum Master I (PSM I)",
-        "L3": "PRINCE2 Practitioner",
         "topCTC": 14,
         "openings": 40000,
         "focus": "Agile, Scrum, project planning, operations excellence, Lean Six Sigma basics for business operations.",
@@ -274,22 +287,28 @@
           "hyd": 10,
           "total": 25
         },
+        "honors": {
+          "vza": 3,
+          "hyd": 2,
+          "total": 5
+        },
+        "certsPlanned": {
+          "vza": 33,
+          "hyd": 22,
+          "total": 55
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 1,
           "total": 2
-        },
-        "alt": {
-          "L2": "Scrum Master Certification (CSM)"
         },
         "studentTarget": 25
       },
       {
         "domain": "Entrepreneurship & Strategy",
         "L0": "Entrepreneurship and Small Business (ESB)",
-        "L1": "GInI Certified Innovation Associate (CInA)",
-        "L2": "GInI Certified Innovation Professional (CInP)",
-        "L3": "CAIA Level I",
+        "L1": "Professional Scrum Product Owner I (PSPO I)",
+        "L2": "GInI Certified Innovation Associate (CInA)",
         "topCTC": 15,
         "openings": 15000,
         "focus": "Business model design, lean startup, MVP, fundraising, pitch decks, founder mindset.",
@@ -333,13 +352,20 @@
           "hyd": 10,
           "total": 25
         },
+        "honors": {
+          "vza": 3,
+          "hyd": 2,
+          "total": 5
+        },
+        "certsPlanned": {
+          "vza": 33,
+          "hyd": 22,
+          "total": 55
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 1,
           "total": 2
-        },
-        "alt": {
-          "L3": "NSE Academy Startup Valuation"
         },
         "studentTarget": 25
       }
@@ -494,23 +520,53 @@
         ]
       }
     ],
+    "duration": 3,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      }
+    ],
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3"
+    ],
+    "norm": {
+      "regular": 2,
+      "honors": 3,
+      "allHonors": false
+    },
+    "normText": "Regular degree: 2 global certifications (L0 to L1) · Honors degree: 3 (L0 to L2)",
+    "campusNote": "VZA 60% / HYD 40%",
     "students": {
       "vza": 108,
       "hyd": 72,
       "total": 180
     },
-    "facultyPlan": {
-      "vza": 7,
-      "hyd": 5,
-      "total": 12
+    "honors": {
+      "vza": 21,
+      "hyd": 15,
+      "total": 36
     },
-    "levelYears": [
-      "Year 1",
-      "Year 2",
-      "Year 3",
-      "Year 4"
-    ],
-    "campusNote": "VZA 60% / HYD 40%"
+    "certsPlanned": {
+      "vza": 237,
+      "hyd": 159,
+      "total": 396
+    },
+    "facultyPlan": {
+      "vza": 5,
+      "hyd": 5,
+      "total": 10
+    }
   },
   {
     "id": "bca",
@@ -518,19 +574,18 @@
     "short": "BCA",
     "accent": "#C8102E",
     "cohort": 180,
-    "faculty": 9,
+    "faculty": 12,
     "averageCTC": "5-12",
     "topCTC": 18,
     "topCTCLabel": "₹10 - 18 LPA",
-    "tagline": "4-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and OffSec certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
+    "tagline": "3-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and MongoDB certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
     "domains": [
       {
         "domain": "Full Stack Web Development",
         "priority": true,
         "L0": "IT Specialist - HTML and CSS",
         "L1": "IT Specialist - JavaScript",
-        "L2": "Oracle Certified Professional: Java SE 17 Developer",
-        "L3": "AWS Certified Developer - Associate",
+        "L2": "Oracle Java SE 21 Developer Professional (1Z0-830)",
         "topCTC": 14,
         "openings": 80000,
         "focus": "React, Node.js, MongoDB, Express, REST APIs, modern web frameworks for software industry hiring.",
@@ -589,6 +644,16 @@
           "hyd": 18,
           "total": 45
         },
+        "honors": {
+          "vza": 5,
+          "hyd": 4,
+          "total": 9
+        },
+        "certsPlanned": {
+          "vza": 59,
+          "hyd": 40,
+          "total": 99
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 1,
@@ -602,7 +667,6 @@
         "L0": "AWS Certified Cloud Practitioner",
         "L1": "AWS Certified Solutions Architect - Associate",
         "L2": "Google Cloud Associate Cloud Engineer",
-        "L3": "AWS Certified Solutions Architect - Professional",
         "topCTC": 15,
         "openings": 50000,
         "focus": "AWS, Azure, GCP architecture, infrastructure as code, deployment, cloud security basics.",
@@ -649,15 +713,20 @@
           "hyd": 12,
           "total": 30
         },
+        "honors": {
+          "vza": 4,
+          "hyd": 2,
+          "total": 6
+        },
+        "certsPlanned": {
+          "vza": 40,
+          "hyd": 26,
+          "total": 66
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 1,
           "total": 2
-        },
-        "alt": {
-          "L0": "Microsoft Azure Fundamentals (AZ-900)",
-          "L1": "Microsoft Azure Administrator Associate (AZ-104)",
-          "L3": "Microsoft Azure Solutions Architect Expert (AZ-305)"
         },
         "studentTarget": 30
       },
@@ -665,8 +734,8 @@
         "domain": "AI / ML & Data Science",
         "priority": true,
         "L0": "PCEP - Certified Entry-Level Python Programmer",
-        "L1": "CompTIA Data+ (DA0-002)",
-        "L2": "AWS Certified Machine Learning Engineer - Associate",
+        "L1": "CompTIA Data+",
+        "L2": "AWS Certified Machine Learning Engineer - Associate (MLA-C02)",
         "topCTC": 14,
         "openings": 60000,
         "focus": "Python, TensorFlow, Pandas, ML algorithms, data visualization, basic deep learning.",
@@ -706,11 +775,20 @@
           "wef",
           "glassML"
         ],
-        "L3": "Google Cloud Professional Machine Learning Engineer",
         "students": {
           "vza": 18,
           "hyd": 12,
           "total": 30
+        },
+        "honors": {
+          "vza": 4,
+          "hyd": 2,
+          "total": 6
+        },
+        "certsPlanned": {
+          "vza": 40,
+          "hyd": 26,
+          "total": 66
         },
         "facultyPlan": {
           "vza": 1,
@@ -725,7 +803,6 @@
         "L0": "IT Specialist - Cybersecurity",
         "L1": "CompTIA Security+",
         "L2": "EC-Council CEH (Certified Ethical Hacker)",
-        "L3": "OffSec OSCP",
         "topCTC": 18,
         "openings": 35000,
         "focus": "Penetration testing, ethical hacking, network security, vulnerability assessment, SOC operations.",
@@ -769,15 +846,20 @@
           "hyd": 10,
           "total": 25
         },
+        "honors": {
+          "vza": 3,
+          "hyd": 2,
+          "total": 5
+        },
+        "certsPlanned": {
+          "vza": 33,
+          "hyd": 22,
+          "total": 55
+        },
         "facultyPlan": {
           "vza": 1,
-          "hyd": 0,
-          "total": 1
-        },
-        "alt": {
-          "L0": "ISC2 Certified in Cybersecurity (CC)",
-          "L2": "CompTIA PenTest+",
-          "L3": "Practical Network Penetration Tester (PNPT · TCM Security)"
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 25
       },
@@ -786,7 +868,6 @@
         "L0": "App Development with Swift Associate",
         "L1": "App Development with Swift Certified User",
         "L2": "Flutter Certified Application Developer (AFD-200)",
-        "L3": "GIAC Mobile Device Security Analyst (GMOB)",
         "topCTC": 12,
         "openings": 40000,
         "focus": "Flutter, React Native, native Android/iOS development for mobile-first applications.",
@@ -829,10 +910,20 @@
           "hyd": 10,
           "total": 25
         },
+        "honors": {
+          "vza": 3,
+          "hyd": 2,
+          "total": 5
+        },
+        "certsPlanned": {
+          "vza": 33,
+          "hyd": 22,
+          "total": 55
+        },
         "facultyPlan": {
           "vza": 1,
-          "hyd": 0,
-          "total": 1
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 25
       },
@@ -841,7 +932,6 @@
         "L0": "IT Specialist - Databases",
         "L1": "Oracle Database SQL Certified Associate (1Z0-071)",
         "L2": "MongoDB Associate Developer",
-        "L3": "Google Cloud Professional Cloud Database Engineer",
         "topCTC": 12,
         "openings": 45000,
         "focus": "SQL, MongoDB, PostgreSQL, Firebase, REST APIs, microservices, database design.",
@@ -886,13 +976,20 @@
           "hyd": 10,
           "total": 25
         },
-        "facultyPlan": {
-          "vza": 0,
-          "hyd": 1,
-          "total": 1
+        "honors": {
+          "vza": 3,
+          "hyd": 2,
+          "total": 5
         },
-        "alt": {
-          "L2": "Microsoft Azure Database Administrator Associate (DP-300)"
+        "certsPlanned": {
+          "vza": 33,
+          "hyd": 22,
+          "total": 55
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 25
       }
@@ -1059,23 +1156,53 @@
         ]
       }
     ],
+    "duration": 3,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      }
+    ],
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3"
+    ],
+    "norm": {
+      "regular": 2,
+      "honors": 3,
+      "allHonors": false
+    },
+    "normText": "Regular degree: 2 global certifications (L0 to L1) · Honors degree: 3 (L0 to L2)",
+    "campusNote": "VZA 60% / HYD 40%",
     "students": {
       "vza": 108,
       "hyd": 72,
       "total": 180
     },
-    "facultyPlan": {
-      "vza": 5,
-      "hyd": 4,
-      "total": 9
+    "honors": {
+      "vza": 22,
+      "hyd": 14,
+      "total": 36
     },
-    "levelYears": [
-      "Year 1",
-      "Year 2",
-      "Year 3",
-      "Year 4"
-    ],
-    "campusNote": "VZA 60% / HYD 40%"
+    "certsPlanned": {
+      "vza": 238,
+      "hyd": 158,
+      "total": 396
+    },
+    "facultyPlan": {
+      "vza": 6,
+      "hyd": 6,
+      "total": 12
+    }
   },
   {
     "id": "bcom",
@@ -1083,19 +1210,18 @@
     "short": "B.Com Hons",
     "accent": "#7C3AED",
     "cohort": 120,
-    "faculty": 18,
+    "faculty": 2,
     "averageCTC": "6-10",
     "topCTC": 30,
     "topCTCLabel": "₹15 - 30 LPA (5yr) · ₹6 - 10 LPA fresher",
-    "tagline": "4-year UG · ACCA (UK) and US CMA tracks · 60 students each across VZA and HYD · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.",
+    "tagline": "3-year honors degree · ACCA (UK) and US CMA tracks · 60 students each at the VZA campus · every student completes all three levels · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.",
     "domains": [
       {
         "domain": "ACCA (UK) Track",
         "priority": true,
         "L0": "ACCA Applied Knowledge (BT, MA, FA)",
         "L1": "ACCA Applied Skills (LW, PM, TX, FR, AA, FM)",
-        "L2": "ACCA Strategic Professional Essentials (SBL, SBR)",
-        "L3": "ACCA Strategic Professional Options (two of AFM, APM, ATX, AAA)",
+        "L2": "ACCA Strategic Professional (SBL, SBR and two options)",
         "topCTC": 14,
         "openings": 58000,
         "focus": "The full ACCA qualification across four years — Applied Knowledge (3 papers), Applied Skills (6 papers) and Strategic Professional (2 essentials + 2 options) — covering financial reporting under IFRS, audit, tax, performance and financial management.",
@@ -1160,30 +1286,33 @@
           "accaSrc"
         ],
         "students": {
-          "vza": 36,
-          "hyd": 24,
+          "vza": 60,
+          "hyd": 0,
           "total": 60
         },
-        "facultyPlan": {
-          "vza": 6,
-          "hyd": 3,
-          "total": 9
+        "honors": {
+          "vza": 60,
+          "hyd": 0,
+          "total": 60
         },
-        "alt": {
-          "L0": "CIMA Certificate in Business Accounting",
-          "L1": "CIMA Operational Level (E1 · P1 · F1)",
-          "L2": "CIMA Management Level (E2 · P2 · F2)",
-          "L3": "CIMA Strategic Case Study (CGMA)"
+        "certsPlanned": {
+          "vza": 180,
+          "hyd": 0,
+          "total": 180
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         },
         "studentTarget": 60
       },
       {
         "domain": "US CMA Track",
         "priority": true,
-        "L0": "Intuit Certified Bookkeeping Professional",
-        "L1": "IMA FMAA - Financial & Managerial Accounting Associate",
-        "L2": "US CMA Part 1 (FP&A)",
-        "L3": "US CMA Part 2 (Strategic Financial Management)",
+        "L0": "IMA FMAA - Financial & Managerial Accounting Associate",
+        "L1": "US CMA Part 1 (FP&A)",
+        "L2": "US CMA Part 2 (Strategic Financial Management)",
         "topCTC": 14,
         "openings": 22000,
         "focus": "Bookkeeping and managerial-accounting foundations, then both parts of the US CMA — financial planning, performance and analytics, followed by strategic financial management, risk, investment decisions and ethics.",
@@ -1238,20 +1367,24 @@
           "cmaSrc"
         ],
         "students": {
-          "vza": 36,
-          "hyd": 24,
+          "vza": 60,
+          "hyd": 0,
           "total": 60
         },
-        "facultyPlan": {
-          "vza": 5,
-          "hyd": 4,
-          "total": 9
+        "honors": {
+          "vza": 60,
+          "hyd": 0,
+          "total": 60
         },
-        "alt": {
-          "L0": "Tally Prime Professional",
-          "L1": "CFI FP&A Professional (FPAP)",
-          "L2": "AFP Certified Corporate FP&A Professional (FPAC) Part I",
-          "L3": "FRM Part I (GARP)"
+        "certsPlanned": {
+          "vza": 180,
+          "hyd": 0,
+          "total": 180
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         },
         "studentTarget": 60
       }
@@ -1366,23 +1499,53 @@
         ]
       }
     ],
-    "students": {
-      "vza": 72,
-      "hyd": 48,
-      "total": 120
-    },
-    "facultyPlan": {
-      "vza": 11,
-      "hyd": 7,
-      "total": 18
-    },
+    "duration": 3,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      }
+    ],
     "levelYears": [
       "Year 1",
       "Year 2",
-      "Year 3",
-      "Year 4"
+      "Year 3"
     ],
-    "campusNote": "VZA 60% / HYD 40%"
+    "norm": {
+      "regular": 3,
+      "honors": 3,
+      "allHonors": true
+    },
+    "normText": "All students: 3 global certifications (L0 to L2)",
+    "campusNote": "VZA campus only",
+    "students": {
+      "vza": 120,
+      "hyd": 0,
+      "total": 120
+    },
+    "honors": {
+      "vza": 120,
+      "hyd": 0,
+      "total": 120
+    },
+    "certsPlanned": {
+      "vza": 360,
+      "hyd": 0,
+      "total": 360
+    },
+    "facultyPlan": {
+      "vza": 2,
+      "hyd": 0,
+      "total": 2
+    }
   },
   {
     "id": "bballb",
@@ -1390,7 +1553,7 @@
     "short": "BBA-LLB",
     "accent": "#8B1E3F",
     "cohort": 120,
-    "faculty": 7,
+    "faculty": 6,
     "averageCTC": "6-15",
     "topCTC": 25,
     "topCTCLabel": "₹12–25 LPA · top performer policy range",
@@ -1401,10 +1564,10 @@
       {
         "domain": "Corporate & Commercial Law",
         "priority": true,
-        "L0": "ICSI Certificate Course on Commercial Contract Management",
-        "L1": "CSEET - Company Secretary Executive Entrance Test (ICSI)",
-        "L2": "NISM Series III-A: Securities Intermediaries Compliance",
-        "L3": "Mergers & Acquisitions Certificate (NSE Academy)",
+        "L0": "PECB ISO 37001 Foundation (Anti-Bribery)",
+        "L1": "Commercial and Contract Management Associate (CCMA)",
+        "L2": "OCEG GRC Professional (GRCP)",
+        "L3": "OCEG GRC Auditor (GRCA)",
         "topCTC": 18,
         "openings": null,
         "focus": "Company law, corporate governance, mergers and acquisitions, SEBI compliance and commercial contracts.",
@@ -1447,22 +1610,30 @@
           "hyd": 0,
           "total": 30
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 6,
           "hyd": 0,
-          "total": 2
+          "total": 6
         },
-        "alt": {
-          "L1": "Contract Drafting & Negotiation Certificate (NUJS)"
-        }
+        "certsPlanned": {
+          "vza": 126,
+          "hyd": 0,
+          "total": 126
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "L4": "PECB ISO 37001 Lead Auditor (Provisional)"
       },
       {
         "domain": "Intellectual Property Rights",
         "priority": false,
-        "L0": "ILI Online Certificate: IPR & IT in the Internet Age",
-        "L1": "ICSI Certificate Course on IPR",
-        "L2": "Trade Marks Agent Examination (CGPDTM)",
-        "L3": "ILI Post Graduate Diploma in IPR Law",
+        "L0": "EPO Patent Administration Certification (EPAC) - Module 1",
+        "L1": "EPO Patent Administration Certification (EPAC) - Module 2",
+        "L2": "EPO Patent Administration Certification (EPAC) - Module 3",
+        "L3": "EPO Patent Administration Certification (EPAC) - Module 4",
         "topCTC": 18,
         "openings": null,
         "focus": "Patent, trademark and copyright practice aligned to innovation, technology transfer and IP portfolio work.",
@@ -1504,24 +1675,30 @@
           "hyd": 0,
           "total": 20
         },
+        "honors": {
+          "vza": 4,
+          "hyd": 0,
+          "total": 4
+        },
+        "certsPlanned": {
+          "vza": 84,
+          "hyd": 0,
+          "total": 84
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
-        "alt": {
-          "L1": "FICCI IPEC Online Certificate Course on IPR",
-          "L2": "Patent Agent Examination",
-          "L3": "WIPO Advanced Course on Patent Drafting / IP Management"
-        }
+        "L4": "IAPP AIGP - AI Governance Professional"
       },
       {
         "domain": "Cyber Law & Data Privacy",
         "priority": true,
-        "L0": "ILI Online Certificate in Cyber Laws",
-        "L1": "DSCI Certified Privacy Professional (DCPP)",
-        "L2": "CIPP (IAPP)",
-        "L3": "PECB ISO/IEC 27701 Lead Implementer",
+        "L0": "PECB ISO/IEC 27001 Foundation",
+        "L1": "PECB ISO/IEC 27701 Foundation (Privacy)",
+        "L2": "IAPP CIPP - Certified Information Privacy Professional",
+        "L3": "IAPP CIPM - Certified Information Privacy Manager",
         "topCTC": 20,
         "openings": null,
         "focus": "IT Act, India’s DPDP framework, GDPR concepts, incident response, privacy governance and cybercrime matters.",
@@ -1565,23 +1742,30 @@
           "hyd": 0,
           "total": 20
         },
+        "honors": {
+          "vza": 4,
+          "hyd": 0,
+          "total": 4
+        },
+        "certsPlanned": {
+          "vza": 84,
+          "hyd": 0,
+          "total": 84
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
-        "alt": {
-          "L1": "Cyber Law Certification · ASCL",
-          "L2": "CIPM · IAPP"
-        }
+        "L4": "PECB ISO/IEC 27701 Lead Implementer (Provisional)"
       },
       {
         "domain": "ADR & Arbitration",
         "priority": false,
-        "L0": "Ciarb Introduction to Alternative Dispute Resolution",
-        "L1": "40-hour Mediation Training (IIAM)",
-        "L2": "Ciarb Module 1: International Arbitration",
-        "L3": "SIMI Accredited Mediator (Level 1)",
+        "L0": "Ciarb Introduction to Mediation (assessment)",
+        "L1": "Ciarb Module 1: International Arbitration",
+        "L2": "Ciarb Module 2: Law of Obligations",
+        "L3": "Ciarb Module 1: Construction Adjudication",
         "topCTC": 16,
         "openings": null,
         "focus": "Arbitration, mediation, negotiation, dispute resolution procedure and client representation.",
@@ -1622,19 +1806,30 @@
           "hyd": 0,
           "total": 15
         },
+        "honors": {
+          "vza": 3,
+          "hyd": 0,
+          "total": 3
+        },
+        "certsPlanned": {
+          "vza": 63,
+          "hyd": 0,
+          "total": 63
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
-        }
+        },
+        "L4": "Ciarb Module 3: Decision Writing in Construction Adjudication"
       },
       {
         "domain": "Taxation & Compliance",
         "priority": false,
-        "L0": "Tally Prime with GST",
-        "L1": "ICMAI Certificate Course on GST",
-        "L2": "ICSI Corporate Compliance Certificate",
-        "L3": "ADIT - Advanced Diploma in International Taxation (CIOT)",
+        "L0": "Intuit Certified Bookkeeping Professional",
+        "L1": "IMA FMAA - Financial & Managerial Accounting Associate",
+        "L2": "ADIT Principles of International Taxation (CIOT)",
+        "L3": "ADIT Transfer Pricing module (CIOT)",
         "topCTC": 14,
         "openings": null,
         "focus": "GST, income tax, corporate tax, filings, company-secretarial compliance and regulatory workflows.",
@@ -1667,9 +1862,7 @@
         "resources": [
           "bbaLlbPolicy"
         ],
-        "certifications": [
-          "Corporate Compliance Certificate · ICSI · ₹15,000 · ₹6–14 LPA"
-        ],
+        "certifications": [],
         "role": "Tax Consultant / Compliance Officer",
         "startLPA": 5,
         "studentTarget": 20,
@@ -1678,22 +1871,30 @@
           "hyd": 0,
           "total": 20
         },
+        "honors": {
+          "vza": 4,
+          "hyd": 0,
+          "total": 4
+        },
+        "certsPlanned": {
+          "vza": 84,
+          "hyd": 0,
+          "total": 84
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
-        "alt": {
-          "L2": "Certificate Course on TDS · ICMAI"
-        }
+        "L4": "ADIT - Advanced Diploma in International Taxation (third module, full award)"
       },
       {
         "domain": "Legal Technology",
         "priority": true,
-        "L0": "Manupatra / SCC Online Legal Research Certification",
-        "L1": "IT Specialist - Artificial Intelligence",
-        "L2": "Relativity Certified Pro (RelativityOne Review)",
-        "L3": "CEDS - Certified E-Discovery Specialist (ACEDS)",
+        "L0": "IT Specialist - Artificial Intelligence",
+        "L1": "AWS Certified AI Practitioner",
+        "L2": "Relativity Certified Pro",
+        "L3": "IAPP AIGP - AI Governance Professional",
         "topCTC": 18,
         "openings": null,
         "focus": "AI-assisted contract review, e-discovery, legal analytics, document automation and responsible legal operations.",
@@ -1736,11 +1937,22 @@
           "hyd": 0,
           "total": 15
         },
+        "honors": {
+          "vza": 3,
+          "hyd": 0,
+          "total": 3
+        },
+        "certsPlanned": {
+          "vza": 63,
+          "hyd": 0,
+          "total": 63
+        },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
-        }
+        },
+        "L4": "CEDS - Certified E-Discovery Specialist (ACEDS)"
       }
     ],
     "matrix": [
@@ -1897,13 +2109,23 @@
     ],
     "policyYears": [
       {
-        "label": "Years 1–2 · Foundation",
+        "label": "Year 1 · Foundation",
         "focus": "Build the combined business and law base.",
         "items": [
           "Constitutional, contract and tort law",
           "Business economics, accounting and management",
-          "Legal research, writing and moot court",
-          "Company law and ethics introduction"
+          "Legal research and writing",
+          "L0 foundation certification"
+        ]
+      },
+      {
+        "label": "Year 2 · Associate",
+        "focus": "Extend the law base and choose a career pathway.",
+        "items": [
+          "Company law and ethics introduction",
+          "Moot court and legal drafting basics",
+          "Choose one of six career pathways",
+          "L1 associate certification"
         ]
       },
       {
@@ -1912,48 +2134,88 @@
         "items": [
           "Company, partnership and labour law",
           "Civil procedure and criminal law",
-          "IP law and taxation electives",
-          "Legal internship with law firms"
+          "Legal internship with law firms",
+          "L2 professional certification"
         ]
       },
       {
         "label": "Year 4 · Specialization",
-        "focus": "Choose a specialist track and complete core credentials.",
+        "focus": "Specialise in the chosen pathway and complete the regular-degree norm.",
         "items": [
           "Specialist-track electives",
-          "L2 professional certification in the chosen pathway",
           "Drafting, moot court and client-counselling clinics",
-          "Law-firm or in-house internship"
+          "Law-firm or in-house internship",
+          "L3 specialist certification"
         ]
       },
       {
         "label": "Year 5 · Practice readiness",
         "focus": "Apply specialist skills and prepare for career entry.",
         "items": [
-          "L3 specialist certification in the chosen pathway",
           "Advanced moot court and client counselling",
           "Corporate law firm internship",
-          "Placement preparation and bar readiness"
+          "Placement preparation and bar readiness",
+          "L4 expert certification (honors degree)"
         ]
       }
     ],
+    "duration": 5,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      },
+      {
+        "k": "L3",
+        "label": "Specialist"
+      },
+      {
+        "k": "L4",
+        "label": "Expert"
+      }
+    ],
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4",
+      "Year 5"
+    ],
+    "norm": {
+      "regular": 4,
+      "honors": 5,
+      "allHonors": false
+    },
+    "normText": "Regular degree: 4 global certifications (L0 to L3) · Honors degree: 5 (L0 to L4)",
+    "campusNote": "VZA campus only",
     "students": {
       "vza": 120,
       "hyd": 0,
       "total": 120
     },
-    "facultyPlan": {
-      "vza": 7,
+    "honors": {
+      "vza": 24,
       "hyd": 0,
-      "total": 7
+      "total": 24
     },
-    "levelYears": [
-      "Years 1–2",
-      "Year 3",
-      "Year 4",
-      "Year 5"
-    ],
-    "campusNote": "VZA campus only"
+    "certsPlanned": {
+      "vza": 504,
+      "hyd": 0,
+      "total": 504
+    },
+    "facultyPlan": {
+      "vza": 6,
+      "hyd": 0,
+      "total": 6
+    }
   },
   {
     "id": "bsc",
@@ -1961,19 +2223,18 @@
     "short": "B.Sc Anim",
     "accent": "#EC4899",
     "cohort": 60,
-    "faculty": 7,
+    "faculty": 12,
     "averageCTC": "5-14",
     "topCTC": 22,
     "topCTCLabel": "₹12 - 22 LPA",
-    "tagline": "4-year UG · 6 creative pathways · Autodesk, Unity, Unreal, Foundry, Adobe, Blackmagic and UXQB certifications · DNEG, MPC, Ubisoft, Meta, Razorpay placements.",
+    "tagline": "3-year UG · 6 creative pathways · Unity, Autodesk, Adobe and UXQB certifications · DNEG, MPC, Ubisoft, Meta, Razorpay placements.",
     "domains": [
       {
         "domain": "3D Animation & Character Art",
         "priority": true,
         "L0": "Unity Certified User: Artist",
         "L1": "Autodesk Certified User: Maya",
-        "L2": "Autodesk Maya Certified Professional",
-        "L3": "SideFX Houdini Certification",
+        "L2": "Unity Certified Associate: Artist",
         "topCTC": 18,
         "openings": 8000,
         "focus": "Character modeling, rigging, animation pipelines using Maya, ZBrush, Substance Painter, Houdini for AAA studios.",
@@ -2027,18 +2288,24 @@
           "bscMagazine"
         ],
         "students": {
-          "vza": 15,
-          "hyd": 0,
+          "vza": 9,
+          "hyd": 6,
           "total": 15
         },
-        "facultyPlan": {
+        "honors": {
           "vza": 2,
-          "hyd": 0,
-          "total": 2
+          "hyd": 1,
+          "total": 3
         },
-        "alt": {
-          "L1": "Autodesk Certified User: 3ds Max",
-          "L3": "Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)"
+        "certsPlanned": {
+          "vza": 20,
+          "hyd": 13,
+          "total": 33
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 15
       },
@@ -2047,8 +2314,7 @@
         "priority": true,
         "L0": "Unity Certified User: Programmer",
         "L1": "Unity Certified Associate: Game Developer",
-        "L2": "Unity Certified Professional: Programmer",
-        "L3": "Unreal Engine 5 C++ Developer (Unreal Authorized Training)",
+        "L2": "Unity Certified Associate: Programmer",
         "topCTC": 22,
         "openings": 12000,
         "focus": "Unity, Unreal Engine, C#, C++, Blueprints, multiplayer, mobile, console, PC game development.",
@@ -2104,26 +2370,32 @@
           "bscMagazine"
         ],
         "students": {
-          "vza": 15,
-          "hyd": 0,
+          "vza": 9,
+          "hyd": 6,
           "total": 15
         },
-        "facultyPlan": {
+        "honors": {
           "vza": 2,
-          "hyd": 0,
-          "total": 2
+          "hyd": 1,
+          "total": 3
         },
-        "alt": {
-          "L3": "Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)"
+        "certsPlanned": {
+          "vza": 20,
+          "hyd": 13,
+          "total": 33
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 15
       },
       {
         "domain": "VFX & Compositing",
-        "L0": "Blackmagic DaVinci Resolve Certified User",
-        "L1": "Blackmagic Fusion VFX Certified User",
-        "L2": "Foundry Nuke Certified",
-        "L3": "SideFX Houdini Certification",
+        "L0": "Adobe Certified Professional: Digital Video (Premiere Pro)",
+        "L1": "Adobe Certified Professional: Motion Graphics (After Effects)",
+        "L2": "Autodesk Certified User: Maya",
         "topCTC": 22,
         "openings": 7000,
         "focus": "Nuke, Houdini, After Effects for film, TV, OTT VFX. Compositing, FX, lighting, color grading.",
@@ -2174,17 +2446,24 @@
           "bscMagazine"
         ],
         "students": {
-          "vza": 10,
-          "hyd": 0,
+          "vza": 6,
+          "hyd": 4,
           "total": 10
+        },
+        "honors": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 13,
+          "hyd": 9,
+          "total": 22
         },
         "facultyPlan": {
           "vza": 1,
-          "hyd": 0,
-          "total": 1
-        },
-        "alt": {
-          "L3": "Unreal Engine Virtual Production Specialist (Unreal Authorized Training)"
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 10
       },
@@ -2192,8 +2471,7 @@
         "domain": "Motion Graphics",
         "L0": "Adobe Certified Professional: Graphic Design (Illustrator)",
         "L1": "Adobe Certified Professional: Motion Graphics (After Effects)",
-        "L2": "Adobe Certified Professional: Video Design (Premiere Pro + After Effects)",
-        "L3": "Maxon Cinema 4D Certification",
+        "L2": "Adobe Certified Professional: Digital Video (Premiere Pro)",
         "topCTC": 14,
         "openings": 15000,
         "focus": "After Effects, Cinema 4D, kinetic typography, broadcast graphics for product / agency / OTT.",
@@ -2246,17 +2524,24 @@
           "bscMagazine"
         ],
         "students": {
-          "vza": 8,
-          "hyd": 0,
+          "vza": 5,
+          "hyd": 3,
           "total": 8
+        },
+        "honors": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 11,
+          "hyd": 7,
+          "total": 18
         },
         "facultyPlan": {
           "vza": 1,
-          "hyd": 0,
-          "total": 1
-        },
-        "alt": {
-          "L0": "Adobe Certified Professional: Animate"
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 8
       },
@@ -2264,8 +2549,7 @@
         "domain": "AR/VR Development",
         "L0": "Unity Certified User: VR Developer",
         "L1": "Unity Certified Associate: Programmer",
-        "L2": "Unity Certified Professional: Programmer",
-        "L3": "Unreal Engine XR Development (Unreal Authorized Training)",
+        "L2": "Unity Certified Associate: Game Developer",
         "topCTC": 20,
         "openings": 6000,
         "focus": "Unity XR, Unreal VR, ARKit, ARCore, Meta Spark, Vision Pro for immersive gaming, enterprise XR, education.",
@@ -2316,14 +2600,24 @@
           "bscMagazine"
         ],
         "students": {
-          "vza": 7,
-          "hyd": 0,
+          "vza": 4,
+          "hyd": 3,
           "total": 7
+        },
+        "honors": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 9,
+          "hyd": 7,
+          "total": 16
         },
         "facultyPlan": {
           "vza": 1,
-          "hyd": 0,
-          "total": 1
+          "hyd": 1,
+          "total": 2
         },
         "studentTarget": 7
       },
@@ -2365,20 +2659,29 @@
           "bscPolicy"
         ],
         "domain": "UI/UX Design",
+        "students": {
+          "vza": 3,
+          "hyd": 2,
+          "total": 5
+        },
+        "honors": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "certsPlanned": {
+          "vza": 7,
+          "hyd": 4,
+          "total": 11
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 1,
+          "total": 2
+        },
         "L0": "Adobe Certified Professional: Visual Design (Photoshop)",
         "L1": "CPUX-F - Usability and UX Foundation (UXQB)",
         "L2": "CPUX-UR - User Requirements Engineering (UXQB)",
-        "L3": "CPUX-UT - Usability Testing and Evaluation (UXQB)",
-        "students": {
-          "vza": 5,
-          "hyd": 0,
-          "total": 5
-        },
-        "facultyPlan": {
-          "vza": 0,
-          "hyd": 0,
-          "total": 0
-        },
         "studentTarget": 5
       }
     ],
@@ -2560,23 +2863,53 @@
         ]
       }
     ],
-    "students": {
-      "vza": 60,
-      "hyd": 0,
-      "total": 60
-    },
-    "facultyPlan": {
-      "vza": 7,
-      "hyd": 0,
-      "total": 7
-    },
+    "duration": 3,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      }
+    ],
     "levelYears": [
       "Year 1",
       "Year 2",
-      "Year 3",
-      "Year 4"
+      "Year 3"
     ],
-    "campusNote": "VZA campus only"
+    "norm": {
+      "regular": 2,
+      "honors": 3,
+      "allHonors": false
+    },
+    "normText": "Regular degree: 2 global certifications (L0 to L1) · Honors degree: 3 (L0 to L2)",
+    "campusNote": "VZA 60% / HYD 40%",
+    "students": {
+      "vza": 36,
+      "hyd": 24,
+      "total": 60
+    },
+    "honors": {
+      "vza": 8,
+      "hyd": 5,
+      "total": 13
+    },
+    "certsPlanned": {
+      "vza": 80,
+      "hyd": 53,
+      "total": 133
+    },
+    "facultyPlan": {
+      "vza": 6,
+      "hyd": 6,
+      "total": 12
+    }
   },
   {
     "id": "agri",
@@ -2584,7 +2917,7 @@
     "short": "B.Sc Agri",
     "accent": "#16805B",
     "cohort": 120,
-    "faculty": 12,
+    "faculty": 6,
     "averageCTC": "6-13",
     "topCTC": 18,
     "topCTCLabel": "₹14–18 LPA · highest mapped certification band",
@@ -2595,10 +2928,10 @@
       {
         "domain": "Precision Agriculture & Smart Farming",
         "priority": true,
-        "L0": "ASCI Kisan Drone Operator (AGR/Q1006)",
-        "L1": "DGCA Remote Pilot Certificate",
-        "L2": "Trimble Ag Software Certified Professional",
-        "L3": "John Deere Precision Ag Specialist",
+        "L0": "IT Specialist - Data Analytics",
+        "L1": "Esri GIS Fundamentals Foundation",
+        "L2": "Esri ArcGIS Pro Foundation",
+        "L3": "Esri ArcGIS Developer Foundation",
         "topCTC": 14,
         "openings": null,
         "focus": "Remote sensing, agricultural drones, precision field operations and farm-management software.",
@@ -2636,11 +2969,7 @@
         "resources": [
           "agriAddendum"
         ],
-        "certifications": [
-          "DGCA Remote Pilot Certificate · DGCA · ₹65,000 · ₹5–12 LPA",
-          "Trimble Ag Software Certified Professional · Trimble · ₹55,000 · ₹6–13 LPA",
-          "John Deere Precision Ag Specialist · John Deere University · ₹70,000 · ₹7–14 LPA"
-        ],
+        "certifications": [],
         "role": "Precision Agri Engineer / Farm Tech Specialist / Agri-Drone Pilot",
         "startLPA": 5,
         "studentTarget": 25,
@@ -2649,24 +2978,29 @@
           "hyd": 0,
           "total": 25
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 5,
           "hyd": 0,
-          "total": 2
+          "total": 5
         },
-        "alt": {
-          "L1": "DJI Enterprise Agriculture Drone Certification",
-          "L2": "CCA Precision Agriculture Specialty (ASA)",
-          "L3": "ASPRS Certified Mapping Scientist - UAS"
+        "certsPlanned": {
+          "vza": 80,
+          "hyd": 0,
+          "total": 80
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         }
       },
       {
         "domain": "Agricultural Biotechnology",
         "priority": false,
-        "L0": "ASCI Plant Tissue Culture Technician (AGR/Q8101)",
-        "L1": "ASCB Certified Plant Cell Biologist",
-        "L2": "CSP - Certified Seed Professional",
-        "L3": "ISTA Seed Analyst Certification",
+        "L0": "IASSC Lean Six Sigma Yellow Belt",
+        "L1": "PECB ISO/IEC 17025 Foundation (Laboratory Quality)",
+        "L2": "PECB ISO/IEC 17025 Lead Implementer (Provisional)",
+        "L3": "PECB ISO/IEC 17025 Lead Assessor (Provisional)",
         "topCTC": 13,
         "openings": null,
         "focus": "Plant cell biology, seed quality, plant breeding, tissue culture and biotechnology research pathways.",
@@ -2703,11 +3037,7 @@
         "resources": [
           "agriAddendum"
         ],
-        "certifications": [
-          "ASCB Certified Plant Cell Biologist · ASCB · ₹55,000 · ₹5–11 LPA",
-          "CSP Certified Seed Professional · SCST · ₹60,000 · ₹6–12 LPA",
-          "ISTA Seed Analyst Certification · ISTA · ₹75,000 · ₹6–13 LPA"
-        ],
+        "certifications": [],
         "role": "Agri Biotech Scientist / Plant Breeder / Tissue Culture Specialist",
         "startLPA": 5,
         "studentTarget": 20,
@@ -2716,24 +3046,29 @@
           "hyd": 0,
           "total": 20
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 4,
           "hyd": 0,
-          "total": 2
+          "total": 4
         },
-        "alt": {
-          "L1": "ABRCMS Certified Biotechnology Researcher",
-          "L2": "DBT NCS-TCP Tissue Culture Production training certificate",
-          "L3": "Registered Seed Technologist (RST · SCST)"
+        "certsPlanned": {
+          "vza": 64,
+          "hyd": 0,
+          "total": 64
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         }
       },
       {
         "domain": "Food Science & Quality Assurance",
         "priority": true,
-        "L0": "FSSAI FoSTaC Basic Food Safety Supervisor",
-        "L1": "FSSAI Food Safety Supervisor (Advanced)",
-        "L2": "HACCP Level 3 Certification",
-        "L3": "SQF Practitioner Certification",
+        "L0": "PECB ISO 22000 Foundation (Food Safety)",
+        "L1": "Highfield Level 3 HACCP",
+        "L2": "PECB ISO 22000 Lead Implementer (Provisional)",
+        "L3": "SQF Practitioner - Implementing SQF Systems exam",
         "topCTC": 15,
         "openings": null,
         "focus": "Food safety systems, quality assurance, HACCP, GFSI-aligned standards and export-oriented food operations.",
@@ -2772,7 +3107,6 @@
           "agriAddendum"
         ],
         "certifications": [
-          "FSSAI Food Safety Supervisor (Advanced) · FSSAI · ₹12,000 · ₹4–8 LPA",
           "HACCP Level 3 · SGS / Bureau Veritas / TÜV SÜD · ₹28,000 · ₹5–12 LPA",
           "SQF Practitioner · Safe Quality Food Institute · ₹50,000 · ₹6–13 LPA"
         ],
@@ -2784,22 +3118,27 @@
           "hyd": 0,
           "total": 25
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 5,
           "hyd": 0,
-          "total": 2
+          "total": 5
         },
-        "alt": {
-          "L1": "ISO 22000:2018 Internal Auditor",
-          "L2": "ISO 22000 Lead Auditor (CQI-IRCA)",
-          "L3": "BRCGS Food Safety / FSSC 22000 Lead Auditor"
+        "certsPlanned": {
+          "vza": 80,
+          "hyd": 0,
+          "total": 80
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         }
       },
       {
         "domain": "Agribusiness & Supply Chain",
         "priority": true,
-        "L0": "ASCI Agri Service Input Dealer (AGR/Q7804)",
-        "L1": "MANAGE Certified Agribusiness Manager (CAM)",
+        "L0": "Entrepreneurship and Small Business (ESB)",
+        "L1": "Commercial and Contract Management Associate (CCMA)",
         "L2": "ASCM CSCP (Supply Chain Professional)",
         "L3": "ASCM CLTD (Logistics, Transportation & Distribution)",
         "topCTC": 18,
@@ -2840,7 +3179,6 @@
           "agriAddendum"
         ],
         "certifications": [
-          "MANAGE Certified Agribusiness Manager (CAM) · MANAGE · ₹45,000 · ₹6–13 LPA",
           "CSCP Certified Supply Chain Professional · APICS / ASCM · ₹95,000 · ₹7–15 LPA"
         ],
         "role": "Agribusiness Manager / Agri Consultant / Supply Chain Manager",
@@ -2851,23 +3189,29 @@
           "hyd": 0,
           "total": 20
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 4,
           "hyd": 0,
-          "total": 2
+          "total": 4
         },
-        "alt": {
-          "L1": "NISM Series XVI: Commodity Derivatives",
-          "L2": "CILT International Diploma in Logistics & Transport"
+        "certsPlanned": {
+          "vza": 64,
+          "hyd": 0,
+          "total": 64
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         }
       },
       {
         "domain": "Soil, Water & GIS Management",
         "priority": false,
-        "L0": "ASCI Soil & Water Testing Lab Technician (AGR/Q8102)",
-        "L1": "CCA - Certified Crop Adviser",
-        "L2": "Esri ArcGIS Desktop Associate",
-        "L3": "CPSS - Certified Professional Soil Scientist",
+        "L0": "Esri GIS Fundamentals Foundation",
+        "L1": "PECB ISO/IEC 17025 Foundation (Laboratory Quality)",
+        "L2": "Esri ArcGIS Pro Foundation",
+        "L3": "Esri ArcGIS Pro Associate",
         "topCTC": 14,
         "openings": null,
         "focus": "Soil science, crop advisory, water resource management, GIS and precision irrigation.",
@@ -2905,11 +3249,7 @@
         "resources": [
           "agriAddendum"
         ],
-        "certifications": [
-          "CPSS Certified Professional Soil Scientist · SSSA · ₹65,000 · ₹6–13 LPA",
-          "CCA Certified Crop Adviser · ASA · ₹55,000 · ₹5–12 LPA",
-          "Esri ArcGIS Desktop Associate · Esri · ₹42,000 · ₹6–13 LPA"
-        ],
+        "certifications": [],
         "role": "Soil Scientist / GIS Analyst / Water Resource Engineer (Agriculture)",
         "startLPA": 5,
         "studentTarget": 15,
@@ -2918,24 +3258,29 @@
           "hyd": 0,
           "total": 15
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 3,
           "hyd": 0,
-          "total": 2
+          "total": 3
         },
-        "alt": {
-          "L1": "Esri ArcGIS Pro Foundation",
-          "L2": "ASPRS Certified Remote Sensing Technologist",
-          "L3": "Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)"
+        "certsPlanned": {
+          "vza": 48,
+          "hyd": 0,
+          "total": 48
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         }
       },
       {
         "domain": "Organic & Sustainable Farming",
         "priority": true,
-        "L0": "NCONF Certificate Course on Organic Farming",
-        "L1": "NPOP Certified Organic Inspector",
-        "L2": "GLOBALG.A.P. IFA Certified Farm Auditor",
-        "L3": "USDA NOP Accredited Organic Inspector (IOIA)",
+        "L0": "PECB ISO 14001 Foundation (Environment)",
+        "L1": "PECB ISO 22000 Foundation (Food Safety)",
+        "L2": "SQF Systems: Primary Production exam",
+        "L3": "PECB ISO 14001 Lead Auditor (Provisional)",
         "topCTC": 16,
         "openings": null,
         "focus": "Organic standards, farm audits, export compliance, sustainability assurance and emerging agricultural carbon markets.",
@@ -2973,11 +3318,7 @@
         "resources": [
           "agriAddendum"
         ],
-        "certifications": [
-          "NPOP Certified Organic Inspector · APEDA · ₹25,000 · ₹5–11 LPA",
-          "USDA NOP Accredited Organic Inspector · IOIA · ₹90,000 · ₹7–14 LPA",
-          "GLOBALG.A.P. IFA Certified Farm Auditor · ₹70,000 · ₹6–13 LPA"
-        ],
+        "certifications": [],
         "role": "Organic Farm Consultant / Sustainability Auditor / Carbon-Market Analyst",
         "startLPA": 5,
         "studentTarget": 15,
@@ -2986,14 +3327,20 @@
           "hyd": 0,
           "total": 15
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 3,
           "hyd": 0,
-          "total": 2
+          "total": 3
         },
-        "alt": {
-          "L2": "Rainforest Alliance Sustainable Agriculture Standard Auditor",
-          "L3": "ISO 14064 GHG Lead Verifier"
+        "certsPlanned": {
+          "vza": 48,
+          "hyd": 0,
+          "total": 48
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
         }
       }
     ],
@@ -3124,7 +3471,7 @@
         ]
       }
     ],
-    "policyNote": "Source reconciliation: the addendum summary states 31 credentials, while its six domain tables enumerate 28 named certifications. The L0–L3 pathway shown here follows the level-wise pathway plan; fee and salary bands are quoted from the addendum tables where the same credential appears.",
+    "policyNote": "The L0–L3 pathway shown here follows the Global Certification Plan 2026–2030: India-only, course-based and experience-only items in the addendum were replaced by an active global certification at the same level. Fee and salary bands are quoted from the addendum tables only where the same credential still appears.",
     "tiers": [
       {
         "tier": "Premium · Specialist tracks",
@@ -3185,58 +3532,93 @@
         "items": [
           "Agronomy, biology and soil basics",
           "Food safety and farm systems orientation",
-          "Explore six specialization tracks",
-          "Core digital and field-data skills"
+          "Choose one of six career pathways",
+          "L0 foundation certification"
         ]
       },
       {
-        "label": "Year 2 · Track selection",
-        "focus": "Select a domain and begin practical field or laboratory work.",
+        "label": "Year 2 · Associate",
+        "focus": "Begin practical field or laboratory work in the chosen pathway.",
         "items": [
-          "Choose one of six domains",
           "Field, lab or supply-chain exposure",
           "Build technical portfolio evidence",
-          "Plan provider, exam and budget"
+          "Plan exam bookings and budget",
+          "L1 associate certification"
         ]
       },
       {
-        "label": "Year 3 · Core credentials",
-        "focus": "Start the recommended certification pair for the selected domain.",
+        "label": "Year 3 · Professional",
+        "focus": "Reach professional level and complete the regular-degree norm.",
         "items": [
-          "Complete first core industry credential",
-          "Add a second relevant core credential",
           "Domain internship or supervised practice",
-          "Document competency evidence"
+          "Document competency evidence",
+          "L2 professional certification",
+          "Regular degree norm complete: 3 global certifications"
         ]
       },
       {
-        "label": "Year 4 · Advanced credentials",
-        "focus": "Complete advanced certification and placement preparation.",
+        "label": "Year 4 · Specialist",
+        "focus": "Complete the honors level and placement preparation.",
         "items": [
-          "Complete advanced credential(s)",
-          "Target minimum two credentials across Years 3–4",
           "Industry capstone and employer engagement",
-          "Prepare for mapped roles and interviews"
+          "Prepare for mapped roles and interviews",
+          "L3 specialist certification (honors degree)",
+          "Honors degree norm: 4 global certifications"
         ]
       }
     ],
-    "students": {
-      "vza": 120,
-      "hyd": 0,
-      "total": 120
-    },
-    "facultyPlan": {
-      "vza": 12,
-      "hyd": 0,
-      "total": 12
-    },
+    "duration": 4,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      },
+      {
+        "k": "L3",
+        "label": "Specialist"
+      }
+    ],
     "levelYears": [
       "Year 1",
       "Year 2",
       "Year 3",
       "Year 4"
     ],
-    "campusNote": "VZA campus only"
+    "norm": {
+      "regular": 3,
+      "honors": 4,
+      "allHonors": false
+    },
+    "normText": "Regular degree: 3 global certifications (L0 to L2) · Honors degree: 4 (L0 to L3)",
+    "campusNote": "VZA campus only",
+    "students": {
+      "vza": 120,
+      "hyd": 0,
+      "total": 120
+    },
+    "honors": {
+      "vza": 24,
+      "hyd": 0,
+      "total": 24
+    },
+    "certsPlanned": {
+      "vza": 384,
+      "hyd": 0,
+      "total": 384
+    },
+    "facultyPlan": {
+      "vza": 6,
+      "hyd": 0,
+      "total": 6
+    }
   },
   {
     "id": "barch",
@@ -3244,13 +3626,13 @@
     "short": "B.Arch",
     "accent": "#0F766E",
     "cohort": 80,
-    "faculty": 7,
+    "faculty": 6,
     "averageCTC": null,
     "topCTC": null,
     "topCTCLabel": "To be notified",
     "salarySourceDate": "Salary bands not yet published",
     "openingsAvailable": false,
-    "tagline": "Five-year architecture programme · six career pathways · Autodesk, LEED, IGBC, buildingSMART, Rhino, V-Ray and Esri certifications across BIM, computational design, sustainability, visualization, urban planning and interiors.",
+    "tagline": "Five-year architecture programme · six career pathways · Autodesk, LEED, WELL, buildingSMART, Unity and Esri certifications across BIM, computational design, sustainability, visualization, urban planning and interiors.",
     "domains": [
       {
         "priority": true,
@@ -3290,20 +3672,31 @@
           "buildingSmart"
         ],
         "domain": "BIM & Digital Architecture",
-        "L0": "Autodesk Certified User: Revit",
-        "L1": "ArchiCAD BIM Certification",
-        "L2": "Autodesk Certified Professional: Revit for Architectural Design",
-        "L3": "BIM Manager Certification (buildingSMART)",
         "students": {
           "vza": 20,
           "hyd": 0,
           "total": 20
         },
-        "facultyPlan": {
-          "vza": 2,
+        "honors": {
+          "vza": 4,
           "hyd": 0,
-          "total": 2
+          "total": 4
         },
+        "certsPlanned": {
+          "vza": 84,
+          "hyd": 0,
+          "total": 84
+        },
+        "facultyPlan": {
+          "vza": 1,
+          "hyd": 0,
+          "total": 1
+        },
+        "L0": "Autodesk Certified User: Revit",
+        "L1": "buildingSMART Professional Certification - Foundation",
+        "L2": "Autodesk Certified Professional: AutoCAD",
+        "L3": "Autodesk Certified Professional: Revit for Architectural Design",
+        "L4": "Autodesk Certified Professional: BIM Management for Building Design",
         "studentTarget": 20
       },
       {
@@ -3344,20 +3737,31 @@
           "rhinoMcNeel"
         ],
         "domain": "Parametric & Computational Design",
-        "L0": "Autodesk Certified User: AutoCAD",
-        "L1": "Autodesk Certified Professional: AutoCAD",
-        "L2": "Rhino Training Certificate (McNeel)",
-        "L3": "Rhino & Grasshopper Certification",
         "students": {
           "vza": 12,
           "hyd": 0,
           "total": 12
+        },
+        "honors": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 50,
+          "hyd": 0,
+          "total": 50
         },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
+        "L0": "Autodesk Certified User: AutoCAD",
+        "L1": "Autodesk Certified User: Fusion",
+        "L2": "PCEP - Certified Entry-Level Python Programmer",
+        "L3": "Autodesk Certified Professional: AutoCAD",
+        "L4": "Autodesk Certified Professional: Revit for Architectural Design",
         "studentTarget": 12
       },
       {
@@ -3398,20 +3802,31 @@
           "igbc"
         ],
         "domain": "Sustainable Architecture & LEED",
-        "L0": "Autodesk Certified User: Revit",
-        "L1": "LEED Green Associate",
-        "L2": "IGBC Accredited Professional",
-        "L3": "LEED AP BD+C",
         "students": {
           "vza": 15,
           "hyd": 0,
           "total": 15
+        },
+        "honors": {
+          "vza": 3,
+          "hyd": 0,
+          "total": 3
+        },
+        "certsPlanned": {
+          "vza": 63,
+          "hyd": 0,
+          "total": 63
         },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
+        "L0": "Autodesk Certified User: Revit",
+        "L1": "LEED Green Associate",
+        "L2": "WELL AP (IWBI)",
+        "L3": "LEED AP BD+C",
+        "L4": "LEED AP O+M",
         "studentTarget": 15
       },
       {
@@ -3452,20 +3867,31 @@
           "chaosVray"
         ],
         "domain": "Visualization & VR/AR",
-        "L0": "Autodesk Certified User: 3ds Max",
-        "L1": "Lumion Certified Professional",
-        "L2": "V-Ray Certified Professional (Chaos)",
-        "L3": "Unreal Authorized Training: Architectural Visualization",
         "students": {
           "vza": 12,
           "hyd": 0,
           "total": 12
+        },
+        "honors": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 50,
+          "hyd": 0,
+          "total": 50
         },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
+        "L0": "Autodesk Certified User: 3ds Max",
+        "L1": "Adobe Certified Professional: Visual Design (Photoshop)",
+        "L2": "Unity Certified User: Artist",
+        "L3": "Unity Certified Associate: Artist",
+        "L4": "Unity Certified Professional: Artist",
         "studentTarget": 12
       },
       {
@@ -3506,20 +3932,31 @@
           "esriTraining"
         ],
         "domain": "Urban Planning & Design",
-        "L0": "Autodesk Certified User: AutoCAD",
-        "L1": "Autodesk Certified Professional: AutoCAD",
-        "L2": "Esri ArcGIS Pro Foundation",
-        "L3": "Urban Planning Certification (ITPI / SPA)",
         "students": {
           "vza": 12,
           "hyd": 0,
           "total": 12
+        },
+        "honors": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 50,
+          "hyd": 0,
+          "total": 50
         },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
+        "L0": "Autodesk Certified User: AutoCAD",
+        "L1": "LEED Green Associate",
+        "L2": "Esri ArcGIS Pro Foundation",
+        "L3": "Autodesk Certified Professional: AutoCAD",
+        "L4": "LEED AP ND (Neighborhood Development)",
         "studentTarget": 12
       },
       {
@@ -3560,20 +3997,31 @@
           "chaosVray"
         ],
         "domain": "Interior Design Technology",
-        "L0": "Autodesk Certified User: 3ds Max",
-        "L1": "Autodesk Certified Professional: AutoCAD",
-        "L2": "V-Ray Certified Professional (Chaos)",
-        "L3": "Autodesk Certified Professional: Revit for Architectural Design",
         "students": {
           "vza": 9,
           "hyd": 0,
           "total": 9
+        },
+        "honors": {
+          "vza": 2,
+          "hyd": 0,
+          "total": 2
+        },
+        "certsPlanned": {
+          "vza": 38,
+          "hyd": 0,
+          "total": 38
         },
         "facultyPlan": {
           "vza": 1,
           "hyd": 0,
           "total": 1
         },
+        "L0": "Autodesk Certified User: 3ds Max",
+        "L1": "Autodesk Certified Professional: AutoCAD",
+        "L2": "LEED Green Associate",
+        "L3": "Autodesk Certified Professional: Revit for Architectural Design",
+        "L4": "LEED AP ID+C",
         "studentTarget": 9
       }
     ],
@@ -3722,32 +4170,82 @@
         ]
       },
       {
-        "label": "Years 4–5 · Specialist",
-        "focus": "Specialise, complete practical training and the thesis.",
+        "label": "Year 4 · Specialist",
+        "focus": "Specialise and complete the regular-degree norm.",
         "items": [
           "Professional practice / internship",
+          "Advanced pathway studio",
+          "Portfolio development",
+          "L3 specialist certification"
+        ]
+      },
+      {
+        "label": "Year 5 · Expert",
+        "focus": "Complete the thesis and prepare for practice.",
+        "items": [
           "Pathway-based thesis project",
           "Portfolio and placement preparation",
-          "L3 specialist certification"
+          "Professional practice readiness",
+          "L4 expert certification (honors degree)"
         ]
       }
     ],
+    "duration": 5,
+    "levels": [
+      {
+        "k": "L0",
+        "label": "Foundation"
+      },
+      {
+        "k": "L1",
+        "label": "Associate"
+      },
+      {
+        "k": "L2",
+        "label": "Professional"
+      },
+      {
+        "k": "L3",
+        "label": "Specialist"
+      },
+      {
+        "k": "L4",
+        "label": "Expert"
+      }
+    ],
+    "levelYears": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4",
+      "Year 5"
+    ],
+    "norm": {
+      "regular": 4,
+      "honors": 5,
+      "allHonors": false
+    },
+    "normText": "Regular degree: 4 global certifications (L0 to L3) · Honors degree: 5 (L0 to L4)",
+    "campusNote": "VZA campus only",
     "students": {
       "vza": 80,
       "hyd": 0,
       "total": 80
     },
-    "facultyPlan": {
-      "vza": 7,
+    "honors": {
+      "vza": 15,
       "hyd": 0,
-      "total": 7
+      "total": 15
     },
-    "levelYears": [
-      "Year 1",
-      "Year 2",
-      "Year 3",
-      "Years 4–5"
-    ],
-    "campusNote": "VZA campus only"
+    "certsPlanned": {
+      "vza": 335,
+      "hyd": 0,
+      "total": 335
+    },
+    "facultyPlan": {
+      "vza": 6,
+      "hyd": 0,
+      "total": 6
+    }
   }
 ]

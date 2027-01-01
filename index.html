@@ -80,6 +80,7 @@
   .lvl-badge.lv1{ border-color:#D1FAE5; background:#ECFDF5; }
   .lvl-badge.lv2{ border-color:#FDE68A; background:#FFFBEB; }
   .lvl-badge.lv3{ border-color:#FCE4E8; background:#FEF2F4; }
+  .lvl-badge.lv4{ border-color:#DDD6FE; background:#F5F3FF; }
   .lvl-badge .k{
     font-size:.6rem; font-weight:800; letter-spacing:.08em;
     padding:.1rem .35rem; border-radius:4px; color:#FFFFFF;
@@ -88,6 +89,7 @@
   .lvl-badge.lv1 .k{ background:#047857; }
   .lvl-badge.lv2 .k{ background:#B45309; }
   .lvl-badge.lv3 .k{ background:#9F1239; }
+  .lvl-badge.lv4 .k{ background:#5B21B6; }
   .lvl-badge .v{
     font-size:.7rem; color:#0F172A; font-weight:600; line-height:1.15;
     overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
@@ -234,6 +236,7 @@
   .cert-line.lv1{ background:#ECFDF5; border-color:#D1FAE5; }
   .cert-line.lv2{ background:#FFFBEB; border-color:#FDE68A; }
   .cert-line.lv3{ background:#FEF2F4; border-color:#FCE4E8; }
+  .cert-line.lv4{ background:#F5F3FF; border-color:#DDD6FE; }
   .cert-line .k{
     font-size:.58rem; font-weight:800; letter-spacing:.06em; color:#FFFFFF;
     padding:.05rem .3rem; border-radius:4px; flex-shrink:0;
@@ -242,6 +245,7 @@
   .cert-line.lv1 .k{ background:#047857; }
   .cert-line.lv2 .k{ background:#B45309; }
   .cert-line.lv3 .k{ background:#9F1239; }
+  .cert-line.lv4 .k{ background:#5B21B6; }
   .cert-line .v{
     font-size:.72rem; font-weight:600; color:#0F172A;
     min-width:0; line-height:1.3;
@@ -567,6 +571,7 @@
   .cg-arc-0{ animation-delay:.4s; }
   .cg-arc-1{ animation-delay:1.3s; }
   .cg-arc-2{ animation-delay:2.2s; }
+  .cg-arc-3{ animation-delay:3.1s; }
   .cg-node{
     opacity:0; transform-origin:center;
     animation: cgNodePop .6s cubic-bezier(.5,1.7,.5,1) forwards;
@@ -575,6 +580,7 @@
   .cg-node-1{ animation-delay:.9s; }
   .cg-node-2{ animation-delay:1.8s; }
   .cg-node-3{ animation-delay:2.7s; }
+  .cg-node-4{ animation-delay:3.6s; }
   .cg-ring{ animation: cgRingExpand 2.5s ease-in-out infinite; }
   .cg-label{
     opacity:0;
@@ -584,6 +590,7 @@
   .cg-label-1{ animation-delay:1.4s; }
   .cg-label-2{ animation-delay:2.3s; }
   .cg-label-3{ animation-delay:3.2s; }
+  .cg-label-4{ animation-delay:4.1s; }
 
   /* Cert level detail card */
   .lv-detail{
@@ -673,10 +680,12 @@
   .mi-cert-cell.l1 .lvl-tag{ background:#047857; }
   .mi-cert-cell.l2 .lvl-tag{ background:#B45309; }
   .mi-cert-cell.l3 .lvl-tag{ background:#9F1239; }
+  .mi-cert-cell.l4 .lvl-tag{ background:#5B21B6; }
   .mi-cert-cell.l0{ background:#EFF6FF40; }
   .mi-cert-cell.l1{ background:#ECFDF540; }
   .mi-cert-cell.l2{ background:#FFFBEB40; }
   .mi-cert-cell.l3{ background:#FEF2F440; }
+  .mi-cert-cell.l4{ background:#F5F3FF80; }
 
   /* Master index filter bar */
   .mi-filters{
@@ -798,6 +807,7 @@
   .cj-card.lv1{ background:#ECFDF5; border-color:#A7F3D0; }
   .cj-card.lv2{ background:#FFFBEB; border-color:#FDE68A; }
   .cj-card.lv3{ background:#FEF2F4; border-color:#FECDD3; }
+  .cj-card.lv4{ background:#F5F3FF; border-color:#DDD6FE; }
 
   .cj-level-badge{
     display:inline-flex; align-items:center;
@@ -809,11 +819,12 @@
   .cj-card.lv1 .cj-level-badge{ background:#047857; }
   .cj-card.lv2 .cj-level-badge{ background:#B45309; }
   .cj-card.lv3 .cj-level-badge{ background:#9F1239; }
+  .cj-card.lv4 .cj-level-badge{ background:#5B21B6; }
 
   .cj-cert-name{
     font-size:.7rem; font-weight:600; color:#0F172A; line-height:1.3;
     margin-top:5px;
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+    display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden;
     min-height:1.8rem;
   }
   .cert-or{
@@ -842,6 +853,7 @@
   .cj-card.lv1 .cj-cert-price{ background:#D1FAE5; color:#047857; }
   .cj-card.lv2 .cj-cert-price{ background:#FDE68A; color:#92400E; }
   .cj-card.lv3 .cj-cert-price{ background:#FCE4E8; color:#9F1239; }
+  .cj-card.lv4 .cj-cert-price{ background:#EDE9FE; color:#5B21B6; }
   .cj-cert-price.free{ background:#ECFDF5 !important; color:#047857 !important; }
 
   .cj-arrow{
@@ -917,7 +929,7 @@
     .cj-domain-name{ flex:1 1 60%; font-size:.9rem; }
     .cj-domain-stats{ flex-basis:100%; margin-top:0; }
     .cj-domain-stats > *{ font-size:.68rem; padding:.16rem .5rem; }
-    .cj-flow{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; overflow:visible; }
+    .cj-flow{ display:grid; grid-template-columns:repeat(var(--lv,4),minmax(0,1fr)); gap:8px; overflow:visible; }
     .cj-arrow{ display:none; }
     .cj-card{ min-width:0; }
     .cj-cert-name{ font-size:.76rem; -webkit-line-clamp:3; min-height:0; }
@@ -1142,6 +1154,9 @@
   .cj-targets td{ font-weight:800; font-size:.74rem; }
   .cj-targets td.vza{ color:#1D4ED8; } .cj-targets td.hyd{ color:#9F1239; }
   .cj-targets td.tot{ color:#0F172A; background:#F5F6F8; }
+  .cj-who{ display:block; font-size:.54rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#6B7280; margin-top:1px; }
+  .norm-banner{ background:#B91C1C; color:#FFFFFF; border-radius:10px; padding:.6rem .9rem; font-size:.8rem; font-weight:700; line-height:1.45; }
+  .norm-banner span{ font-weight:500; opacity:.92; }
   .cj-targets td.zero{ color:#C2C7CF; font-weight:600; }
 
   /* ── Target tables: programme × campus, and pathway × level plan ── */
@@ -1286,7 +1301,7 @@
       </h1>
       <p class="mt-5 text-ink-600 text-lg max-w-2xl leading-relaxed">
         Level-wise certification pathways for seven KLEF undergraduate programs —
-        37 career pathways with industry certifications at every level (L0 to L3) and no MOOC courses,
+        37 career pathways with one global certification at every level (one level per year) and no MOOC courses,
         campus-wise student and faculty targets, hiring sectors and role maps.
       </p>
       <div class="mt-6 flex flex-wrap items-center gap-3">
@@ -1300,9 +1315,11 @@
 
     <div class="lg:col-span-4 grid grid-cols-2 gap-3">
       <div class="kpi"><div class="label">UG Programs</div><div class="val"><span data-counter="7">0</span></div><div class="sub">BBA · BCA · B.Com · Law · Animation · Agriculture · Architecture</div></div>
-      <div class="kpi"><div class="label">Career Pathways</div><div class="val"><span data-counter="37">0</span></div><div class="sub">Industry certifications, L0 to L3 · no MOOCs</div></div>
-      <div class="kpi"><div class="label">Target Students</div><div class="val"><span data-counter="860">0</span></div><div class="sub">VZA 668 · HYD 192</div></div>
-      <div class="kpi"><div class="label">Target Faculty</div><div class="val"><span data-counter="72">0</span></div><div class="sub">VZA 56 · HYD 16</div></div>
+      <div class="kpi"><div class="label">Career Pathways</div><div class="val"><span data-counter="37">0</span></div><div class="sub">One global certification per level · no MOOCs</div></div>
+      <div class="kpi"><div class="label">Target Students</div><div class="val"><span data-counter="860">0</span></div><div class="sub">VZA 692 · HYD 168</div></div>
+      <div class="kpi"><div class="label">Target Faculty</div><div class="val"><span data-counter="54">0</span></div><div class="sub">VZA 37 · HYD 17 · 1 per 180 certifications</div></div>
+      <div class="kpi"><div class="label">Certifications Planned</div><div class="val"><span data-counter="2508">0</span></div><div class="sub">VZA 2,138 · HYD 370</div></div>
+      <div class="kpi"><div class="label">Honors Students</div><div class="val"><span data-counter="268">0</span></div><div class="sub">Planned at 20% · all B.Com (Hons)</div></div>
     </div>
   </div>
 </section>
@@ -1377,7 +1394,7 @@
       <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T06</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">PMP / CAPM or Scrum (PSM I)</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> Capstone / Venture</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> BBA Project Management &amp; Operations (CAPM → Scrum → PMP progression)</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-success">L1 CAPM · L2 PSM I · L3 PMP</span><span class="pill">Moderate → Advanced*</span></div></article>
       <article class="surface-inset p-4"><div class="flex items-center justify-between"><span class="pill pill-priority">T06</span><span class="text-[10px] font-semibold text-ink-500">Certification window</span></div><h3 class="font-semibold text-ink-900 mt-3">Domain capstone certificate</h3><p class="text-[12px] text-ink-600 mt-2"><strong>Prepared by:</strong> CP-2</p><p class="text-[11px] text-ink-600 mt-2"><strong>UG match:</strong> All programs · mapped to the domain's capstone / project credential</p><div class="mt-2 flex flex-wrap gap-1"><span class="pill pill-warn">L2 applied · L3 specialist</span><span class="pill">Advanced · rubric-based</span></div></article>
     </div>
-    <div class="surface-inset p-3 mt-4 text-[11px] text-ink-600"><strong>UG level crosswalk:</strong> L0 = foundation; L1 = associate; L2 = professional; L3 = specialist. Difficulty is an indicative planning estimate, not the credential provider's official rating. Match only to the listed relevant domains; a crosswalk does not add the credential to a program's approved curriculum. <strong>*PMP:</strong> advanced and subject to PMI experience eligibility; CAPM or PSM I is the student-stage alternative.</div>
+    <div class="surface-inset p-3 mt-4 text-[11px] text-ink-600"><strong>UG level crosswalk:</strong> L0 = foundation; L1 = associate; L2 = professional; L3 = specialist; L4 = expert. Difficulty is an indicative planning estimate, not the credential provider's official rating. Match only to the listed relevant domains; a crosswalk does not add the credential to a program's approved curriculum. <strong>*PMP:</strong> advanced and subject to PMI experience eligibility; CAPM or PSM I is the student-stage alternative.</div>
     <p class="text-[11px] text-ink-500 mt-3">Credential names and trimester/course mappings are from the linked Y26 MBA pathway. Verify provider availability, exam requirements and fees before enrollment.</p>
   </div>
 </section>
@@ -1738,6 +1755,20 @@ function certLink(name){
   if(!name) return '#';
   if(CERT_LINKS[name]) return CERT_LINKS[name];
   const k = name.toLowerCase();
+  // Awarding bodies in the Global Certification Plan 2026–2030 (checked before the generic vendor heuristics)
+  if(/^pecb/.test(k))                  return 'https://pecb.com/';
+  if(/^it specialist/.test(k))         return 'https://certiport.pearsonvue.com/';
+  if(/^comptia/.test(k))               return 'https://www.comptia.org/en-us/certifications/';
+  if(/^cisi\b/.test(k))                return 'https://www.cisi.org/';
+  if(/\(fmi level/.test(k))            return 'https://fminstitute.com/';
+  if(/^iassc/.test(k))                 return 'https://iassc.org/';
+  if(/^oracle/.test(k))                return 'https://education.oracle.com/';
+  if(/\(ccma\)/.test(k))               return 'https://ncmahq.org/ccma';
+  if(/^oceg/.test(k))                  return 'https://www.oceg.org/certifications/';
+  if(/^epo\b/.test(k))                 return 'https://www.epo.org/';
+  if(/^highfield/.test(k))             return 'https://www.highfieldqualifications.com/';
+  if(/^sqf\b/.test(k))                 return 'https://www.sqfi.com/';
+  if(/^well ap/.test(k))               return 'https://www.wellcertified.com/';
   // Vendor heuristics
   if(/aws|amazon/.test(k))            return 'https://aws.amazon.com/certification/';
   if(/azure|az-\d|microsoft|dp-\d|sc-\d|ms-\d/.test(k))  return 'https://learn.microsoft.com/en-us/credentials/';
@@ -2067,7 +2098,9 @@ function certDisplay(name, branch, color){
 
 /* Either/or options at one level: the listed credential plus its same-level alternative */
 function certOptions(d, k){ return [d[k], d.alt && d.alt[k]].filter(Boolean); }
-function allCertNames(d){ return ['L0','L1','L2','L3'].flatMap(k=>certOptions(d,k)); }
+function allCertNames(d){ return LEVEL_KEYS.flatMap(k=>certOptions(d,k)); }
+/* Who takes level i of programme b: the last level is the honors level. */
+function levelWho(b, i){ return b.norm.allHonors ? 'All students' : (i===b.levels.length-1 ? 'Honors only' : 'Regular + Honors'); }
 const CERT_OR = '<span class="cert-or">or</span>';
 function certPair(d, k, b, color){
   const opts = certOptions(d,k);
@@ -2109,7 +2142,8 @@ function targetsOverviewHTML(){
     <div>
       <div class="eyebrow"><span class="dot"></span> Targets · 2026 – 2030</div>
       <h2 class="display text-3xl text-ink-900 mt-2">Student and faculty targets by program and campus</h2>
-      <p class="text-sm text-ink-600 mt-1.5">BBA, BCA and B.Com are split VZA 60% / HYD 40%. The other programs run at the VZA campus only. Select a row to open its pathways.</p>
+      <p class="text-sm text-ink-600 mt-1.5">BBA, BCA and B.Sc Animation are split VZA 60% / HYD 40%. B.Com (Hons), BBA-LLB, B.Sc Agriculture and B.Arch run at the VZA campus only. Faculty is 1 per 180 certifications (60 students × 3), worked out for each pathway on each campus and rounded up. Select a row to open its pathways.</p>
+      <div class="norm-banner mt-3">Mandatory global certifications <span>· 3-year: Regular 2, Honors 3 · 4-year: Regular 3, Honors 4 · 5-year: Regular 4, Honors 5 · Honors students planned at 20% (all B.Com Hons students) · ${fmt(T.certs)} certifications planned</span></div>
     </div>
     <div class="t-legend">
       <span><i style="background:#1D4ED8"></i> VZA · Vijayawada</span>
@@ -2135,7 +2169,7 @@ function targetsOverviewHTML(){
             <td class="t-name">
               <div class="t-prog">
                 <span class="dicon" style="--ac:${b.accent};background:${b.accent}14;border-color:${b.accent}33;color:${b.accent}">${icon(branchIconKey(b.id))}</span>
-                <span class="min-w-0"><span class="block">${b.name}</span><span class="t-sub">${b.short} · <span class="t-only-m">${b.domains.length} pathways · </span>${b.campusNote}</span></span>
+                <span class="min-w-0"><span class="block">${b.name}</span><span class="t-sub">${b.short} · <span class="t-only-m">${b.domains.length} pathways · </span>${b.campusNote} · ${b.duration}-year · ${b.norm.allHonors?`all students ${b.norm.honors}`:`Regular ${b.norm.regular} / Honors ${b.norm.honors}`} certifications</span></span>
               </div>
             </td>
             <td class="t-num t-hide-m">${b.domains.length}</td>
@@ -2179,7 +2213,7 @@ function certAnimSection(b){
   // Use provider-price heuristics only for legacy chapters; policy chapters show source cost lists.
   let totalUsd = 0, totalInr = 0;
   if(!b.policyYears) b.domains.forEach(d=>{
-    [d.L0,d.L1,d.L2,d.L3].forEach(c=>{
+    b.levels.map(l=>d[l.k]).forEach(c=>{
       const p = CERT_PRICES[c];
       if(p){ totalUsd += p.usd||0; totalInr += p.inr||0; }
     });
@@ -2189,12 +2223,7 @@ function certAnimSection(b){
   // Render compact L0→L3 row for one domain
   function rowHTML(d, idx){
     const ic = getIconKey(d.domain, b.id);
-    const levels = [
-      { k:'L0', cls:'lv0', cert:d.L0, color:'#1D4ED8' },
-      { k:'L1', cls:'lv1', cert:d.L1, color:'#047857' },
-      { k:'L2', cls:'lv2', cert:d.L2, color:'#B45309' },
-      { k:'L3', cls:'lv3', cert:d.L3, color:'#9F1239' },
-    ];
+    const levels = b.levels.map(l=>({ k:l.k, cls:l.cls, cert:d[l.k], color:l.color }));
     const totalDomainInr = b.policyYears ? null : levels.reduce((s,l)=>{
       const p = CERT_PRICES[l.cert]; return s + (p?.inr || 0);
     }, 0);
@@ -2211,11 +2240,13 @@ function certAnimSection(b){
           <thead><tr><th></th><th>VZA</th><th>HYD</th><th>Total</th></tr></thead>
           <tbody>
             <tr><th>Students</th><td class="vza">${d.students.vza}</td><td class="hyd${d.students.hyd?'':' zero'}">${d.students.hyd}</td><td class="tot">${d.students.total}</td></tr>
+            <tr><th>Honors</th><td class="vza">${d.honors.vza}</td><td class="hyd${d.honors.hyd?'':' zero'}">${d.honors.hyd}</td><td class="tot">${d.honors.total}</td></tr>
+            <tr><th>Certs</th><td class="vza">${d.certsPlanned.vza}</td><td class="hyd${d.certsPlanned.hyd?'':' zero'}">${d.certsPlanned.hyd}</td><td class="tot">${d.certsPlanned.total}</td></tr>
             <tr><th>Faculty</th><td class="vza${d.facultyPlan.vza?'':' zero'}">${d.facultyPlan.vza}</td><td class="hyd${d.facultyPlan.hyd?'':' zero'}">${d.facultyPlan.hyd}</td><td class="tot">${d.facultyPlan.total}</td></tr>
           </tbody>
         </table>
       </div>
-      <div class="cj-flow">
+      <div class="cj-flow" style="--lv:${levels.length}">
         ${levels.map((lv,i)=>{
           const opts = certOptions(d, lv.k);
           const certName = lv.cert || opts[0] || 'No credential specified in source pathway';
@@ -2225,10 +2256,10 @@ function certAnimSection(b){
           const optHTML = opts.length
             ? opts.map(c=> `<a href="${certLink(c)}" target="_blank" rel="noopener" class="cj-cert-name" title="Open ${c.replace(/"/g,'&quot;')}">${c}</a>`).join('<div class="cj-or">or</div>')
             : `<div class="cj-cert-name">${certName}</div>`;
-          const certCard = `<div class="cj-card ${lv.cls}" title="${opts.length>1?'Complete either one of these two credentials':''}"><span class="cj-level-badge">${lv.k}${opts.length>1?' · ANY ONE':''}</span>${optHTML}<div class="cj-cert-foot"${(p||isFree)?'':' hidden'}><span class="cj-cert-price ${isFree?'free':''}" title="${opts.length>1&&!b.policyYears?'Reference fee for the first option':''}">${opts.length>1&&!b.policyYears?'Option 1 · ':''}${inrLabel}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></div>`;
+          const certCard = `<div class="cj-card ${lv.cls}" title="${opts.length>1?'Complete either one of these two credentials':''}"><span class="cj-level-badge">${lv.k}${opts.length>1?' · ANY ONE':''}</span><span class="cj-who">${levelWho(b,i)}</span>${optHTML}<div class="cj-cert-foot"${(p||isFree)?'':' hidden'}><span class="cj-cert-price ${isFree?'free':''}" title="${opts.length>1&&!b.policyYears?'Reference fee for the first option':''}">${opts.length>1&&!b.policyYears?'Option 1 · ':''}${inrLabel}</span>${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}</div></div>`;
           return `
             ${certCard}
-            ${i<3?`<span class="cj-arrow">→</span>`:''}
+            ${i<levels.length-1?`<span class="cj-arrow">→</span>`:''}
           `;
         }).join('')}
       </div>
@@ -2241,9 +2272,9 @@ function certAnimSection(b){
         <!-- Header row -->
         <div class="flex items-start justify-between flex-wrap gap-4 mb-3">
           <div>
-            <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Career Pathway Visualizer · All ${b.domains.length} Domains · L0 → L3</div>
-              <h3 class="display text-xl text-ink-900 mt-1.5">Credential Journey: Foundations → Specialist</h3>
-            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with a mapped L0→L3 path. Where a level lists two credentials, complete <strong class="text-ink-800">either one</strong>. No MOOC courses (NPTEL, SWAYAM, Coursera and similar) are used. Student and faculty targets are shown for each pathway by campus.</p>
+            <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Career Pathway Visualizer · All ${b.domains.length} Domains · L0 → ${b.levels.at(-1).k}</div>
+              <h3 class="display text-xl text-ink-900 mt-1.5">Credential Journey: Foundation → ${b.levels.at(-1).label}</h3>
+            <p class="text-xs text-ink-500 mt-1">Every pathway in <strong class="text-ink-800">${b.short}</strong> with one global certification at each level, one level in each year. <strong class="text-ink-800">${b.normText}.</strong> No MOOC or course-completion certificates (NPTEL, SWAYAM, Coursera and similar) are counted. Student, honors, certification and faculty targets are shown for each pathway by campus.</p>
           </div>
           <div class="drive-box flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
@@ -2255,7 +2286,7 @@ function certAnimSection(b){
           </div>
         </div>
 
-        <!-- ALL DOMAINS · Compact L0→L3 rows -->
+        <!-- ALL DOMAINS · Compact level rows -->
         <div class="cj-grid" id="cjGrid">
           ${b.domains.map((d,i)=>rowHTML(d,i)).join('')}
         </div>
@@ -2264,6 +2295,7 @@ function certAnimSection(b){
         <div class="cj-cost-summary">
           <div><div class="label">Target students · ${b.short}</div><div><strong>${b.students.total}</strong> · <span style="color:#1D4ED8;font-weight:700">VZA ${b.students.vza}</span> · <span style="color:#9F1239;font-weight:700">HYD ${b.students.hyd}</span></div></div>
           <div><div class="label">Target faculty · ${b.short}</div><div><strong>${b.facultyPlan.total}</strong> · <span style="color:#1D4ED8;font-weight:700">VZA ${b.facultyPlan.vza}</span> · <span style="color:#9F1239;font-weight:700">HYD ${b.facultyPlan.hyd}</span></div></div>
+          <div><div class="label">Certifications planned · ${b.short}</div><div><strong>${fmt(b.certsPlanned.total)}</strong> · ${b.honors.total} honors students</div></div>
           <div><div class="label">Pathways in ${b.short}</div><div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div></div>
           <div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">${b.campusNote}.<br>Tap any certification name to open its provider's page.</div>
         </div>
@@ -3020,107 +3052,146 @@ const BRANCHES = [
 ];
 
 /* PATHWAY-PLAN:START */
-/* Level-wise pathway plan 2026–2030 — the single source for pathway names, one certification per
-   level (no MOOC certificates), and campus-wise student / faculty targets.
+/* Global Certification Plan for UG Programmes 2026–2030 — the single source for pathway names,
+   one global certification per level (no MOOC / course-completion certificates) and campus-wise targets.
+   Norm: n = programme duration in years. Regular degree = n – 1 certifications, honors degree = n.
+   One level in each year: L0–L2 (3-year), L0–L3 (4-year), L0–L4 (5-year); the last level is the honors level.
    Row: n = pathway, from = earlier domain name whose detail content is reused,
-        s = [VZA, HYD] target students, f = [VZA, HYD] target faculty, c = [L0, L1, L2, L3]. */
-const LEVEL_KEYS = ['L0','L1','L2','L3'];
+        s = [VZA, HYD] target students, c = one certification per level.
+   Honors students are planned at 20% of each pathway on each campus (all students for B.Com Hons).
+   Faculty = 1 per 180 certifications (60 students × 3), per pathway per campus, rounded up. */
+const LEVEL_KEYS = ['L0','L1','L2','L3','L4'];
 const LEVEL_META = [
   { k:'L0', label:'Foundation',   color:'#1D4ED8', cls:'lv0' },
   { k:'L1', label:'Associate',    color:'#047857', cls:'lv1' },
   { k:'L2', label:'Professional', color:'#B45309', cls:'lv2' },
   { k:'L3', label:'Specialist',   color:'#9F1239', cls:'lv3' },
+  { k:'L4', label:'Expert',       color:'#5B21B6', cls:'lv4' },
 ];
-const YEARS_4 = ['Year 1','Year 2','Year 3','Year 4'];
+const CERTS_PER_FACULTY = 180;
+const HONORS_SHARE = 0.2;
 const PLAN_ORDER = ['bba','bca','bcom','bballb','bsc','agri','barch'];
 const PATHWAY_PLAN = {
-  bba:{ campus:'VZA 60% / HYD 40%', years:YEARS_4, rows:[
-    { n:'Digital Marketing', from:'Digital Marketing & Social Media', s:[24,16], f:[1,1],
-      c:['Adobe Certified Professional: Visual Design (Photoshop)','OMCA - Online Marketing Certified Associate','Meta Certified Digital Marketing Associate','Meta Certified Media Buying Professional'] },
-    { n:'Business Analytics & Data', s:[27,18], f:[2,1],
-      c:['Microsoft Office Specialist: Excel Associate (MO-210)','CompTIA Data+ (DA0-002)','Salesforce Tableau Desktop Specialist','Microsoft PL-300 (Power BI Data Analyst)'] },
-    { n:'Finance & FinTech', s:[27,18], f:[2,1],
-      c:["NSE Academy NCFM Financial Markets: A Beginner's Module",'NISM Series V-A: Mutual Fund Distributors','FMVA - Financial Modeling & Valuation Analyst (CFI)','CFA Level I'] },
-    { n:'Project Management & Operations', s:[15,10], f:[1,1],
-      c:['Lean Six Sigma Yellow Belt','PMI CAPM - Certified Associate in Project Management','Professional Scrum Master I (PSM I)','PRINCE2 Practitioner'] },
-    { n:'Entrepreneurship & Strategy', s:[15,10], f:[1,1],
-      c:['Entrepreneurship and Small Business (ESB)','GInI Certified Innovation Associate (CInA)','GInI Certified Innovation Professional (CInP)','CAIA Level I'] },
+  bba:{ duration:3, campus:'VZA 60% / HYD 40%',
+    tagline:'3-year UG · 5 career pathways · Adobe, Meta, Microsoft, CompTIA, Tableau, CISI, PMI and Scrum.org certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.',
+    rows:[
+    { n:'Digital Marketing', from:'Digital Marketing & Social Media', s:[24,16],
+      c:['Adobe Certified Professional: Visual Design (Photoshop)','OMCA - Online Marketing Certified Associate','Meta Certified Digital Marketing Associate'] },
+    { n:'Business Analytics & Data', s:[27,18],
+      c:['Microsoft Office Specialist: Excel Associate (MO-210)','CompTIA Data+','Salesforce Certified Tableau Desktop Foundations'] },
+    { n:'Finance & FinTech', s:[27,18],
+      c:['CISI Fundamentals of Financial Services','CISI International Introduction to Investment','Advanced Financial Modeler - AFM (FMI Level 1)'] },
+    { n:'Project Management & Operations', s:[15,10],
+      c:['IASSC Lean Six Sigma Yellow Belt','PMI CAPM - Certified Associate in Project Management','Professional Scrum Master I (PSM I)'] },
+    { n:'Entrepreneurship & Strategy', s:[15,10],
+      c:['Entrepreneurship and Small Business (ESB)','Professional Scrum Product Owner I (PSPO I)','GInI Certified Innovation Associate (CInA)'] },
   ]},
-  bca:{ campus:'VZA 60% / HYD 40%', years:YEARS_4, rows:[
-    { n:'Full Stack Web Development', s:[27,18], f:[1,1],
-      c:['IT Specialist - HTML and CSS','IT Specialist - JavaScript','Oracle Certified Professional: Java SE 17 Developer','AWS Certified Developer - Associate'] },
-    { n:'Cloud Computing', s:[18,12], f:[1,1],
-      c:['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect - Associate','Google Cloud Associate Cloud Engineer','AWS Certified Solutions Architect - Professional'] },
-    { n:'AI / ML & Data Science', from:'AI/ML & Data Science', s:[18,12], f:[1,1],
-      c:['PCEP - Certified Entry-Level Python Programmer','CompTIA Data+ (DA0-002)','AWS Certified Machine Learning Engineer - Associate','Google Cloud Professional Machine Learning Engineer'] },
-    { n:'Cybersecurity', from:'Cybersecurity & Ethical Hacking', s:[15,10], f:[1,0],
-      c:['IT Specialist - Cybersecurity','CompTIA Security+','EC-Council CEH (Certified Ethical Hacker)','OffSec OSCP'] },
-    { n:'Mobile App Development', s:[15,10], f:[1,0],
-      c:['App Development with Swift Associate','App Development with Swift Certified User','Flutter Certified Application Developer (AFD-200)','GIAC Mobile Device Security Analyst (GMOB)'] },
-    { n:'Database & Backend Engineering', s:[15,10], f:[0,1],
-      c:['IT Specialist - Databases','Oracle Database SQL Certified Associate (1Z0-071)','MongoDB Associate Developer','Google Cloud Professional Cloud Database Engineer'] },
+  bca:{ duration:3, campus:'VZA 60% / HYD 40%',
+    tagline:'3-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and MongoDB certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.',
+    rows:[
+    { n:'Full Stack Web Development', s:[27,18],
+      c:['IT Specialist - HTML and CSS','IT Specialist - JavaScript','Oracle Java SE 21 Developer Professional (1Z0-830)'] },
+    { n:'Cloud Computing', s:[18,12],
+      c:['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect - Associate','Google Cloud Associate Cloud Engineer'] },
+    { n:'AI / ML & Data Science', from:'AI/ML & Data Science', s:[18,12],
+      c:['PCEP - Certified Entry-Level Python Programmer','CompTIA Data+','AWS Certified Machine Learning Engineer - Associate (MLA-C02)'] },
+    { n:'Cybersecurity', from:'Cybersecurity & Ethical Hacking', s:[15,10],
+      c:['IT Specialist - Cybersecurity','CompTIA Security+','EC-Council CEH (Certified Ethical Hacker)'] },
+    { n:'Mobile App Development', s:[15,10],
+      c:['App Development with Swift Associate','App Development with Swift Certified User','Flutter Certified Application Developer (AFD-200)'] },
+    { n:'Database & Backend Engineering', s:[15,10],
+      c:['IT Specialist - Databases','Oracle Database SQL Certified Associate (1Z0-071)','MongoDB Associate Developer'] },
   ]},
-  bcom:{ campus:'VZA 60% / HYD 40%', years:YEARS_4, rows:[
-    { n:'ACCA (UK) Track', s:[36,24], f:[6,3],
-      c:['ACCA Applied Knowledge (BT, MA, FA)','ACCA Applied Skills (LW, PM, TX, FR, AA, FM)','ACCA Strategic Professional Essentials (SBL, SBR)','ACCA Strategic Professional Options (two of AFM, APM, ATX, AAA)'] },
-    { n:'US CMA Track', s:[36,24], f:[5,4],
-      c:['Intuit Certified Bookkeeping Professional','IMA FMAA - Financial & Managerial Accounting Associate','US CMA Part 1 (FP&A)','US CMA Part 2 (Strategic Financial Management)'] },
+  bcom:{ duration:3, allHonors:true, campus:'VZA campus only',
+    tagline:'3-year honors degree · ACCA (UK) and US CMA tracks · 60 students each at the VZA campus · every student completes all three levels · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.',
+    rows:[
+    { n:'ACCA (UK) Track', s:[60,0],
+      c:['ACCA Applied Knowledge (BT, MA, FA)','ACCA Applied Skills (LW, PM, TX, FR, AA, FM)','ACCA Strategic Professional (SBL, SBR and two options)'] },
+    { n:'US CMA Track', s:[60,0],
+      c:['IMA FMAA - Financial & Managerial Accounting Associate','US CMA Part 1 (FP&A)','US CMA Part 2 (Strategic Financial Management)'] },
   ]},
-  bballb:{ campus:'VZA campus only', years:['Years 1–2','Year 3','Year 4','Year 5'], rows:[
-    { n:'Corporate & Commercial Law', s:[30,0], f:[2,0],
-      c:['ICSI Certificate Course on Commercial Contract Management','CSEET - Company Secretary Executive Entrance Test (ICSI)','NISM Series III-A: Securities Intermediaries Compliance','Mergers & Acquisitions Certificate (NSE Academy)'] },
-    { n:'Intellectual Property Rights', s:[20,0], f:[1,0],
-      c:['ILI Online Certificate: IPR & IT in the Internet Age','ICSI Certificate Course on IPR','Trade Marks Agent Examination (CGPDTM)','ILI Post Graduate Diploma in IPR Law'] },
-    { n:'Cyber Law & Data Privacy', s:[20,0], f:[1,0],
-      c:['ILI Online Certificate in Cyber Laws','DSCI Certified Privacy Professional (DCPP)','CIPP (IAPP)','PECB ISO/IEC 27701 Lead Implementer'] },
-    { n:'ADR & Arbitration', s:[15,0], f:[1,0],
-      c:['Ciarb Introduction to Alternative Dispute Resolution','40-hour Mediation Training (IIAM)','Ciarb Module 1: International Arbitration','SIMI Accredited Mediator (Level 1)'] },
-    { n:'Taxation & Compliance', s:[20,0], f:[1,0],
-      c:['Tally Prime with GST','ICMAI Certificate Course on GST','ICSI Corporate Compliance Certificate','ADIT - Advanced Diploma in International Taxation (CIOT)'] },
-    { n:'Legal Technology', s:[15,0], f:[1,0],
-      c:['Manupatra / SCC Online Legal Research Certification','IT Specialist - Artificial Intelligence','Relativity Certified Pro (RelativityOne Review)','CEDS - Certified E-Discovery Specialist (ACEDS)'] },
+  bballb:{ duration:5, campus:'VZA campus only',
+    policyYears:[
+      {label:'Year 1 · Foundation',focus:'Build the combined business and law base.',items:['Constitutional, contract and tort law','Business economics, accounting and management','Legal research and writing','L0 foundation certification']},
+      {label:'Year 2 · Associate',focus:'Extend the law base and choose a career pathway.',items:['Company law and ethics introduction','Moot court and legal drafting basics','Choose one of six career pathways','L1 associate certification']},
+      {label:'Year 3 · Core practice',focus:'Move into core legal study and field exposure.',items:['Company, partnership and labour law','Civil procedure and criminal law','Legal internship with law firms','L2 professional certification']},
+      {label:'Year 4 · Specialization',focus:'Specialise in the chosen pathway and complete the regular-degree norm.',items:['Specialist-track electives','Drafting, moot court and client-counselling clinics','Law-firm or in-house internship','L3 specialist certification']},
+      {label:'Year 5 · Practice readiness',focus:'Apply specialist skills and prepare for career entry.',items:['Advanced moot court and client counselling','Corporate law firm internship','Placement preparation and bar readiness','L4 expert certification (honors degree)']},
+    ],
+    rows:[
+    { n:'Corporate & Commercial Law', s:[30,0],
+      c:['PECB ISO 37001 Foundation (Anti-Bribery)','Commercial and Contract Management Associate (CCMA)','OCEG GRC Professional (GRCP)','OCEG GRC Auditor (GRCA)','PECB ISO 37001 Lead Auditor (Provisional)'] },
+    { n:'Intellectual Property Rights', s:[20,0],
+      c:['EPO Patent Administration Certification (EPAC) - Module 1','EPO Patent Administration Certification (EPAC) - Module 2','EPO Patent Administration Certification (EPAC) - Module 3','EPO Patent Administration Certification (EPAC) - Module 4','IAPP AIGP - AI Governance Professional'] },
+    { n:'Cyber Law & Data Privacy', s:[20,0],
+      c:['PECB ISO/IEC 27001 Foundation','PECB ISO/IEC 27701 Foundation (Privacy)','IAPP CIPP - Certified Information Privacy Professional','IAPP CIPM - Certified Information Privacy Manager','PECB ISO/IEC 27701 Lead Implementer (Provisional)'] },
+    { n:'ADR & Arbitration', s:[15,0],
+      c:['Ciarb Introduction to Mediation (assessment)','Ciarb Module 1: International Arbitration','Ciarb Module 2: Law of Obligations','Ciarb Module 1: Construction Adjudication','Ciarb Module 3: Decision Writing in Construction Adjudication'] },
+    { n:'Taxation & Compliance', s:[20,0],
+      c:['Intuit Certified Bookkeeping Professional','IMA FMAA - Financial & Managerial Accounting Associate','ADIT Principles of International Taxation (CIOT)','ADIT Transfer Pricing module (CIOT)','ADIT - Advanced Diploma in International Taxation (third module, full award)'] },
+    { n:'Legal Technology', s:[15,0],
+      c:['IT Specialist - Artificial Intelligence','AWS Certified AI Practitioner','Relativity Certified Pro','IAPP AIGP - AI Governance Professional','CEDS - Certified E-Discovery Specialist (ACEDS)'] },
   ]},
-  bsc:{ campus:'VZA campus only', years:YEARS_4, rows:[
-    { n:'3D Animation & Character Art', s:[15,0], f:[2,0],
-      c:['Unity Certified User: Artist','Autodesk Certified User: Maya','Autodesk Maya Certified Professional','SideFX Houdini Certification'] },
-    { n:'Game Development', s:[15,0], f:[2,0],
-      c:['Unity Certified User: Programmer','Unity Certified Associate: Game Developer','Unity Certified Professional: Programmer','Unreal Engine 5 C++ Developer (Unreal Authorized Training)'] },
-    { n:'VFX & Compositing', s:[10,0], f:[1,0],
-      c:['Blackmagic DaVinci Resolve Certified User','Blackmagic Fusion VFX Certified User','Foundry Nuke Certified','SideFX Houdini Certification'] },
-    { n:'Motion Graphics', s:[8,0], f:[1,0],
-      c:['Adobe Certified Professional: Graphic Design (Illustrator)','Adobe Certified Professional: Motion Graphics (After Effects)','Adobe Certified Professional: Video Design (Premiere Pro + After Effects)','Maxon Cinema 4D Certification'] },
-    { n:'AR/VR Development', s:[7,0], f:[1,0],
-      c:['Unity Certified User: VR Developer','Unity Certified Associate: Programmer','Unity Certified Professional: Programmer','Unreal Engine XR Development (Unreal Authorized Training)'] },
-    { n:'UI/UX Design', s:[5,0], f:[0,0],
-      c:['Adobe Certified Professional: Visual Design (Photoshop)','CPUX-F - Usability and UX Foundation (UXQB)','CPUX-UR - User Requirements Engineering (UXQB)','CPUX-UT - Usability Testing and Evaluation (UXQB)'] },
+  bsc:{ duration:3, campus:'VZA 60% / HYD 40%',
+    tagline:'3-year UG · 6 creative pathways · Unity, Autodesk, Adobe and UXQB certifications · DNEG, MPC, Ubisoft, Meta, Razorpay placements.',
+    rows:[
+    { n:'3D Animation & Character Art', s:[9,6],
+      c:['Unity Certified User: Artist','Autodesk Certified User: Maya','Unity Certified Associate: Artist'] },
+    { n:'Game Development', s:[9,6],
+      c:['Unity Certified User: Programmer','Unity Certified Associate: Game Developer','Unity Certified Associate: Programmer'] },
+    { n:'VFX & Compositing', s:[6,4],
+      c:['Adobe Certified Professional: Digital Video (Premiere Pro)','Adobe Certified Professional: Motion Graphics (After Effects)','Autodesk Certified User: Maya'] },
+    { n:'Motion Graphics', s:[5,3],
+      c:['Adobe Certified Professional: Graphic Design (Illustrator)','Adobe Certified Professional: Motion Graphics (After Effects)','Adobe Certified Professional: Digital Video (Premiere Pro)'] },
+    { n:'AR/VR Development', s:[4,3],
+      c:['Unity Certified User: VR Developer','Unity Certified Associate: Programmer','Unity Certified Associate: Game Developer'] },
+    { n:'UI/UX Design', s:[3,2],
+      c:['Adobe Certified Professional: Visual Design (Photoshop)','CPUX-F - Usability and UX Foundation (UXQB)','CPUX-UR - User Requirements Engineering (UXQB)'] },
   ]},
-  agri:{ campus:'VZA campus only', years:YEARS_4, rows:[
-    { n:'Precision Agriculture & Smart Farming', s:[25,0], f:[2,0],
-      c:['ASCI Kisan Drone Operator (AGR/Q1006)','DGCA Remote Pilot Certificate','Trimble Ag Software Certified Professional','John Deere Precision Ag Specialist'] },
-    { n:'Agricultural Biotechnology', s:[20,0], f:[2,0],
-      c:['ASCI Plant Tissue Culture Technician (AGR/Q8101)','ASCB Certified Plant Cell Biologist','CSP - Certified Seed Professional','ISTA Seed Analyst Certification'] },
-    { n:'Food Science & Quality Assurance', s:[25,0], f:[2,0],
-      c:['FSSAI FoSTaC Basic Food Safety Supervisor','FSSAI Food Safety Supervisor (Advanced)','HACCP Level 3 Certification','SQF Practitioner Certification'] },
-    { n:'Agribusiness & Supply Chain', s:[20,0], f:[2,0],
-      c:['ASCI Agri Service Input Dealer (AGR/Q7804)','MANAGE Certified Agribusiness Manager (CAM)','ASCM CSCP (Supply Chain Professional)','ASCM CLTD (Logistics, Transportation & Distribution)'] },
-    { n:'Soil, Water & GIS Management', s:[15,0], f:[2,0],
-      c:['ASCI Soil & Water Testing Lab Technician (AGR/Q8102)','CCA - Certified Crop Adviser','Esri ArcGIS Desktop Associate','CPSS - Certified Professional Soil Scientist'] },
-    { n:'Organic & Sustainable Farming', s:[15,0], f:[2,0],
-      c:['NCONF Certificate Course on Organic Farming','NPOP Certified Organic Inspector','GLOBALG.A.P. IFA Certified Farm Auditor','USDA NOP Accredited Organic Inspector (IOIA)'] },
+  agri:{ duration:4, campus:'VZA campus only',
+    policyNote:'The L0–L3 pathway shown here follows the Global Certification Plan 2026–2030: India-only, course-based and experience-only items in the addendum were replaced by an active global certification at the same level. Fee and salary bands are quoted from the addendum tables only where the same credential still appears.',
+    policyYears:[
+      {label:'Year 1 · Foundations',focus:'Build shared science and agriculture fundamentals.',items:['Agronomy, biology and soil basics','Food safety and farm systems orientation','Choose one of six career pathways','L0 foundation certification']},
+      {label:'Year 2 · Associate',focus:'Begin practical field or laboratory work in the chosen pathway.',items:['Field, lab or supply-chain exposure','Build technical portfolio evidence','Plan exam bookings and budget','L1 associate certification']},
+      {label:'Year 3 · Professional',focus:'Reach professional level and complete the regular-degree norm.',items:['Domain internship or supervised practice','Document competency evidence','L2 professional certification','Regular degree norm complete: 3 global certifications']},
+      {label:'Year 4 · Specialist',focus:'Complete the honors level and placement preparation.',items:['Industry capstone and employer engagement','Prepare for mapped roles and interviews','L3 specialist certification (honors degree)','Honors degree norm: 4 global certifications']},
+    ],
+    rows:[
+    { n:'Precision Agriculture & Smart Farming', s:[25,0],
+      c:['IT Specialist - Data Analytics','Esri GIS Fundamentals Foundation','Esri ArcGIS Pro Foundation','Esri ArcGIS Developer Foundation'] },
+    { n:'Agricultural Biotechnology', s:[20,0],
+      c:['IASSC Lean Six Sigma Yellow Belt','PECB ISO/IEC 17025 Foundation (Laboratory Quality)','PECB ISO/IEC 17025 Lead Implementer (Provisional)','PECB ISO/IEC 17025 Lead Assessor (Provisional)'] },
+    { n:'Food Science & Quality Assurance', s:[25,0],
+      c:['PECB ISO 22000 Foundation (Food Safety)','Highfield Level 3 HACCP','PECB ISO 22000 Lead Implementer (Provisional)','SQF Practitioner - Implementing SQF Systems exam'] },
+    { n:'Agribusiness & Supply Chain', s:[20,0],
+      c:['Entrepreneurship and Small Business (ESB)','Commercial and Contract Management Associate (CCMA)','ASCM CSCP (Supply Chain Professional)','ASCM CLTD (Logistics, Transportation & Distribution)'] },
+    { n:'Soil, Water & GIS Management', s:[15,0],
+      c:['Esri GIS Fundamentals Foundation','PECB ISO/IEC 17025 Foundation (Laboratory Quality)','Esri ArcGIS Pro Foundation','Esri ArcGIS Pro Associate'] },
+    { n:'Organic & Sustainable Farming', s:[15,0],
+      c:['PECB ISO 14001 Foundation (Environment)','PECB ISO 22000 Foundation (Food Safety)','SQF Systems: Primary Production exam','PECB ISO 14001 Lead Auditor (Provisional)'] },
   ]},
-  barch:{ campus:'VZA campus only', years:['Year 1','Year 2','Year 3','Years 4–5'], rows:[
-    { n:'BIM & Digital Architecture', s:[20,0], f:[2,0],
-      c:['Autodesk Certified User: Revit','ArchiCAD BIM Certification','Autodesk Certified Professional: Revit for Architectural Design','BIM Manager Certification (buildingSMART)'] },
-    { n:'Parametric & Computational Design', s:[12,0], f:[1,0],
-      c:['Autodesk Certified User: AutoCAD','Autodesk Certified Professional: AutoCAD','Rhino Training Certificate (McNeel)','Rhino & Grasshopper Certification'] },
-    { n:'Sustainable Architecture & LEED', s:[15,0], f:[1,0],
-      c:['Autodesk Certified User: Revit','LEED Green Associate','IGBC Accredited Professional','LEED AP BD+C'] },
-    { n:'Visualization & VR/AR', s:[12,0], f:[1,0],
-      c:['Autodesk Certified User: 3ds Max','Lumion Certified Professional','V-Ray Certified Professional (Chaos)','Unreal Authorized Training: Architectural Visualization'] },
-    { n:'Urban Planning & Design', s:[12,0], f:[1,0],
-      c:['Autodesk Certified User: AutoCAD','Autodesk Certified Professional: AutoCAD','Esri ArcGIS Pro Foundation','Urban Planning Certification (ITPI / SPA)'] },
-    { n:'Interior Design Technology', s:[9,0], f:[1,0],
-      c:['Autodesk Certified User: 3ds Max','Autodesk Certified Professional: AutoCAD','V-Ray Certified Professional (Chaos)','Autodesk Certified Professional: Revit for Architectural Design'] },
+  barch:{ duration:5, campus:'VZA campus only',
+    tagline:'Five-year architecture programme · six career pathways · Autodesk, LEED, WELL, buildingSMART, Unity and Esri certifications across BIM, computational design, sustainability, visualization, urban planning and interiors.',
+    policyYears:[
+      {label:'Year 1 · Foundation',focus:'Build drafting, modelling and design fundamentals.',items:['Architectural drawing and CAD basics','Design studio fundamentals','Choose a career pathway','L0 foundation certification']},
+      {label:'Year 2 · Associate',focus:'Move from tool familiarity to applied studio work.',items:['Pathway software applied to studio projects','Building materials and construction','First portfolio pieces','L1 associate certification']},
+      {label:'Year 3 · Professional',focus:'Reach professional-level proficiency in the chosen pathway.',items:['Advanced studio with pathway tools','Working drawings and detailing','Summer office training','L2 professional certification']},
+      {label:'Year 4 · Specialist',focus:'Specialise and complete the regular-degree norm.',items:['Professional practice / internship','Advanced pathway studio','Portfolio development','L3 specialist certification']},
+      {label:'Year 5 · Expert',focus:'Complete the thesis and prepare for practice.',items:['Pathway-based thesis project','Portfolio and placement preparation','Professional practice readiness','L4 expert certification (honors degree)']},
+    ],
+    rows:[
+    { n:'BIM & Digital Architecture', s:[20,0],
+      c:['Autodesk Certified User: Revit','buildingSMART Professional Certification - Foundation','Autodesk Certified Professional: AutoCAD','Autodesk Certified Professional: Revit for Architectural Design','Autodesk Certified Professional: BIM Management for Building Design'] },
+    { n:'Parametric & Computational Design', s:[12,0],
+      c:['Autodesk Certified User: AutoCAD','Autodesk Certified User: Fusion','PCEP - Certified Entry-Level Python Programmer','Autodesk Certified Professional: AutoCAD','Autodesk Certified Professional: Revit for Architectural Design'] },
+    { n:'Sustainable Architecture & LEED', s:[15,0],
+      c:['Autodesk Certified User: Revit','LEED Green Associate','WELL AP (IWBI)','LEED AP BD+C','LEED AP O+M'] },
+    { n:'Visualization & VR/AR', s:[12,0],
+      c:['Autodesk Certified User: 3ds Max','Adobe Certified Professional: Visual Design (Photoshop)','Unity Certified User: Artist','Unity Certified Associate: Artist','Unity Certified Professional: Artist'] },
+    { n:'Urban Planning & Design', s:[12,0],
+      c:['Autodesk Certified User: AutoCAD','LEED Green Associate','Esri ArcGIS Pro Foundation','Autodesk Certified Professional: AutoCAD','LEED AP ND (Neighborhood Development)'] },
+    { n:'Interior Design Technology', s:[9,0],
+      c:['Autodesk Certified User: 3ds Max','Autodesk Certified Professional: AutoCAD','LEED Green Associate','Autodesk Certified Professional: Revit for Architectural Design','LEED AP ID+C'] },
   ]},
 };
 
@@ -3197,63 +3268,37 @@ BRANCHES.push({
 });
 
 /* Policy-book fee / salary-band entries that still correspond to a credential in the plan. */
-const POLICY_FEE_KEEP = /^(Certified Data Privacy Professional \(CIPP\)|Corporate Compliance Certificate|DGCA Remote Pilot|Trimble Ag Software|John Deere Precision|ASCB Certified|CSP Certified Seed|ISTA Seed Analyst|FSSAI Food Safety Supervisor|HACCP Level 3|SQF Practitioner|MANAGE Certified|CSCP Certified|CPSS Certified|CCA Certified|Esri ArcGIS Desktop Associate|NPOP Certified|USDA NOP|GLOBALG\.A\.P\.)/;
-
-/* Either/or alternative at a level — carried over from the earlier pathways, industry or
-   professional-body credentials only (no NPTEL / SWAYAM / Coursera-type courses). null = no alternative. */
-const PLAN_ALTS = {
-  bba:{
-    'Digital Marketing':[null,null,'DMI Certified Digital Marketing Professional (CDMP)',null],
-    'Business Analytics & Data':[null,null,'Alteryx Designer Core Certification','Tableau Certified Data Analyst'],
-    'Finance & FinTech':['Tally ERP Certification','Bloomberg Market Concepts (BMC)','Wall Street Prep Financial & Valuation Modeling','FRM Part I (GARP)'],
-    'Project Management & Operations':[null,null,'Scrum Master Certification (CSM)',null],
-    'Entrepreneurship & Strategy':[null,null,null,'NSE Academy Startup Valuation'],
-  },
-  bca:{
-    'Cloud Computing':['Microsoft Azure Fundamentals (AZ-900)','Microsoft Azure Administrator Associate (AZ-104)',null,'Microsoft Azure Solutions Architect Expert (AZ-305)'],
-    'Cybersecurity':['ISC2 Certified in Cybersecurity (CC)',null,'CompTIA PenTest+','Practical Network Penetration Tester (PNPT · TCM Security)'],
-    'Database & Backend Engineering':[null,null,'Microsoft Azure Database Administrator Associate (DP-300)',null],
-  },
-  bcom:{
-    'ACCA (UK) Track':['CIMA Certificate in Business Accounting','CIMA Operational Level (E1 · P1 · F1)','CIMA Management Level (E2 · P2 · F2)','CIMA Strategic Case Study (CGMA)'],
-    'US CMA Track':['Tally Prime Professional','CFI FP&A Professional (FPAP)','AFP Certified Corporate FP&A Professional (FPAC) Part I','FRM Part I (GARP)'],
-  },
-  bballb:{
-    'Corporate & Commercial Law':[null,'Contract Drafting & Negotiation Certificate (NUJS)',null,null],
-    'Intellectual Property Rights':[null,'FICCI IPEC Online Certificate Course on IPR','Patent Agent Examination','WIPO Advanced Course on Patent Drafting / IP Management'],
-    'Cyber Law & Data Privacy':[null,'Cyber Law Certification · ASCL','CIPM · IAPP',null],
-    'Taxation & Compliance':[null,null,'Certificate Course on TDS · ICMAI',null],
-  },
-  bsc:{
-    '3D Animation & Character Art':[null,'Autodesk Certified User: 3ds Max',null,'Unreal Engine Character Art & MetaHuman (Unreal Authorized Training)'],
-    'Game Development':[null,null,null,'Unreal Engine Multiplayer & Technical Art Specialist (Unreal Authorized Training)'],
-    'VFX & Compositing':[null,null,null,'Unreal Engine Virtual Production Specialist (Unreal Authorized Training)'],
-    'Motion Graphics':['Adobe Certified Professional: Animate',null,null,null],
-  },
-  agri:{
-    'Precision Agriculture & Smart Farming':[null,'DJI Enterprise Agriculture Drone Certification','CCA Precision Agriculture Specialty (ASA)','ASPRS Certified Mapping Scientist - UAS'],
-    'Agricultural Biotechnology':[null,'ABRCMS Certified Biotechnology Researcher','DBT NCS-TCP Tissue Culture Production training certificate','Registered Seed Technologist (RST · SCST)'],
-    'Food Science & Quality Assurance':[null,'ISO 22000:2018 Internal Auditor','ISO 22000 Lead Auditor (CQI-IRCA)','BRCGS Food Safety / FSSC 22000 Lead Auditor'],
-    'Agribusiness & Supply Chain':[null,'NISM Series XVI: Commodity Derivatives','CILT International Diploma in Logistics & Transport',null],
-    'Soil, Water & GIS Management':[null,'Esri ArcGIS Pro Foundation','ASPRS Certified Remote Sensing Technologist','Irrigation Association Certified Agricultural Irrigation Specialist (CAIS)'],
-    'Organic & Sustainable Farming':[null,null,'Rainforest Alliance Sustainable Agriculture Standard Auditor','ISO 14064 GHG Lead Verifier'],
-  },
-};
+const POLICY_FEE_KEEP = /^(Certified Data Privacy Professional \(CIPP\)|HACCP Level 3|SQF Practitioner|CSCP Certified)/;
 
 /* Apply the plan to every programme. */
 BRANCHES.forEach(b=>{
   const plan = PATHWAY_PLAN[b.id];
+  const n = plan.duration, regular = n-1;
   const old = b.domains, renamed = {};
+  b.duration = n;
+  b.levels = LEVEL_META.slice(0,n);
+  b.levelYears = b.levels.map((_,i)=>`Year ${i+1}`);
+  b.norm = { regular: plan.allHonors ? n : regular, honors:n, allHonors:!!plan.allHonors };
+  b.normText = plan.allHonors
+    ? `All students: ${n} global certifications (L0 to L${n-1})`
+    : `Regular degree: ${regular} global certifications (L0 to L${n-2}) · Honors degree: ${n} (L0 to L${n-1})`;
+  b.campusNote = plan.campus;
+  if(plan.tagline) b.tagline = plan.tagline;
+  if(plan.policyYears) b.policyYears = plan.policyYears;
+  if(plan.policyNote) b.policyNote = plan.policyNote;
   b.domains = plan.rows.map(r=>{
     const base = old.find(d=>d.domain===(r.from||r.n)) || (NEW_DOMAINS[b.id]||{})[r.n];
     if(!base) throw new Error('No detail content for pathway: '+b.id+' / '+r.n);
+    if(r.c.length!==n) throw new Error('Expected '+n+' levels for pathway: '+b.id+' / '+r.n);
     if(r.from) renamed[r.from] = r.n;
-    const d = { ...base, domain:r.n, L0:r.c[0], L1:r.c[1], L2:r.c[2], L3:r.c[3],
-      students:{ vza:r.s[0], hyd:r.s[1], total:r.s[0]+r.s[1] },
-      facultyPlan:{ vza:r.f[0], hyd:r.f[1], total:r.f[0]+r.f[1] } };
+    const per = f => { const v = r.s.map(f); return { vza:v[0], hyd:v[1], total:v[0]+v[1] }; };
+    const honorsOf = s => plan.allHonors ? s : Math.round(s*HONORS_SHARE);
+    const certsOf  = s => s*regular + honorsOf(s);
+    const d = { ...base, domain:r.n,
+      students:per(s=>s), honors:per(honorsOf), certsPlanned:per(certsOf),
+      facultyPlan:per(s=>Math.ceil(certsOf(s)/CERTS_PER_FACULTY)) };
+    LEVEL_KEYS.forEach((k,i)=>{ if(i<n) d[k] = r.c[i]; else delete d[k]; });
     delete d.alt;
-    const al = (PLAN_ALTS[b.id]||{})[r.n];
-    if(al && al.some(Boolean)) d.alt = Object.fromEntries(LEVEL_KEYS.map((k,i)=>[k, al[i]]).filter(e=>e[1]));
     d.studentTarget = d.students.total;
     if(d.certifications) d.certifications = d.certifications.filter(c=>POLICY_FEE_KEEP.test(c));
     return d;
@@ -3265,18 +3310,18 @@ BRANCHES.forEach(b=>{
       b.matrix.push({ key:'plan'+i, spec:d.domain, role:d.role||d.domain, openings:d.openings??null, ctc:d.topCTC??null, companies:d.companies, sources:d.resources });
   });
   b.matrix.sort((x,y)=>[...names].indexOf(x.spec)-[...names].indexOf(y.spec));
-  const sum = (o,k)=>b.domains.reduce((s,d)=>s+d[o][k],0);
-  b.students    = { vza:sum('students','vza'),    hyd:sum('students','hyd'),    total:sum('students','total') };
-  b.facultyPlan = { vza:sum('facultyPlan','vza'), hyd:sum('facultyPlan','hyd'), total:sum('facultyPlan','total') };
+  const sumOf = o => ({ vza:b.domains.reduce((s,d)=>s+d[o].vza,0), hyd:b.domains.reduce((s,d)=>s+d[o].hyd,0), total:b.domains.reduce((s,d)=>s+d[o].total,0) });
+  b.students = sumOf('students'); b.honors = sumOf('honors');
+  b.certsPlanned = sumOf('certsPlanned'); b.facultyPlan = sumOf('facultyPlan');
   b.cohort = b.students.total; b.faculty = b.facultyPlan.total;
-  b.levelYears = plan.years; b.campusNote = plan.campus;
 });
 BRANCHES.sort((x,y)=>PLAN_ORDER.indexOf(x.id)-PLAN_ORDER.indexOf(y.id));
 const PLAN_TOTALS = BRANCHES.reduce((t,b)=>({
   pathways:t.pathways+b.domains.length,
   sv:t.sv+b.students.vza, sh:t.sh+b.students.hyd, st:t.st+b.students.total,
   fv:t.fv+b.facultyPlan.vza, fh:t.fh+b.facultyPlan.hyd, ft:t.ft+b.facultyPlan.total,
-}),{pathways:0,sv:0,sh:0,st:0,fv:0,fh:0,ft:0});
+  honors:t.honors+b.honors.total, certs:t.certs+b.certsPlanned.total,
+}),{pathways:0,sv:0,sh:0,st:0,fv:0,fh:0,ft:0,honors:0,certs:0});
 const ctcL = v => v==null ? '—' : `₹${v}L`;
 /* PATHWAY-PLAN:END */
 
@@ -3303,8 +3348,8 @@ function policyRoadmapHTML(b){
           </div>
           <p class="text-sm font-semibold text-ink-900 mt-3">${year.focus}</p>
           <ul class="mt-3 space-y-2 text-[12px] text-ink-600">${year.items.map(item=>`<li class="flex gap-2"><span style="color:${b.accent}">•</span><span>${item}</span></li>`).join('')}</ul>
-          ${b.policyYears.length===4?`<div class="mt-4 pt-3 border-t border-line-100">
-            <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${LEVEL_META[index].color}">${LEVEL_META[index].k} · ${LEVEL_META[index].label} certifications</div>
+          ${b.policyYears.length===b.levels.length?`<div class="mt-4 pt-3 border-t border-line-100">
+            <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${LEVEL_META[index].color}">${LEVEL_META[index].k} · ${LEVEL_META[index].label} · ${levelWho(b,index)}</div>
             <ul class="mt-2 space-y-1.5 text-[11.5px] text-ink-700">${b.domains.map(d=>`<li><strong class="text-ink-900">${d.domain}</strong> · ${certPair(d, LEVEL_META[index].k, b)}</li>`).join('')}</ul>
           </div>`:''}
         </article>`).join('')}
@@ -3345,7 +3390,7 @@ function yearRoadmapHTML(b){
         label:'Summer Internship (Mandatory)',
         duration:'4 – 8 weeks · May–Jul',
         type:'Entry-level · Stipend ₹5,000 – 20,000 / month',
-        note:'PPO pipeline — strong performance → pre-placement offer in Year 4.',
+        note:'PPO pipeline — strong performance → pre-placement offer in the final year.',
         companies:entryCompanies,
       },
       skills:['Applied domain skills','REST APIs','Basic cloud (free tier)','Project documentation','Verbal & written communication'],
@@ -3397,27 +3442,35 @@ function yearRoadmapHTML(b){
     },
   ];
 
+  /* Programmes shorter than four years: the final year carries the honors level and placement. */
+  const nY = b.levels.length;
+  const YRS = nY>=4 ? YEARS : [YEARS[0], YEARS[1], { ...YEARS[2],
+    label:'Year 3 — Professional & Placement',
+    tagline:`${b.norm.allHonors?'Professional certification':'Professional certification for the honors degree'}, final project and campus placement drives.`,
+    ctcTarget:YEARS[3].ctcTarget, drive:YEARS[3].drive, driveBg:YEARS[3].driveBg, driveColor:YEARS[3].driveColor,
+    nextstep:`${b.norm.allHonors?'Complete':'Honors students: complete'} the L2 certification before placement registration.` }];
+
   return `
   <section id="sec-roadmap" class="mt-12 scroll-margin-top">
     <div class="flex items-end justify-between flex-wrap gap-4 mb-5">
       <div>
         <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Section 05 · Career Roadmap</div>
-        <h3 class="display text-2xl text-ink-900 mt-1">Year-wise Industry Readiness Roadmap (4-Year UG)</h3>
-        <p class="text-sm text-ink-600 mt-1">Clear milestones across 4 years of the UG program from foundation to placement — certifications, internships, projects and placement drives.</p>
+        <h3 class="display text-2xl text-ink-900 mt-1">Year-wise Industry Readiness Roadmap (${nY}-Year UG)</h3>
+        <p class="text-sm text-ink-600 mt-1">Clear milestones across ${nY} years of the UG program from foundation to placement — certifications, internships, projects and placement drives.</p>
       </div>
       <div class="flex gap-2 flex-wrap">
         <span class="pill" style="background:#FEF2F4;color:#9F1239;border-color:#FCE4E8">
           <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          Top ≥ ₹15L: complete the L3 specialist certification
+          ${b.norm.allHonors?`All students: ${b.norm.honors} global certifications (L0 to ${b.levels.at(-1).k})`:`Honors degree: ${b.norm.honors} global certifications (L0 to ${b.levels.at(-1).k})`}
         </span>
         <span class="pill" style="background:#ECFDF5;color:#047857;border-color:#D1FAE5">
-          ✓ Below ₹15L: complete the L2 professional certification
+          ✓ ${b.norm.allHonors?'One level in each year':`Regular degree: ${b.norm.regular} global certifications (L0 to ${b.levels.at(-2).k})`}
         </span>
       </div>
     </div>
 
-    <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-4">
-      ${YEARS.map((yr,i)=>`
+    <div class="grid ${nY>=4?'lg:grid-cols-4':'lg:grid-cols-3'} md:grid-cols-2 gap-4">
+      ${YRS.map((yr,i)=>`
       <div class="year-card" style="background:${yr.bg};border-color:${yr.border};--yac:${yr.yac};animation-delay:${yr.delay}ms">
 
         <div class="year-badge" style="background:${yr.color}">
@@ -3428,7 +3481,7 @@ function yearRoadmapHTML(b){
         <div class="text-[12.5px] text-ink-600 mb-3 leading-snug">${yr.tagline}</div>
 
         <!-- Certifications -->
-        <div class="year-section-head" style="color:${yr.color}">● ${yr.level} Certifications</div>
+        <div class="year-section-head" style="color:${yr.color}">● ${yr.level} Certifications · ${levelWho(b,i)}</div>
         <div class="mb-3">
           ${yr.certs.map(c=>`
             <div class="year-cert-item">
@@ -3498,8 +3551,8 @@ function yearRoadmapHTML(b){
             <span style="background:#FEF2F4;color:#9F1239;font-size:.68rem;font-weight:800;padding:.15rem .45rem;border-radius:5px;border:1px solid #FCE4E8">★ TOP ₹15L+ TRACK</span>
           </div>
           <p class="text-sm text-ink-700 leading-relaxed">
-            Target <strong>ACCA / CMA / Big 4 / Cybersecurity / VFX / Game Dev</strong> tracks. Complete L3 certifications
-            (ACCA Strategic Professional / US CMA Part 2 / OSCP / Unreal Engine 5 / Houdini) by Year 4.
+            Target <strong>ACCA / CMA / Big 4 / Cybersecurity / VFX / Game Dev</strong> tracks. Complete the honors-level certification
+            (ACCA Strategic Professional / US CMA Part 2 / CEH / Unity Certified Associate) by the final year.
             Pursue <strong>summer internships (Year 2-3)</strong> at Big 4 (Deloitte, EY, PwC, KPMG), DNEG, MPC, Ubisoft.
             Build a <strong>public capstone project</strong> on GitHub with real production metrics.
             Aim for off-campus applications to Big 4, GCC banking (HSBC), top VFX studios (DNEG), AAA game studios.
@@ -3692,11 +3745,11 @@ function pathStep1HTML(){
             <div style="font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase">Premium Track</div>
             <div class="display text-2xl mt-1">Top ≥ ₹15 L</div>
             <div class="text-[12.5px] mt-2 leading-snug" style="opacity:.85">
-              Top 15% of UG placements. Targets ACCA / CMA / Big 4 / VFX / Game Dev with L3
+              Top 15% of UG placements. Targets ACCA / CMA / Big 4 / VFX / Game Dev with honors-level
               global certifications. Big 4, GCC banking, AAA studios, product MNCs.
             </div>
             <div class="mt-3 flex flex-wrap gap-1.5">
-              <span class="chip">Premium</span><span class="chip">L3 Specialist</span><span class="chip">PPO 80%+</span>
+              <span class="chip">Premium</span><span class="chip">Honors level</span><span class="chip">PPO 80%+</span>
             </div>
           </div>
         </div>
@@ -3853,15 +3906,10 @@ function pathStep4HTML(){
   // SVG layout: 4 nodes spaced across 1000-wide viewbox
   const svgW = 1000, svgH = 280;
   const ys = svgH/2 - 10;
-  const positions = [
-    { cx:120, cy:ys }, { cx:380, cy:ys-15 }, { cx:640, cy:ys+15 }, { cx:900, cy:ys-10 }
-  ];
-  const levels = [
-    { k:'L0', label:'Foundation',   cert:d.L0, color:'#1D4ED8', light:'#DBEAFE', delay:0 },
-    { k:'L1', label:'Associate',    cert:d.L1, color:'#047857', light:'#D1FAE5', delay:1 },
-    { k:'L2', label:'Professional', cert:d.L2, color:'#B45309', light:'#FDE68A', delay:2 },
-    { k:'L3', label:'Specialist',   cert:d.L3, color:'#9F1239', light:'#FCE4E8', delay:3 },
-  ].map((lv,i)=>({...lv, ...positions[i]}));
+  const lvN = b.levels.length;
+  const positions = b.levels.map((_,i)=>({ cx:Math.round(120 + i*(780/(lvN-1))), cy:ys + [0,-15,15,-10,10][i] }));
+  const lvLight = ['#DBEAFE','#D1FAE5','#FDE68A','#FCE4E8','#DDD6FE'];
+  const levels = b.levels.map((m,i)=>({ k:m.k, label:m.label, cert:d[m.k], color:m.color, light:lvLight[i], delay:i, ...positions[i] }));
 
   // Distribute companies across L1, L2, L3 (L0 = entry, all welcoming)
   const allComp = d.companies;
@@ -3907,11 +3955,11 @@ function pathStep4HTML(){
     <div class="cert-graph-wrap">
       <div class="text-center mb-4">
         <div class="eyebrow justify-center"><span class="dot"></span> Best Pathway · Animated Graph</div>
-        <h4 class="display text-xl text-ink-900 mt-1">Foundation → Associate → Professional → Specialist</h4>
+        <h4 class="display text-xl text-ink-900 mt-1">${levels.map(l=>l.label).join(' → ')}</h4>
       </div>
       <svg viewBox="0 0 ${svgW} ${svgH}" class="cert-graph-svg" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          ${levels.slice(0,3).map((lv,i)=>{
+          ${levels.slice(0,-1).map((lv,i)=>{
             const next = levels[i+1];
             return `
             <linearGradient id="cgGrad${i}" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -3925,7 +3973,7 @@ function pathStep4HTML(){
         </defs>
 
         <!-- ARCS -->
-        ${levels.slice(0,3).map((lv,i)=>{
+        ${levels.slice(0,-1).map((lv,i)=>{
           const next = levels[i+1];
           return `<path d="${bezierPath(lv,next)}" class="cg-arc cg-arc-${i}"
             stroke="url(#cgGrad${i})" stroke-width="3.5" stroke-linecap="round"
@@ -3952,7 +4000,7 @@ function pathStep4HTML(){
     </div>
 
     <!-- LEVEL DETAIL CARDS -->
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+    <div class="grid md:grid-cols-2 ${({3:'lg:grid-cols-3',4:'lg:grid-cols-4',5:'lg:grid-cols-5'})[lvN]} gap-3 mb-6">
       ${levels.map((lv,i)=>{
         const compsForLv = i===0?entryComp:i===1?associateComp:i===2?proComp:specComp;
         return `
@@ -3961,7 +4009,7 @@ function pathStep4HTML(){
             <span class="lv-num" style="background:${lv.color}">${lv.k}</span>
             <div>
               <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${lv.color}">${lv.label}</div>
-              <div class="text-[10px] text-ink-500 mt-0.5">${b.levelYears[i]} target</div>
+              <div class="text-[10px] text-ink-500 mt-0.5">${b.levelYears[i]} · ${levelWho(b,i)}</div>
             </div>
           </div>
           <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1">${certOptions(d,lv.k).length>1?'Complete either one':'Certification'}</div>
@@ -4179,6 +4227,7 @@ function masterIndexHTML(){
             <th style="min-width:150px">L1 · Associate</th>
             <th style="min-width:150px">L2 · Professional</th>
             <th style="min-width:150px">L3 · Specialist</th>
+            <th style="min-width:150px">L4 · Expert</th>
             <th style="min-width:90px">Package</th>
             <th style="min-width:90px">Openings</th>
             <th style="min-width:170px">Job Roles</th>
@@ -4199,6 +4248,8 @@ function masterIndexHTML(){
       <span class="mi-stat-pill"><span class="lvl-tag" style="background:#047857;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L1</span> Associate</span>
       <span class="mi-stat-pill"><span class="lvl-tag" style="background:#B45309;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L2</span> Professional</span>
       <span class="mi-stat-pill"><span class="lvl-tag" style="background:#9F1239;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L3</span> Specialist</span>
+      <span class="mi-stat-pill"><span class="lvl-tag" style="background:#5B21B6;font-size:.55rem;font-weight:800;color:#fff;padding:.06rem .3rem;border-radius:3px">L4</span> Expert</span>
+      <span class="mi-stat-pill">3-year programs end at L2 · 4-year at L3 · 5-year at L4 · the last level is the honors level</span>
       <span class="ml-auto text-[11px] text-ink-500">Click any certification name to open the official certification page in a new tab.</span>
     </div>
   </div>
@@ -4228,12 +4279,12 @@ function miRowsHTML(){
 
     const ac = b.accent;
     rows.push(`<tr class="mi-dept-row" style="--ac:${ac}">
-      <td colspan="10">
+      <td colspan="11">
         <div class="flex items-center gap-3">
           <div class="dicon" style="--ac:${ac};background:${ac}14;border-color:${ac}33;color:${ac};width:28px;height:28px;border-radius:7px">${icon(branchIconKey(b.id))}</div>
           <div>
             <div style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:${ac};font-weight:800">${b.short}</div>
-            <div style="font-size:.95rem;font-weight:800;color:#0F172A;margin-top:1px">${b.name} · ${domains.length} pathway${domains.length>1?'s':''} · ${b.students.total} students (VZA ${b.students.vza} · HYD ${b.students.hyd}) · ${b.facultyPlan.total} faculty</div>
+            <div style="font-size:.95rem;font-weight:800;color:#0F172A;margin-top:1px">${b.name} · ${domains.length} pathway${domains.length>1?'s':''} · ${b.students.total} students (VZA ${b.students.vza} · HYD ${b.students.hyd}) · ${b.facultyPlan.total} faculty · ${b.norm.allHonors?`all students ${b.norm.honors}`:`Regular ${b.norm.regular} / Honors ${b.norm.honors}`} certifications</div>
           </div>
         </div>
       </td>
@@ -4258,10 +4309,9 @@ function miRowsHTML(){
             </div>
           </div>
         </td>
-        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certPair(d,'L0',b)}</div></td>
-        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certPair(d,'L1',b)}</div></td>
-        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certPair(d,'L2',b)}</div></td>
-        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certPair(d,'L3',b)}</div></td>
+        ${LEVEL_META.map((m,li)=> li<b.levels.length
+          ? `<td><div class="mi-cert-cell l${li}"><span class="lvl-tag">${m.k}</span><br>${certPair(d,m.k,b)}</div></td>`
+          : `<td style="text-align:center;color:#D1D5DB">—</td>`).join('')}
         <td>
           <div class="ctc-pill" style="font-size:.72rem;padding:.18rem .45rem">${ctcL(d.topCTC)}</div>
           <div style="font-size:.62rem;color:#9CA3AF;margin-top:3px">top CTC</div>
@@ -4292,9 +4342,9 @@ function miRowsHTML(){
   });
 
   if(!shown){
-    return `<tr><td colspan="10" style="text-align:center;padding:60px 20px;color:#9CA3AF;font-size:.85rem">No domains match your filters. Try clearing the search or changing the drive package.</td></tr>`;
+    return `<tr><td colspan="11" style="text-align:center;padding:60px 20px;color:#9CA3AF;font-size:.85rem">No domains match your filters. Try clearing the search or changing the drive package.</td></tr>`;
   }
-  return rows.join('') + `<tr><td colspan="10" style="text-align:center;padding:14px;color:#9CA3AF;font-size:.7rem;background:#FAFAFA"><strong>${shown}</strong> domain${shown!==1?'s':''} shown · all ${BRANCHES.length} departments listed</td></tr>`;
+  return rows.join('') + `<tr><td colspan="11" style="text-align:center;padding:14px;color:#9CA3AF;font-size:.7rem;background:#FAFAFA"><strong>${shown}</strong> domain${shown!==1?'s':''} shown · all ${BRANCHES.length} departments listed</td></tr>`;
 }
 
 function bindMasterIndex(){
@@ -4417,7 +4467,7 @@ function chapterHTML(b){
           <thead>
             <tr>
               <th style="width:215px;min-width:215px">Domain</th>
-              <th style="width:280px;min-width:280px">Certification Path · L0 → L3</th>
+              <th style="width:280px;min-width:280px">Certification Path · L0 → ${b.levels.at(-1).k}</th>
               <th class="sortable" data-sort="ctc" style="width:86px;min-width:86px">CTC <span class="sort-arrow">↕</span></th>
               <th class="sortable" data-sort="openings" style="width:100px;min-width:100px">Openings <span class="sort-arrow">↕</span></th>
               <th style="width:175px;min-width:175px">Companies</th>
@@ -4545,10 +4595,7 @@ function domainRowsHTML(b, state){
         </td>
         <td>
           <div class="cell cert-stack" onclick="event.stopPropagation()">
-            <div class="cert-line lv0"><span class="k">L0</span><span class="v" title="${certPairTitle(d,'L0')}">${certPair(d,'L0',b)}</span></div>
-            <div class="cert-line lv1"><span class="k">L1</span><span class="v" title="${certPairTitle(d,'L1')}">${certPair(d,'L1',b)}</span></div>
-            <div class="cert-line lv2"><span class="k">L2</span><span class="v" title="${certPairTitle(d,'L2')}">${certPair(d,'L2',b)}</span></div>
-            <div class="cert-line lv3"><span class="k">L3</span><span class="v" title="${certPairTitle(d,'L3')}">${certPair(d,'L3',b)}</span></div>
+            ${b.levels.map(m=>`<div class="cert-line ${m.cls}"><span class="k">${m.k}</span><span class="v" title="${certPairTitle(d,m.k)}">${certPair(d,m.k,b)}</span></div>`).join('')}
           </div>
         </td>
         <td>
@@ -4635,18 +4682,13 @@ function domainDetailHTML(d, b){
       </div>
 
       <div>
-        <div class="eyebrow"><span class="dot"></span> Credential sequence · L0 → L3 · where two are listed, complete either one</div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 mt-2">
-          ${[
-            {k:'L0',label:'Foundation',v:d.L0,cls:'lv0'},
-            {k:'L1',label:'Associate',v:d.L1,cls:'lv1'},
-            {k:'L2',label:'Professional',v:d.L2,cls:'lv2'},
-            {k:'L3',label:'Specialist',v:d.L3,cls:'lv3'},
-          ].map(l=>`
+        <div class="eyebrow"><span class="dot"></span> Credential sequence · one global certification per level · ${b.normText}</div>
+        <div class="grid sm:grid-cols-2 ${({3:'lg:grid-cols-3',4:'lg:grid-cols-4',5:'lg:grid-cols-5'})[b.levels.length]} gap-2 mt-2">
+          ${b.levels.map((l,li)=>`
             <div class="lvl-badge ${l.cls} block !p-3" onclick="event.stopPropagation()">
               <div class="flex items-center gap-2">
                 <span class="k">${l.k}</span>
-                <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label}${b?.levelYears?` · ${b.levelYears[+l.k[1]]}`:''}</span>
+                <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label} · ${b.levelYears[li]} · ${levelWho(b,li)}</span>
               </div>
               <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certPair(d,l.k,b,l.color)}</div>
             </div>
