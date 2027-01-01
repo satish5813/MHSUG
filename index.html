@@ -1157,6 +1157,20 @@
   .cj-who{ display:block; font-size:.54rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#6B7280; margin-top:1px; }
   .norm-banner{ background:#B91C1C; color:#FFFFFF; border-radius:10px; padding:.6rem .9rem; font-size:.8rem; font-weight:700; line-height:1.45; }
   .norm-banner span{ font-weight:500; opacity:.92; }
+  .pol-wrap{ border:1px solid #E5E7EB; border-radius:12px; overflow:hidden; }
+  .pol{ width:100%; border-collapse:collapse; font-size:.82rem; line-height:1.5; }
+  .pol td{ padding:.5rem .75rem; border-top:1px solid #EEF0F3; vertical-align:top; color:#374151; }
+  .pol .pol-sec{ background:#1F2A44; color:#FFFFFF; text-align:left; font-size:.8rem; font-weight:700; padding:.5rem .75rem; }
+  .pol .pol-no{ width:3rem; color:#6B7280; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .pol .pol-k{ width:15rem; font-weight:700; color:#0F172A; }
+  @media(max-width:640px){
+    .pol, .pol tbody, .pol tr{ display:block; }
+    .pol td{ display:block; border-top:0; padding:.15rem .75rem; }
+    .pol .pol-sec{ display:block; }
+    .pol .pol-no{ display:none; }
+    .pol .pol-k{ width:auto; padding-top:.6rem; border-top:1px solid #EEF0F3; }
+    .pol tr td:last-child{ padding-bottom:.6rem; }
+  }
   .cj-targets td.zero{ color:#C2C7CF; font-weight:600; }
 
   /* ── Target tables: programme × campus, and pathway × level plan ── */
@@ -1265,6 +1279,7 @@
     <nav class="hidden min-[1180px]:flex items-center gap-1 text-sm">
       <a href="#overview" class="tab">Departments</a>
       <a href="#targets" class="tab">Targets</a>
+      <a href="#policy" class="tab">Policy</a>
       <a href="#workbook" class="tab">Career Pathways</a>
       <a href="#certpath" class="tab tab-special">★ Choose Cert Path</a>
       <a href="#masterindex" class="tab tab-master">▦ Master Index</a>
@@ -1283,6 +1298,7 @@
   <nav id="mobileMenu" class="mobile-menu" aria-label="Site" hidden>
     <a href="#overview">Departments <span aria-hidden="true">›</span></a>
     <a href="#targets">Targets <span aria-hidden="true">›</span></a>
+    <a href="#policy">Policy <span aria-hidden="true">›</span></a>
     <a href="#workbook">Career Pathways <span aria-hidden="true">›</span></a>
     <a href="#certpath" class="special">★ Choose Cert Path <span aria-hidden="true">›</span></a>
     <a href="#masterindex" class="master">▦ Master Index <span aria-hidden="true">›</span></a>
@@ -1366,6 +1382,51 @@
 <!-- TARGETS · PROGRAM × CAMPUS -->
 <section id="targets" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12">
   <div id="targetsOverview"></div>
+</section>
+
+<!-- GLOBAL CERTIFICATION POLICY · UG PROGRAMMES -->
+<section id="policy" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12">
+  <div class="surface p-5 sm:p-7 lg:p-8">
+    <div class="eyebrow"><span class="dot"></span> Policy · 2026 – 2030 · Draft for approval</div>
+    <h2 class="display text-3xl text-ink-900 mt-2">Global Certification Policy: UG Programmes</h2>
+    <p class="text-sm text-ink-600 mt-1.5">Applies to BBA, BCA, B.Com, BBA-LLB, B.Sc Animation, B.Sc Agriculture and B.Arch.</p>
+    <div class="norm-banner mt-4">Mandatory global certifications <span>· 3-year: Regular 2, Honors 3 · 4-year: Regular 3, Honors 4 · 5-year: Regular 4, Honors 5</span></div>
+    <div class="pol-wrap mt-4">
+      <table class="pol">
+        <tbody>
+          <tr><th colspan="3" class="pol-sec">1. Degree requirement</th></tr>
+          <tr><td class="pol-no">1.1</td><td class="pol-k">Norm</td><td>n is the programme duration in years. Regular degree: n – 1 global certifications. Honors degree: n global certifications.</td></tr>
+          <tr><td class="pol-no">1.2</td><td class="pol-k">3-year programmes</td><td>Regular degree 2, honors degree 3. Applies to BBA, BCA, B.Com and B.Sc Animation. B.Com (Hons) is an honors degree, so every student completes 3.</td></tr>
+          <tr><td class="pol-no">1.3</td><td class="pol-k">4-year programme</td><td>Regular degree 3, honors degree 4. Applies to B.Sc Agriculture.</td></tr>
+          <tr><td class="pol-no">1.4</td><td class="pol-k">5-year programmes</td><td>Regular degree 4, honors degree 5. Applies to BBA-LLB and B.Arch.</td></tr>
+          <tr><td class="pol-no">1.5</td><td class="pol-k">Who must comply</td><td>Every student, on both campuses.</td></tr>
+          <tr><th colspan="3" class="pol-sec">2. Certifications that count</th></tr>
+          <tr><td class="pol-no">2.1</td><td class="pol-k">Global certification</td><td>Awarded by an international certifying company or professional body after an exam or assessment, and active when the student takes it.</td></tr>
+          <tr><td class="pol-no">2.2</td><td class="pol-k">Not counted</td><td>Course-completion and training certificates, including NPTEL, SWAYAM, Coursera and other MOOCs. India-only certificates are also not counted.</td></tr>
+          <tr><td class="pol-no">2.3</td><td class="pol-k">GSDC</td><td>GSDC certifications are accepted under the university's MoU with GSDC.</td></tr>
+          <tr><td class="pol-no">2.4</td><td class="pol-k">Statutory licences</td><td>A licence the law requires for an activity, such as the DGCA Remote Pilot Certificate for drones, is still needed but does not count towards the norm.</td></tr>
+          <tr><th colspan="3" class="pol-sec">3. Levels and order</th></tr>
+          <tr><td class="pol-no">3.1</td><td class="pol-k">Levels</td><td>One certification at each level, one level in each year. L0 to L2 for 3-year, L0 to L3 for 4-year and L0 to L4 for 5-year programmes.</td></tr>
+          <tr><td class="pol-no">3.2</td><td class="pol-k">Regular degree</td><td>All levels except the last: L0 and L1 (3-year), L0 to L2 (4-year) or L0 to L3 (5-year).</td></tr>
+          <tr><td class="pol-no">3.3</td><td class="pol-k">Honors degree</td><td>All levels, including the last: L2 (3-year), L3 (4-year) or L4 (5-year).</td></tr>
+          <tr><td class="pol-no">3.4</td><td class="pol-k">Order</td><td>Some certifications need an earlier exam, a minimum age or an approved course. The department checks these entry conditions before booking.</td></tr>
+          <tr><th colspan="3" class="pol-sec">4. Choosing a pathway</th></tr>
+          <tr><td class="pol-no">4.1</td><td class="pol-k">Selection</td><td>Each student chooses one career pathway from the roadmap of the programme and follows it through its levels.</td></tr>
+          <tr><th colspan="3" class="pol-sec">5. Campuses and student targets</th></tr>
+          <tr><td class="pol-no">5.1</td><td class="pol-k">BBA, BCA and B.Sc Animation</td><td>Vijayawada 60% and Hyderabad 40% of the target in each pathway.</td></tr>
+          <tr><td class="pol-no">5.2</td><td class="pol-k">Other programmes</td><td>B.Com (Hons), BBA-LLB, B.Sc Agriculture and B.Arch are planned for Vijayawada only.</td></tr>
+          <tr><th colspan="3" class="pol-sec">6. Faculty</th></tr>
+          <tr><td class="pol-no">6.1</td><td class="pol-k">Ratio</td><td>1 faculty member for 180 certifications, which is 60 students x 3 certifications. It is worked out for each pathway on each campus and rounded up, so every running pathway has at least 1.</td></tr>
+          <tr><td class="pol-no">6.2</td><td class="pol-k">Role</td><td>The same faculty member guides the students through all their levels, including the honors certification.</td></tr>
+          <tr><th colspan="3" class="pol-sec">7. Honors plan</th></tr>
+          <tr><td class="pol-no">7.1</td><td class="pol-k">Planning share</td><td>20% of students in each programme. All B.Com (Hons) students are counted as honors students.</td></tr>
+          <tr><th colspan="3" class="pol-sec">8. Keeping the list active</th></tr>
+          <tr><td class="pol-no">8.1</td><td class="pol-k">Before booking</td><td>The department confirms with the awarding body that the exam is open and the student is eligible.</td></tr>
+          <tr><td class="pol-no">8.2</td><td class="pol-k">When an exam closes</td><td>The department replaces it with an active global certification at the same level. A certification earned before the exam closed still counts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
 </section>
 
 <!-- MBA-REFERENCED STACKABLE CREDENTIAL WINDOWS -->
@@ -3567,8 +3628,8 @@ function yearRoadmapHTML(b){
             <span style="background:#ECFDF5;color:#047857;font-size:.68rem;font-weight:800;padding:.15rem .45rem;border-radius:5px;border:1px solid #D1FAE5">✓ BELOW ₹15L TRACK</span>
           </div>
           <p class="text-sm text-ink-700 leading-relaxed">
-            Focus on <strong>Digital Marketing / Full Stack / Mobile Dev / Motion Graphics</strong> domains. Complete L2 certifications
-            (Meta Digital Marketing Associate / Java SE 17 / Flutter / Adobe Video Design) by Year 3.
+            Focus on <strong>Digital Marketing / Full Stack / Mobile Dev / Motion Graphics</strong> domains. Complete the regular-degree certifications (L0 and L1)
+            (OMCA / IT Specialist - JavaScript / App Development with Swift Certified User / Adobe Motion Graphics) by Year 2.
             Pursue <strong>summer internships (Year 2-3)</strong> at TCS, Infosys, Wipro, Accenture, Cognizant, Razorpay.
             Secure a <strong>strong capstone project + CGPA ≥ 7.5</strong> for core drive eligibility.
             Aim for IT services premium bands (₹6–12L), digital agencies, mid-tier studios and core campus drives.
