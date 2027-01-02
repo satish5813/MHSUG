@@ -1666,6 +1666,17 @@ function bulletColor(name){
 
 /* ─── CERTIFICATION OFFICIAL LINKS ─── */
 const CERT_LINKS = {
+  // BBA and BCA roadmap revision, 2 January 2027
+  "PMI Certified Associate in Project Management (CAPM)":"https://www.pmi.org/certifications/certified-associate-capm",
+  "PRINCE2 Project Management Practitioner (Version 7)":"https://www.axelos.com/certifications/propath/prince2-project-management",
+  "AWS Certified Cloud Practitioner":"https://aws.amazon.com/certification/certified-cloud-practitioner/",
+  "AWS Certified AI Practitioner":"https://aws.amazon.com/certification/certified-ai-practitioner/",
+  "Microsoft Certified: Azure Data Fundamentals (DP-900)":"https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
+  "Microsoft Certified: Power BI Data Analyst Associate (PL-300)":"https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+  "Cisco CCST Networking (100-150)":"https://www.cisco.com/site/us/en/learn/training-certifications/certifications/entry/index.html",
+  "Cisco CCST Cybersecurity (100-160)":"https://www.cisco.com/site/us/en/learn/training-certifications/certifications/entry/index.html",
+  "ISC2 Certified in Cybersecurity (CC)":"https://www.isc2.org/certifications/cc",
+  "Salesforce Certified JavaScript Developer":"https://trailhead.salesforce.com/credentials/",
   // GitHub / Anthropic / OpenAI
   "GitHub Copilot Foundations":"https://github.com/features/copilot",
   "Anthropic / OpenAI Solution Architect":"https://www.anthropic.com/learn",
@@ -3134,7 +3145,7 @@ const HONORS_SHARE = 0.2;
 const PLAN_ORDER = ['bba','bca','bcom','bballb','bsc','agri','barch'];
 const PATHWAY_PLAN = {
   bba:{ duration:3, campus:'VZA 60% / HYD 40%',
-    tagline:'3-year UG · 5 career pathways · Adobe, Meta, Microsoft, CompTIA, Tableau, CISI, PMI and Scrum.org certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.',
+    tagline:'3-year UG · 5 career pathways · Adobe, Meta, Microsoft, CompTIA, Tableau, CISI, PMI and PRINCE2 certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.',
     rows:[
     { n:'Digital Marketing', from:'Digital Marketing & Social Media', s:[24,16],
       c:['Adobe Certified Professional: Visual Design (Photoshop)','OMCA - Online Marketing Certified Associate','Meta Certified Digital Marketing Associate'] },
@@ -3143,25 +3154,25 @@ const PATHWAY_PLAN = {
     { n:'Finance & FinTech', s:[27,18],
       c:['CISI Fundamentals of Financial Services','CISI International Introduction to Investment','Advanced Financial Modeler - AFM (FMI Level 1)'] },
     { n:'Project Management & Operations', s:[15,10],
-      c:['IASSC Lean Six Sigma Yellow Belt','PMI CAPM - Certified Associate in Project Management','Professional Scrum Master I (PSM I)'] },
+      c:['IASSC Lean Six Sigma Yellow Belt','PMI Certified Associate in Project Management (CAPM)','PRINCE2 Project Management Practitioner (Version 7)'] },
     { n:'Entrepreneurship & Strategy', s:[15,10],
       c:['Entrepreneurship and Small Business (ESB)','Professional Scrum Product Owner I (PSPO I)','GInI Certified Innovation Associate (CInA)'] },
   ]},
-  bca:{ duration:3, campus:'VZA 60% / HYD 40%',
-    tagline:'3-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and MongoDB certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.',
+  bca:{ duration:3, campus:'VZA 60% / HYD 40%', levelLabels:{ L2:'Advanced' },
+    tagline:'3-year UG · 6 career pathways · AWS, Microsoft, Google Cloud, Cisco, ISC2, Salesforce and MongoDB certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.',
     rows:[
     { n:'Full Stack Web Development', s:[27,18],
-      c:['IT Specialist - HTML and CSS','IT Specialist - JavaScript','Oracle Java SE 21 Developer Professional (1Z0-830)'] },
+      c:['Microsoft Certified: Azure Data Fundamentals (DP-900)','AWS Certified Cloud Practitioner','Salesforce Certified JavaScript Developer'] },
     { n:'Cloud Computing', s:[18,12],
-      c:['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect - Associate','Google Cloud Associate Cloud Engineer'] },
+      c:['AWS Certified Cloud Practitioner','Cisco CCST Networking (100-150)','Google Cloud Associate Cloud Engineer'] },
     { n:'AI / ML & Data Science', from:'AI/ML & Data Science', s:[18,12],
-      c:['PCEP - Certified Entry-Level Python Programmer','CompTIA Data+','AWS Certified Machine Learning Engineer - Associate (MLA-C02)'] },
+      c:['AWS Certified AI Practitioner','Microsoft Certified: Power BI Data Analyst Associate (PL-300)','Google Cloud Associate Data Practitioner'] },
     { n:'Cybersecurity', from:'Cybersecurity & Ethical Hacking', s:[15,10],
-      c:['IT Specialist - Cybersecurity','CompTIA Security+','EC-Council CEH (Certified Ethical Hacker)'] },
+      c:['ISC2 Certified in Cybersecurity (CC)','Cisco CCST Cybersecurity (100-160)','Cisco CCNA Cybersecurity (200-201)'] },
     { n:'Mobile App Development', s:[15,10],
-      c:['App Development with Swift Associate','App Development with Swift Certified User','Flutter Certified Application Developer (AFD-200)'] },
+      c:['AWS Certified Cloud Practitioner','Microsoft Certified: Azure Data Fundamentals (DP-900)','Flutter Certified Application Developer (AFD-200)'] },
     { n:'Database & Backend Engineering', s:[15,10],
-      c:['IT Specialist - Databases','Oracle Database SQL Certified Associate (1Z0-071)','MongoDB Associate Developer'] },
+      c:['Microsoft Certified: Azure Data Fundamentals (DP-900)','AWS Certified Cloud Practitioner','MongoDB Associate Developer - Python'] },
   ]},
   bcom:{ duration:3, allHonors:true, campus:'VZA campus only',
     tagline:'3-year honors degree · ACCA (UK) and US CMA tracks · 60 students each at the VZA campus · every student completes all three levels · Big 4, HSBC, Goldman Sachs, Amazon, Microsoft placements with starting ₹6-10 LPA.',
@@ -3337,7 +3348,7 @@ BRANCHES.forEach(b=>{
   const n = plan.duration, regular = n-1;
   const old = b.domains, renamed = {};
   b.duration = n;
-  b.levels = LEVEL_META.slice(0,n);
+  b.levels = LEVEL_META.slice(0,n).map(m=>({ ...m, label:(plan.levelLabels||{})[m.k] || m.label }));
   b.levelYears = b.levels.map((_,i)=>`Year ${i+1}`);
   b.norm = { regular: plan.allHonors ? n : regular, honors:n, allHonors:!!plan.allHonors };
   b.normText = plan.allHonors
@@ -3410,7 +3421,7 @@ function policyRoadmapHTML(b){
           <p class="text-sm font-semibold text-ink-900 mt-3">${year.focus}</p>
           <ul class="mt-3 space-y-2 text-[12px] text-ink-600">${year.items.map(item=>`<li class="flex gap-2"><span style="color:${b.accent}">•</span><span>${item}</span></li>`).join('')}</ul>
           ${b.policyYears.length===b.levels.length?`<div class="mt-4 pt-3 border-t border-line-100">
-            <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${LEVEL_META[index].color}">${LEVEL_META[index].k} · ${LEVEL_META[index].label} · ${levelWho(b,index)}</div>
+            <div class="text-[10px] font-bold uppercase tracking-wider" style="color:${LEVEL_META[index].color}">${b.levels[index].k} · ${b.levels[index].label} · ${levelWho(b,index)}</div>
             <ul class="mt-2 space-y-1.5 text-[11.5px] text-ink-700">${b.domains.map(d=>`<li><strong class="text-ink-900">${d.domain}</strong> · ${certPair(d, LEVEL_META[index].k, b)}</li>`).join('')}</ul>
           </div>`:''}
         </article>`).join('')}
@@ -3462,7 +3473,7 @@ function yearRoadmapHTML(b){
       delay:120,
     },
     {
-      yr:3, level:'L2', label:'Year 3 — Professional',
+      yr:3, level:'L2', label:`Year 3 — ${b.levels[2].label}`,
       color:'#B45309', bg:'linear-gradient(135deg,#FFFBEB,#FDE68A44)', border:'#FDE68A', yac:'rgba(180,83,9,.1)',
       tagline:'Professional certifications, 6-month internship, core campus drives.',
       certs: sd.map(d=>({d:d.domain, c:certOptions(d,'L2')})).filter(x=>x.c.length),
@@ -3506,7 +3517,7 @@ function yearRoadmapHTML(b){
   /* Programmes shorter than four years: the final year carries the honors level and placement. */
   const nY = b.levels.length;
   const YRS = nY>=4 ? YEARS : [YEARS[0], YEARS[1], { ...YEARS[2],
-    label:'Year 3 — Professional & Placement',
+    label:`Year 3 — ${b.levels[2].label} & Placement`,
     tagline:`${b.norm.allHonors?'Professional certification':'Professional certification for the honors degree'}, final project and campus placement drives.`,
     ctcTarget:YEARS[3].ctcTarget, drive:YEARS[3].drive, driveBg:YEARS[3].driveBg, driveColor:YEARS[3].driveColor,
     nextstep:`${b.norm.allHonors?'Complete':'Honors students: complete'} the L2 certification before placement registration.` }];
@@ -3613,7 +3624,7 @@ function yearRoadmapHTML(b){
           </div>
           <p class="text-sm text-ink-700 leading-relaxed">
             Target <strong>ACCA / CMA / Big 4 / Cybersecurity / VFX / Game Dev</strong> tracks. Complete the honors-level certification
-            (ACCA Strategic Professional / US CMA Part 2 / CEH / Unity Certified Associate) by the final year.
+            (ACCA Strategic Professional / US CMA Part 2 / Cisco CCNA Cybersecurity / Unity Certified Associate) by the final year.
             Pursue <strong>summer internships (Year 2-3)</strong> at Big 4 (Deloitte, EY, PwC, KPMG), DNEG, MPC, Ubisoft.
             Build a <strong>public capstone project</strong> on GitHub with real production metrics.
             Aim for off-campus applications to Big 4, GCC banking (HSBC), top VFX studios (DNEG), AAA game studios.
@@ -3629,7 +3640,7 @@ function yearRoadmapHTML(b){
           </div>
           <p class="text-sm text-ink-700 leading-relaxed">
             Focus on <strong>Digital Marketing / Full Stack / Mobile Dev / Motion Graphics</strong> domains. Complete the regular-degree certifications (L0 and L1)
-            (OMCA / IT Specialist - JavaScript / App Development with Swift Certified User / Adobe Motion Graphics) by Year 2.
+            (OMCA / AWS Certified Cloud Practitioner / Azure Data Fundamentals (DP-900) / Adobe Motion Graphics) by Year 2.
             Pursue <strong>summer internships (Year 2-3)</strong> at TCS, Infosys, Wipro, Accenture, Cognizant, Razorpay.
             Secure a <strong>strong capstone project + CGPA ≥ 7.5</strong> for core drive eligibility.
             Aim for IT services premium bands (₹6–12L), digital agencies, mid-tier studios and core campus drives.

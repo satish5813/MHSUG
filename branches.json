@@ -9,7 +9,7 @@
     "averageCTC": "5-12",
     "topCTC": 18,
     "topCTCLabel": "₹10 - 18 LPA",
-    "tagline": "3-year UG · 5 career pathways · Adobe, Meta, Microsoft, CompTIA, Tableau, CISI, PMI and Scrum.org certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.",
+    "tagline": "3-year UG · 5 career pathways · Adobe, Meta, Microsoft, CompTIA, Tableau, CISI, PMI and PRINCE2 certifications · Digital Marketing, Analytics, Finance, Project Management, Entrepreneurship.",
     "domains": [
       {
         "domain": "Digital Marketing",
@@ -240,8 +240,8 @@
       {
         "domain": "Project Management & Operations",
         "L0": "IASSC Lean Six Sigma Yellow Belt",
-        "L1": "PMI CAPM - Certified Associate in Project Management",
-        "L2": "Professional Scrum Master I (PSM I)",
+        "L1": "PMI Certified Associate in Project Management (CAPM)",
+        "L2": "PRINCE2 Project Management Practitioner (Version 7)",
         "topCTC": 14,
         "openings": 40000,
         "focus": "Agile, Scrum, project planning, operations excellence, Lean Six Sigma basics for business operations.",
@@ -578,14 +578,14 @@
     "averageCTC": "5-12",
     "topCTC": 18,
     "topCTCLabel": "₹10 - 18 LPA",
-    "tagline": "3-year UG · 6 career pathways · AWS, Google Cloud, Oracle, CompTIA, EC-Council and MongoDB certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
+    "tagline": "3-year UG · 6 career pathways · AWS, Microsoft, Google Cloud, Cisco, ISC2, Salesforce and MongoDB certifications · Full Stack, Cloud, AI/ML, Cybersecurity, Mobile, Database.",
     "domains": [
       {
         "domain": "Full Stack Web Development",
         "priority": true,
-        "L0": "IT Specialist - HTML and CSS",
-        "L1": "IT Specialist - JavaScript",
-        "L2": "Oracle Java SE 21 Developer Professional (1Z0-830)",
+        "L0": "Microsoft Certified: Azure Data Fundamentals (DP-900)",
+        "L1": "AWS Certified Cloud Practitioner",
+        "L2": "Salesforce Certified JavaScript Developer",
         "topCTC": 14,
         "openings": 80000,
         "focus": "React, Node.js, MongoDB, Express, REST APIs, modern web frameworks for software industry hiring.",
@@ -665,7 +665,7 @@
         "domain": "Cloud Computing",
         "priority": true,
         "L0": "AWS Certified Cloud Practitioner",
-        "L1": "AWS Certified Solutions Architect - Associate",
+        "L1": "Cisco CCST Networking (100-150)",
         "L2": "Google Cloud Associate Cloud Engineer",
         "topCTC": 15,
         "openings": 50000,
@@ -733,9 +733,9 @@
       {
         "domain": "AI / ML & Data Science",
         "priority": true,
-        "L0": "PCEP - Certified Entry-Level Python Programmer",
-        "L1": "CompTIA Data+",
-        "L2": "AWS Certified Machine Learning Engineer - Associate (MLA-C02)",
+        "L0": "AWS Certified AI Practitioner",
+        "L1": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+        "L2": "Google Cloud Associate Data Practitioner",
         "topCTC": 14,
         "openings": 60000,
         "focus": "Python, TensorFlow, Pandas, ML algorithms, data visualization, basic deep learning.",
@@ -800,9 +800,9 @@
       {
         "domain": "Cybersecurity",
         "priority": true,
-        "L0": "IT Specialist - Cybersecurity",
-        "L1": "CompTIA Security+",
-        "L2": "EC-Council CEH (Certified Ethical Hacker)",
+        "L0": "ISC2 Certified in Cybersecurity (CC)",
+        "L1": "Cisco CCST Cybersecurity (100-160)",
+        "L2": "Cisco CCNA Cybersecurity (200-201)",
         "topCTC": 18,
         "openings": 35000,
         "focus": "Penetration testing, ethical hacking, network security, vulnerability assessment, SOC operations.",
@@ -865,8 +865,8 @@
       },
       {
         "domain": "Mobile App Development",
-        "L0": "App Development with Swift Associate",
-        "L1": "App Development with Swift Certified User",
+        "L0": "AWS Certified Cloud Practitioner",
+        "L1": "Microsoft Certified: Azure Data Fundamentals (DP-900)",
         "L2": "Flutter Certified Application Developer (AFD-200)",
         "topCTC": 12,
         "openings": 40000,
@@ -929,9 +929,9 @@
       },
       {
         "domain": "Database & Backend Engineering",
-        "L0": "IT Specialist - Databases",
-        "L1": "Oracle Database SQL Certified Associate (1Z0-071)",
-        "L2": "MongoDB Associate Developer",
+        "L0": "Microsoft Certified: Azure Data Fundamentals (DP-900)",
+        "L1": "AWS Certified Cloud Practitioner",
+        "L2": "MongoDB Associate Developer - Python",
         "topCTC": 12,
         "openings": 45000,
         "focus": "SQL, MongoDB, PostgreSQL, Firebase, REST APIs, microservices, database design.",
@@ -1168,7 +1168,7 @@
       },
       {
         "k": "L2",
-        "label": "Professional"
+        "label": "Advanced"
       }
     ],
     "levelYears": [
